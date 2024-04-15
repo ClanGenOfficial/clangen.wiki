@@ -4,7 +4,7 @@ This will cover the basic information for code.
 ## Form
 This form will be used to create bug reports in the repo in the future.
 
-**Type: ** (only select one)
+**Type:** (only select one)
 UI - anything to do with the user interface. Maybe a button is not working, or the way some assets are formatted seems to be off. 
 Sprite - an issue with the art in the game
 Code - general bugs related to how the game runs and responds to you. 
