@@ -240,3 +240,6 @@ These were created for people asking for advice on the Discord, but I figure the
 
 # Patrol Sprite Style Guide
 #TODO: transfer info from doc
+
+# UI Style Guide
+#TODO: write it
