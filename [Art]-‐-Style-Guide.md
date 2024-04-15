@@ -1,5 +1,5 @@
-# CLANGEN Spritework
-The following guide covers the cat spirit, for more style guide see: [Style-Guide documentation](https://github.com/ClanGenOfficial/clangen/wiki/%5BArt%5D-%E2%80%90-Style-Guide)
+# CLANGEN Cat Sprites
+
 ## Style Guide
 _(by anju)_
 
