@@ -1,9 +1,7 @@
 # CLANGEN Cat Sprites
-
-## Style Guide
 _(by anju)_
 
-This is a guide for keeping the clangen sprites in a consistent style to the original artwork for it. This is about the cats (or any other animals that might want to be added in the same style) and not about any background or extra art.
+This is a guide for keeping the Clangen sprites in a consistent style to the original artwork for it. This is about the cats (or any other animals that might want to be added in the same style) and not about any background, accessories, patrol sprites, or other art.
 
 Keeping accurate to the style may not be important in any mods created by fans, but it should be kept consistent in main game art when possible, or is highly favored to do so.
 
@@ -11,6 +9,7 @@ Keeping accurate to the style may not be important in any mods created by fans, 
 
 ## Lineart
 #TODO: add image
+
 
 The lines should be kept at 1 px wide whenever possible. This means most of the free-hand strokes need to be cleaned up.
 
