@@ -1,4 +1,4 @@
-# CLANGEN Cat Sprites
+# Cat Sprite Style Guide
 _(by anju)_
 
 This is a guide for keeping the Clangen sprites in a consistent style to the original artwork for it. This is about the cats (or any other animals that might want to be added in the same style) and not about any background, accessories, patrol sprites, or other art.
