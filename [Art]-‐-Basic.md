@@ -1,7 +1,7 @@
 # General
-The art-team works in a trello, contributors can find the link in the dev-info channel. 
+If you would like to contribute art to the project, we highly encourage you to join the discord in order to collaborate more directly with the team.  We have applications available for artists seeking to join the project as an Apprentice Developer.  If accepted, you would be able to seek direct guidance from other art contributors and senior contributors, as well as collaborate with coders if you do not have the coding knowledge to add your art to the project.  While you are very welcome to make a PR without being an established contributor or Apprentice Dev, please keep in mind that your PR will likely receive critique that must be taken into account before it is merged.  
 
-Finished Patrol BGs should be added to the trello. Please add them as a .zip containing all the seasonal and light/dark variations. The folder should be titled [Biome]# Backgrounds.zip (i.e. Forest2 Backgrounds.zip if it is the second set of forest backgrounds) and the individual .pngs should follow the naming convention [season]_camp#_[light OR dark].png with the # ascending with the number of camp variations.  So if you were making a third Plains BG then you should create a folder named Plains2 Backgrounds and name your files [season]_camp3_[light OR dark].png.
+Our priority when adding new art is to keep a consistent art style and quality level.  
 
 # CLANGEN Spritework
 The following guide covers the cat spirit, for more style guide see: [Style-Guide documentation](https://github.com/ClanGenOfficial/clangen/wiki/%5BArt%5D-%E2%80%90-Style-Guide)
