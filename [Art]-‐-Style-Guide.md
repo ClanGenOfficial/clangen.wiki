@@ -149,19 +149,19 @@ Our style is very painterly in that it doesn’t focus on lineart and is fairly 
 
 I always start big and refine down to small details, which I find works well for achieving that loose look.  To do this, I first create my sketch (this is rather unrefined and loose, but has enough in it to get the idea of what I’m doing) and then I use a brush at a larger size to block out sections of color, following the guidelines my sketch has set.  Once I have the canvas filled with these blocks, I make my brush smaller and begin refining the shapes and adding new colors or shading as I see fit.  I try to keep my eye on the image as a whole, rather than focusing on one small area.  To ensure I don’t focus too much on one place, I will usually keep my canvas zoomed out enough to see the entire image.  I continue working with a smaller and smaller brush as I add more detailing.  Details should be kept limited, however, I very rarely worry about it being “pixel perfect”.  The majority of detailing in my BGs is less intentional detail and more the illusion of detail caused by that naturally jagged brush I mentioned.
 
-![image](https://github.com/ClanGenOfficial/clangen/assets/115410010/0f53935f-6623-47a1-9775-605c8a618728)
+![image](https://github.com/ClanGenOfficial/clangen/assets/115410010/d95b2431-771c-41e0-93be-aeaaf04d0a42)
 
 _sketch_
 
-![image](https://github.com/ClanGenOfficial/clangen/assets/115410010/1650090d-469a-4b7a-b13a-2ecf13dbeb7f)
+![image](https://github.com/ClanGenOfficial/clangen/assets/115410010/51d12e06-9b06-46aa-a907-fefe90648a96)
 
 _basic coloring mapping_
 
-![image](https://github.com/ClanGenOfficial/clangen/assets/115410010/b80039de-52a3-4e7e-9dca-e7e91e9e9570)
+![image](https://github.com/ClanGenOfficial/clangen/assets/115410010/c367eaec-725b-4142-bb96-4dc15487f947)
 
 _refined base_
 
-![image](https://github.com/ClanGenOfficial/clangen/assets/115410010/e0d0e7d5-add8-44c8-b93c-b35f4c039161)
+![image](https://github.com/ClanGenOfficial/clangen/assets/115410010/894daee3-bfa5-498c-8981-26f1b4fd7db2)
 
 _seasonal additions_
 
@@ -183,20 +183,22 @@ You can reference leafbare BGs that are snow-heavy to get an idea of how snow sh
 
 ![leafbare_camp2_light](https://github.com/ClanGenOfficial/clangen/assets/115410010/5326cf81-f13a-47b1-9d71-ce28af1320f4)
 
+_The trampled snow shows you that this camp is lived in despite not seeing any cats!_
+
 ### Dark Mode
 When converting a BG to Dark Mode, use a dark blue layer set to Multiply with a lowered opacity (opacity should be adjusted as needed to ensure the BG isn’t too dark).  Then adjust the saturation of the image to be lower and the hue to be more blue.  This, of course, should be adjusted individually for each variant.  Use your best judgment.  Reference other dark mode BGs to be sure that your BG isn’t significantly darker than the majority.
-
-
-
-#TODO: add images
-Sketch.  Basic color mapping.  Camp base.  Seasonal additions.
-
 
 ## Style References
 
 ### Full BGs
-#TODO: add images
-These are just a few of the BGs I’ve done.  If you’d like more references, then you can pull other BGs from the game Resource folder or from the Art Trello.
+
+![greenleaf_camp3_light](https://github.com/ClanGenOfficial/clangen/assets/115410010/536499cf-c43b-4d71-a4d3-0f32ef61f78d)
+![newleaf_camp2_light](https://github.com/ClanGenOfficial/clangen/assets/115410010/d6706446-f1ba-4cd7-b0a3-1e75054fe382)
+
+![leaffall_camp1_light](https://github.com/ClanGenOfficial/clangen/assets/115410010/65d919fd-63c6-4202-b0fa-a768c28a892e)
+![leafbare_camp2_light](https://github.com/ClanGenOfficial/clangen/assets/115410010/f2900779-933f-4c58-ae66-ebe4a9e437d1)
+
+_These are just a few of the BGs I’ve done.  If you’d like more references, then you can pull other BGs from the game Resource folder._
 
 ## Specific Textures
 Use these images as guidelines for how to stylize certain elements.  Please don’t feel constrained to replicate these exactly, rather use them as a guide to better keep our style consistent.
