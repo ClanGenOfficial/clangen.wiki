@@ -267,7 +267,7 @@ _some examples of patrol sprites that include environments_
 
 Line width should be kept to 1 px as much as possible.  This means removing any places where two pixels are side by side.  Just setting your brush to 1 px wide isn’t sufficient here (unless you’re using a program like aesprite that has pixel perfect settings), you’ll have to clean up your lineart manually.  
 
-![clean_lines](https://github.com/ClanGenOfficial/clangen/assets/115410010/34241ae1-ee2c-4873-881d-a57adb78c70c)
+![clean_lines](https://github.com/ClanGenOfficial/clangen/assets/115410010/bc08929b-c605-476a-8d25-dc4aba291d8b)
 
 
 ## Color Palettes 
