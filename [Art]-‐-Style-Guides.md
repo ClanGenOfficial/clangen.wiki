@@ -5,7 +5,8 @@ This is a guide for keeping the Clangen sprites in a consistent style to the ori
 
 Keeping accurate to the style may not be important in any mods created by fans, but it should be kept consistent in main game art when possible, or is highly favored to do so.
 
-**All the cat sprites should fit a 50 x 50 pixel box.**
+> [!IMPORTANT]
+> All the cat sprites should fit a 50 x 50 pixel box.
 
 ## Lineart
 ![lineart](https://github.com/ClanGenOfficial/clangen/assets/115410010/941684e8-7ca7-4575-8fea-86860555c6a8)
@@ -20,7 +21,8 @@ Not like this:
 
 ![image](https://github.com/ClanGenOfficial/clangen/assets/115410010/8812e512-59b7-43fe-b85f-9c62894ea9ff)
 
-_Exceptions should only be made in places like corners where erasing a pixel would change the shape in an odd way or make things unclear (often the ears)._
+> [!NOTE]
+> Exceptions should only be made in places like corners where erasing a pixel would change the shape in an odd way or make things unclear (often the ears).
 
 Any lineart that goes inside the cat outline should be at **50% opacity** (the ear was an exception in one sprite). They should be used very sparingly- only in places where the shape/pose of the cat would look odd and unclear otherwise or to give the sprite depth, aka helping you see what is at the front and what is at the back. **Otherwise they should be left out.** Very small line extensions can be used inside the sprite if it looks good.
 
@@ -45,9 +47,10 @@ No mouth visible unless it’s important for a specific pose, and a single pixel
 ![image](https://github.com/ClanGenOfficial/clangen/assets/115410010/2a74f1c8-9765-4dd0-acaa-b424c7d9b452)
 ![image](https://github.com/ClanGenOfficial/clangen/assets/115410010/47819e6f-086b-4e99-9e8d-f069fc75d8a1)
 
-_I’m sure you can see the difference ^^
+_I’m sure you can see the difference ^^_
 
-**Tip:** It’s good to come up with poses where the cat has an interesting and clear silhouette. This is good for character design in general. You can also find guides online to help with cat body language, so you can get ideas on how to show expression & personality through small changes in the pose.
+> [!TIP]
+> It’s good to come up with poses where the cat has an interesting and clear silhouette. This is good for character design in general. You can also find guides online to help with cat body language, so you can get ideas on how to show expression & personality through small changes in the pose.
 
 ## Coloring & Pelts
 
@@ -61,7 +64,8 @@ Pattern shapes should be clearly defined, not smudgy or blendy, and the more sub
 
 Oftentimes the gradient on the pattern is in reality more dramatic than what you’d expect looking at them, so don’t be afraid to make yours properly visible as well. You can look at already existing pelts to see if yours is visible enough.
 
-_Personally I use a pure black airbrush to make most of the pattern gradients. The result isn’t an actual black of course, because of the softness of the brush, it just darkens any color a good amount to be a visible change._
+> [!TIP]
+> Personally I use a pure black airbrush to make most of the pattern gradients. The result isn’t an actual black of course, because of the softness of the brush, it just darkens any color a good amount to be a visible change.
 
 ![image](https://github.com/ClanGenOfficial/clangen/assets/115410010/df106031-ed6d-40bf-bce4-08a61e062ed7)
 
@@ -77,7 +81,7 @@ Every pelt type should be colored in all of those 19 colors. If any new colors a
 
 While the colors can be quite straightforward with how they’re colored, there are some general rules as well as individual color quirks to a few of them that should be followed.
 
-**General:**
+### General:
 
 ![image](https://github.com/ClanGenOfficial/clangen/assets/115410010/053756cb-1ceb-48df-ad5d-bcf30c6b52bc)
 
@@ -86,9 +90,10 @@ You’ll want to keep this gradient a subtle and smooth transition onto the othe
 
 ![image](https://github.com/ClanGenOfficial/clangen/assets/115410010/5343a533-df3f-468a-958f-f5c9ec196743)
 
-Here’s what you want to avoid - the gradient transition isn’t subtle or smooth enough, so it ends up looking more like a simple brushstroke than a gradient as intended. The lighter color is also the same hue as the base orange, so while it doesn’t look bad, it’s less vibrant than using a different hue would be._
+> [!CAUTION]
+> Here’s what you want to avoid - the gradient transition isn’t subtle or smooth enough, so it ends up looking more like a simple brushstroke than a gradient as intended. The lighter color is also the same hue as the base orange, so while it doesn’t look bad, it’s less vibrant than using a different hue would be.
 
-**Individual Color Quirks:**
+### Individual Color Quirks:
 
 * All or most **GHOST** -colored pelts have lighter colored patterns than their base color. This is based on ghost tabbies in real life, that have black faces and extremities and lighter grays in their striped areas.
 * While the base colors (excluding the pattern aka stripes and spots etc.) for most colors consist of two colors, (the base color and the lighter fur on the chest/face), **SILVER** and **GOLDEN** colored pelts as well as **all brown pelts** have a third color on their backs; A bit darker blueish gray on SILVER, a bit more reddish orange on GOLDEN, and different types of grays on the brown cats. You should try copying them from the existing pelts or draw your patterns on top of the single-colored pelts that already have them.
@@ -109,7 +114,7 @@ Having semi-transparent parts in your white patches design is totally ok. Howeve
 ![image](https://github.com/ClanGenOfficial/clangen/assets/115410010/5aaa9f0f-caed-45ee-93e5-ea7612eb84cb)
 ![image](https://github.com/ClanGenOfficial/clangen/assets/115410010/d7e19c6e-4d9b-4f09-92ae-9200c8aeb6bb)
 
-**Shapes:**
+### Shapes:
 When you draw out the shape of the patches, try to give them more depth by following the imagined shape of the cat! In this example, the patches on the first image **look very flat**, because they ignore the curve of the cat’s back and neck towards the camera and how that alters shapes. The second image shows the patches looking more natural because they **curve slightly according to how the cat’s 3D depth would be imagined.**
 
 # Accessory Style Guide
@@ -123,7 +128,8 @@ Camp BGs are the background image you see when viewing the Clan screen.  They ar
 Camps must have day/night variations as well as seasonal variations.  They must feel unique to the other available camps.  We don't want to provide the user with a ton of extremely similar options, rather each option should have it's own distinct identity.
 
 ## BG Planning
-**Your canvas should be sized to 345x302 px.**
+> [!IMPORTANT]
+> Your canvas should be sized to 345x302 px.
 
 **Current Biome Types:** Forest, Beach, Plains, Mountainous (Desert and Wetlands to be added)
 
@@ -148,7 +154,10 @@ As you can see, the horizon line is very close to the top of the canvas. You're 
 View these guidelines as loose suggestions and advice to achieve the style we’re aiming for.  
 
 ### General Style
-Our style is very painterly in that it doesn’t focus on lineart and is fairly loose.  I suggest finding a brush that has a very low anti-aliasing, but **not** no anti-aliasing.  My go-to is a crisp brush that is a bit naturally jagged/textured.  If you use CSP then I can toss you the brush file, just ask me over discord.  
+Our style is very painterly in that it doesn’t focus on lineart and is fairly loose.  
+
+> [!TIP]
+> I suggest finding a brush that has a very low anti-aliasing, but **not** no anti-aliasing.  My go-to is a crisp brush that is a bit naturally jagged/textured.  If you use CSP then I can toss you the brush file, just ask me over discord.  
 
 I always start big and refine down to small details, which I find works well for achieving that loose look.  To do this, I first create my sketch (this is rather unrefined and loose, but has enough in it to get the idea of what I’m doing) and then I use a brush at a larger size to block out sections of color, following the guidelines my sketch has set.  Once I have the canvas filled with these blocks, I make my brush smaller and begin refining the shapes and adding new colors or shading as I see fit.  I try to keep my eye on the image as a whole, rather than focusing on one small area.  To ensure I don’t focus too much on one place, I will usually keep my canvas zoomed out enough to see the entire image.  I continue working with a smaller and smaller brush as I add more detailing.  Details should be kept limited, however, I very rarely worry about it being “pixel perfect”.  The majority of detailing in my BGs is less intentional detail and more the illusion of detail caused by that naturally jagged brush I mentioned.
 
@@ -243,7 +252,8 @@ _by scribble_
 
 Patrol sprites are the images seen alongside the patrol text.  They're meant to be demonstrative of the patrol text.
 
-**Canvas size should always be 300x300 pixels!**
+> [!IMPORTANT]
+> Canvas size should always be 300x300 pixels!**
 
 ## Lineart and General Style
 We want to aim for semi-realism, a cartoon-y style is to be avoided.  Extraneous lines and details should be kept to a minimum, less is more!  An exception to this would be inner ear lines, these should generally be present, though still very minimal.
@@ -277,10 +287,6 @@ Cats are color-coded by status, follow the below ref sheet.
 
 ![clangen_patrol_sprite_palettes](https://github.com/ClanGenOfficial/clangen/assets/115410010/2c8ccae6-579e-476d-ab2e-a860d595871f)
 
-When using gradients, please ensure that the gradient is always a straight up and down gradient, from the top color on the palette to the bottom color on the palette.  Make the gradient **very** gradual, there should not be a distinct separation of color.
-
-![gradient_guide](https://github.com/ClanGenOfficial/clangen/assets/115410010/b47570a3-5032-4967-b66e-6a856aeee9e7)
-
 As you can see, some ranks (app and med cat) have specific colors, while other ranks (like warrior and leader) have no specific colors.  If the patrol text does not refer to a cat as being an app or med cat, then you should use the "unspecified rank" colors.  There are multiple "unspecified rank" palettes to choose from in order to make it easy to distinguish multiple "unspecified rank" cats from each other.
 
 Dead cats are a little special in that they break our usual black lineart rules.  They have an extra lineart color that should be used sparingly.  The nose/mouth and eye lines should use this line color.  Any parts of their lineart that appear to be floating away, wispy, or dripping, should use this line color.  Always remember to gradient back into black lineart on the more "solid" parts of their body.  StarClan cats also come with two extra "star" colors.  Stars should be 1 or 2 pixel dots clustered throughout the pelt and should alternate between the two colors.
@@ -290,6 +296,11 @@ Cats from other Clans receive a heavy black gradient.  This should cover nearly 
 The Dangerous Entity colors should be used for anything **actively threatening** the cats or if the cats are described as feeling threatened.  If an eagle is diving at a cat, it should be colored as a dangerous entity.  If an eagle is just flying through the sky minding it's business, then it should be colored like an eagle.  These colors can also be used for nonliving things, such as suspicious paw prints.
 
 Non-aggressive animals **that aren't cats** should be drawn with realistic colors.
+
+> [!IMPORTANT]
+> When using gradients, please ensure that the gradient is always a straight up and down gradient, from the top color on the palette to the bottom color on the palette.  Make the gradient **very** gradual, there should not be a distinct separation of color.
+
+![gradient_guide](https://github.com/ClanGenOfficial/clangen/assets/115410010/b47570a3-5032-4967-b66e-6a856aeee9e7)
 
 ## Drawing Twolegs and Monsters
 
