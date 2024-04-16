@@ -252,6 +252,8 @@ _by scribble_
 
 Patrol sprites are the images seen alongside the patrol text.  They're meant to be demonstrative of the patrol text.
 
+[Patrol Sprite Workflow](https://github.com/ClanGenOfficial/clangen/wiki/%5BArt%5D-%E2%80%90-Basic#patrol-sprites)
+
 > [!IMPORTANT]
 > Canvas size should always be 300x300 pixels!**
 
