@@ -46,6 +46,6 @@ These spreadsheets and drive folders are only shared within the developer sectio
 [Patrol Sprite Style Guide](https://github.com/ClanGenOfficial/clangen/wiki/%5BArt%5D-%E2%80%90-Style-Guide#patrol-sprite-style-guide)
 
 ## User Interface
-#TODO: explain file names
+#TODO: explain file names for buttons (hover, unavailable)
 
 [User Interface](https://github.com/ClanGenOfficial/clangen/wiki/%5BArt%5D-%E2%80%90-Style-Guide#ui-style-guide)
