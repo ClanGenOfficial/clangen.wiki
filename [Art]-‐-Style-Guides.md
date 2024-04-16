@@ -239,6 +239,31 @@ These were created for people asking for advice on the Discord, but I figure the
 
 
 # Patrol Sprite Style Guide
+_by scribble_
+
+Patrol sprites are the images seen alongside the patrol text.  They're meant to be demonstrative of the patrol text.
+
+**Canvas size should always be 300x300 pixels!**
+
+## Color Palettes 
+We work off of strict color palettes for cat silhouettes and other specific entities.  We do not use "normal" cat colors for cats shown in patrol sprites because we want the player to be able to "visualize" the cats from their patrol into the patrol sprite.  
+
+Cats are color-coded by status, follow the below ref sheet.
+
+![clangen_patrol_sprite_palettes](https://github.com/ClanGenOfficial/clangen/assets/115410010/2c8ccae6-579e-476d-ab2e-a860d595871f)
+
+When using gradients, please ensure that the gradient is always a straight up and down gradient, from the top color on the palette to the bottom color on the palette.  Make the gradient **very** gradual, there should not be a distinct separation of color.
+
+![gradient_guide](https://github.com/ClanGenOfficial/clangen/assets/115410010/b47570a3-5032-4967-b66e-6a856aeee9e7)
+
+As you can see, some ranks (app and med cat) have specific colors, while other ranks (like warrior and leader) have no specific colors.  If the patrol text does not refer to a cat as being an app or med cat, then you should use the "unspecified rank" colors.  There are multiple "unspecified rank" palettes to choose from in order to make it easy to distinguish multiple "unspecified rank" cats from each other.
+
+Dead cats are a little special in that they break our usual black lineart rules.  They have an extra lineart color that should be used sparingly.  The nose/mouth and eye lines should use this line color.  Any parts of their lineart that appear to be floating away, wispy, or dripping, should use this line color.  Always remember to gradient back into black lineart on the more "solid" parts of their body.  StarClan cats also come with two extra "star" colors.  Stars should be 1 or 2 pixel dots clustered throughout the pelt and should alternate between the two colors.
+
+Cats from other Clans receive a heavy black gradient.  This should cover nearly 2/3rds of their body.
+
+The Dangerous Entity colors should be used for anything **actively threatening** the cats or if the cats are described as feeling threatened.  If an eagle is diving at a cat, it should be colored as a dangerous entity.  If an eagle is just flying through the sky minding it's business, then it should be colored like an eagle.  These colors can also be used for nonliving things, such as suspicious paw prints.
+
 #TODO: transfer info from doc
 
 # UI Style Guide
