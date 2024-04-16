@@ -118,7 +118,7 @@ Having semi-transparent parts in your white patches design is totally ok. Howeve
 When you draw out the shape of the patches, try to give them more depth by following the imagined shape of the cat! In this example, the patches on the first image **look very flat**, because they ignore the curve of the cat’s back and neck towards the camera and how that alters shapes. The second image shows the patches looking more natural because they **curve slightly according to how the cat’s 3D depth would be imagined.**
 
 # Accessory Style Guide
-#TODO: don't think this has ever been written? write it
+#TODO: don't think this has ever been written? write it (scribble is gonna write it)
 
 # Camp BGs Style Guide
 _by scribble (scribblecrumb)_
@@ -339,4 +339,4 @@ _Dark Forest_
 
 
 # UI Style Guide
-#TODO: write it
+#TODO: scribble will write this
