@@ -3,31 +3,30 @@ If you would like to contribute art to the project, we highly encourage you to j
 
 Our priority when adding new art is to keep a consistent art style and quality level.  
 
-## Style Guides
-[Cat Sprites](https://github.com/ClanGenOfficial/clangen/wiki/%5BArt%5D-%E2%80%90-Style-Guide#clangen-cat-sprites)
-
-[Accessories](https://github.com/ClanGenOfficial/clangen/wiki/%5BArt%5D-%E2%80%90-Style-Guide#accessory-style-guide)
-
-[Camp BGs](https://github.com/ClanGenOfficial/clangen/wiki/%5BArt%5D-%E2%80%90-Style-Guide#camp-bgs-style-guide)
-
-[Patrol Sprites](https://github.com/ClanGenOfficial/clangen/wiki/%5BArt%5D-%E2%80%90-Style-Guide#patrol-sprite-style-guide)
-
-[User Interface](https://github.com/ClanGenOfficial/clangen/wiki/%5BArt%5D-%E2%80%90-Style-Guide#ui-style-guide)
-
 ## Additional Info
 ### Cat Sprites
 #TODO: explain sprite sheets, limb removal, and tortie patches
 
+[Cat Sprites](https://github.com/ClanGenOfficial/clangen/wiki/%5BArt%5D-%E2%80%90-Style-Guide#clangen-cat-sprites)
+
 ### Accessories
 #TODO: explain sprite sheets
 
+[Accessories](https://github.com/ClanGenOfficial/clangen/wiki/%5BArt%5D-%E2%80%90-Style-Guide#accessory-style-guide)
+
 ### Camp BGs
 #TODO: explain file names and button needs
+
+[Camp BGs](https://github.com/ClanGenOfficial/clangen/wiki/%5BArt%5D-%E2%80%90-Style-Guide#camp-bgs-style-guide)
 
 ### Patrol Sprites
 To find out what patrol sprites are currently needed for the game, you can check our Tracking and Requests Spreadsheets.  Follow the instructions found within those spreadsheets to claim and check off patrol sprites.  Once finished with a sprite, you can upload it to our Patrol Art google drive folder as well as within the Patrol Art Update forum on our Discord.
 
 These spreadsheets and drive folders are only shared within the developer section of our Discord, for the sake of security (it wouldn't be fun if random people edited things they shouldn't).  If you already have a developer role on the Discord, just head over to the Patrol Sprites forum to find those links.  If you do not have a dev role, then this is a case where you will need to either be accepted as an Apprentice Dev through applying or you will need to make at least one accepted Pull Request.
 
+[Patrol Sprite Style Guide](https://github.com/ClanGenOfficial/clangen/wiki/%5BArt%5D-%E2%80%90-Style-Guide#patrol-sprite-style-guide)
+
 ### User Interface
 #TODO: explain file names
+
+[User Interface](https://github.com/ClanGenOfficial/clangen/wiki/%5BArt%5D-%E2%80%90-Style-Guide#ui-style-guide)
