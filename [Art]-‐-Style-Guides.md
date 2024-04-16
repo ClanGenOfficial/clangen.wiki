@@ -261,7 +261,7 @@ Environments should be kept minimal and ambiguous unless the patrol references a
 ![pln_train_session1](https://github.com/ClanGenOfficial/clangen/assets/115410010/9ac2ddb8-3dcf-4a85-be04-f57977fb9aec)
 ![gen_med_gatheringgoldenrod_greenleaf1](https://github.com/ClanGenOfficial/clangen/assets/115410010/82690ae1-464b-4725-a9cd-827869a2abd5)
 ![mtn_train_stuck](https://github.com/ClanGenOfficial/clangen/assets/115410010/53769af9-e5ef-409c-bb9a-03e5ebd75ce3)
-![bch_med_herblocation2](https://github.com/ClanGenOfficial/clangen/assets/115410010/5bfac3f6-0c9f-4253-b9f3-2dc3c8c4f057)
+![pln_med_herblocation2](https://github.com/ClanGenOfficial/clangen/assets/115410010/0215cd84-3b29-4b02-81c3-4ea88d7e95cc)
 
 _some examples of patrol sprites that include environments_
 
@@ -307,6 +307,22 @@ Feel free to illustrate more "abstract" concepts as well, like scent trails or s
 
 ![gen_train_ghost](https://github.com/ClanGenOfficial/clangen/assets/115410010/267a171d-c32c-4924-9cbe-dff38bd485da)
 ![gen_hunt_mouse](https://github.com/ClanGenOfficial/clangen/assets/115410010/ca5ad052-e940-449b-87a6-987808badc2d)
+
+
+## Dead Cats
+Dead cats receive a little extra stylization.  StarClan cats should appear wispy and incorporeal, as though they are drifting apart.  They are also allowed stars.  Unknown Residence cats should appear misty and foggy, as though fading away.  Dark Forest cats should appear dirty and dripping, as though they've just dragged themselves out of blood and muck.  They can also feature scarring, which should be included in the lineart as solid black scars.
+
+![gen_med_ghost_star](https://github.com/ClanGenOfficial/clangen/assets/115410010/b84ce6c5-f218-48fb-baa1-a2e3b21bff63)
+
+_StarClan_
+
+![friendlyghost_INTRO](https://github.com/ClanGenOfficial/clangen/assets/115410010/54b7a833-3882-4b53-8006-9c9189ad9ad0)
+
+_Unknown Residence_ 
+
+![gen_train_warriorapp_darkforestlocked2](https://github.com/ClanGenOfficial/clangen/assets/115410010/3e61bc4e-2c3c-481e-8bf1-0c2b24215f9e)
+
+_Dark Forest_
 
 
 # UI Style Guide
