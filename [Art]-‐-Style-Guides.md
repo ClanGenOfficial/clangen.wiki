@@ -245,6 +245,31 @@ Patrol sprites are the images seen alongside the patrol text.  They're meant to 
 
 **Canvas size should always be 300x300 pixels!**
 
+## Lineart and General Style
+We want to aim for semi-realism, a cartoon-y style is to be avoided.  Extraneous lines and details should be kept to a minimum, less is more!  An exception to this would be inner ear lines, these should generally be present, though still very minimal.
+
+When possible, try to have the entire cat visible, but remember that when a prompt does not directly include a cat, it’s fine not to have a cat visible at all. In other words, it’s good practice to either have the entire cat visible or no cat visible, anything in between should be kept for rare exceptions.
+
+Try to only include one cat in the image, unless a second cat is directly mentioned or a group is implied.
+
+Generally avoid pupils for the cats, unless you feel it is absolutely necessary.
+
+Long fur is kept very “rounded” at the tips.  It shouldn’t feel too “spiky”.
+
+Environments should be kept minimal and ambiguous unless the patrol references a specific biome or environment.  If including an environment, try to avoid having it fill the entire canvas. These should be drawn in a lineless/mostly lineless and painterly style!
+
+![pln_train_session1](https://github.com/ClanGenOfficial/clangen/assets/115410010/9ac2ddb8-3dcf-4a85-be04-f57977fb9aec)
+![gen_med_gatheringgoldenrod_greenleaf1](https://github.com/ClanGenOfficial/clangen/assets/115410010/82690ae1-464b-4725-a9cd-827869a2abd5)
+![mtn_train_stuck](https://github.com/ClanGenOfficial/clangen/assets/115410010/53769af9-e5ef-409c-bb9a-03e5ebd75ce3)
+![bch_med_herblocation2](https://github.com/ClanGenOfficial/clangen/assets/115410010/5bfac3f6-0c9f-4253-b9f3-2dc3c8c4f057)
+
+_some examples of patrol sprites that include environments_
+
+Line width should be kept to 1 px as much as possible.  This means removing any places where two pixels are side by side.  Just setting your brush to 1 px wide isn’t sufficient here (unless you’re using a program like aesprite that has pixel perfect settings), you’ll have to clean up your lineart manually.  
+
+![clean_lines](https://github.com/ClanGenOfficial/clangen/assets/115410010/34241ae1-ee2c-4873-881d-a57adb78c70c)
+
+
 ## Color Palettes 
 We work off of strict color palettes for cat silhouettes and other specific entities.  We do not use "normal" cat colors for cats shown in patrol sprites because we want the player to be able to "visualize" the cats from their patrol into the patrol sprite.  
 
@@ -264,7 +289,16 @@ Cats from other Clans receive a heavy black gradient.  This should cover nearly 
 
 The Dangerous Entity colors should be used for anything **actively threatening** the cats or if the cats are described as feeling threatened.  If an eagle is diving at a cat, it should be colored as a dangerous entity.  If an eagle is just flying through the sky minding it's business, then it should be colored like an eagle.  These colors can also be used for nonliving things, such as suspicious paw prints.
 
-#TODO: transfer info from doc
+Non-aggressive animals **that aren't cats** should be drawn with realistic colors.
+
+## Drawing Twolegs and Monsters
+
+![bch_hunt_twolegsobject](https://github.com/ClanGenOfficial/clangen/assets/115410010/46918615-0250-458e-959b-9e6bcb316c46)
+
+Silhouette and the predator colors.  Keep the red concentrated at the bottom and ensure that the shoulders up are dark. Remember that Twolegs are mysterious and should feel very unsettling to the cats.  
+
+Monsters can be done with realistic colors unless they are being “aggressive” towards the cats in the patrol.  In which case, use predator colors for the monster.  (i.e. a car just doing its business driving by should be normal colors.  A car swerving to hit a cat or bearing down directly on a cat should scream DANGER and have predator colors)
+
 
 # UI Style Guide
 #TODO: write it
