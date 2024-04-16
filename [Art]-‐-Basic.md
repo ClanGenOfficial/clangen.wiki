@@ -14,18 +14,18 @@ Our priority when adding new art is to keep a consistent art style and quality l
 
 [User Interface](https://github.com/ClanGenOfficial/clangen/wiki/%5BArt%5D-%E2%80%90-Style-Guide#ui-style-guide)
 
-## Want to add art to the game? Here's what needs to happen:
+## Additional Info
 # Cat Sprites
 #TODO: explain sprite sheets, limb removal, and tortie patches
 
-# Accessories
+### Accessories
 #TODO: explain sprite sheets
 
-# Camp BGs
+### Camp BGs
 #TODO: explain file names and button needs
 
-# Patrol Sprites
+### Patrol Sprites
 #TODO: explain tracking spreadsheets, google drive folder, and update thread
 
-# User Interface
+### User Interface
 #TODO: explain file names
