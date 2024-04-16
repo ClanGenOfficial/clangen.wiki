@@ -15,7 +15,7 @@ Our priority when adding new art is to keep a consistent art style and quality l
 [User Interface](https://github.com/ClanGenOfficial/clangen/wiki/%5BArt%5D-%E2%80%90-Style-Guide#ui-style-guide)
 
 ## Additional Info
-# Cat Sprites
+### Cat Sprites
 #TODO: explain sprite sheets, limb removal, and tortie patches
 
 ### Accessories
