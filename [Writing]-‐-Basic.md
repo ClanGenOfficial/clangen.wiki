@@ -15,3 +15,6 @@
 
 ## Coding Terms for Writers to Know
 #TODO: transfer info from bible
+
+# Pronoun Tags
+#TODO: transfer info from pronoun tag doc
