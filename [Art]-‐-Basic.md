@@ -30,7 +30,7 @@ As an example, the nighttime forest greenleaf grotto camp is be named `greenleaf
 > [!TIP]
 > If you are unsure what number camp your camp will be, check the `resources/images/camp_bg` folder for the cooresponding biome camps.  Find what the highest camp number within those files currently is and increment it by 1 for your files.
 
-## Camp Button
+### Camp Button
 Your camp BG will also need a button to be used on the clan creation screen!  If you're able to create and provide this button, then the addition of your BG into the game proper will go much faster.  Check the [User Interface](https://github.com/ClanGenOfficial/clangen/wiki/%5BArt%5D-%E2%80%90-Basic#user-interface) art section for more information on creating this.
 
 [Camp BGs Style Guide](https://github.com/ClanGenOfficial/clangen/wiki/%5BArt%5D-%E2%80%90-Style-Guide#camp-bgs-style-guide)
