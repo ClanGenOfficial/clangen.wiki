@@ -276,6 +276,16 @@ Patrol sprites are the images seen alongside the patrol text.  They're meant to 
 
 - Long fur is kept very “rounded” at the tips.  It shouldn’t feel too “spiky”.
 
+- You are allowed to feature some blood and gore in your art.  We do allow players to censor patrol sprites, so it can be good practice to create a "clean" version of any art that features gore, however this is not required.  Any gore should be limited.  We aren't looking to have guts spilling out or blood flooding the screen.
+  
+![fst_hunt_foxgray_leaf-fallscavenge](https://github.com/ClanGenOfficial/clangen/assets/115410010/7b6e784e-b9b8-4611-9010-ca8f0d227eee)
+
+_An example of the level of gore we allow._
+
+- Border lines are generally drawn as straight, white, dash lines.
+
+![gen_bord_otherclan3](https://github.com/ClanGenOfficial/clangen/assets/115410010/d45b5d4f-83b7-46a1-bd74-a59a3e6bd380)
+
 - Environments should be kept minimal and ambiguous unless the patrol references a specific biome or environment.  If including an environment, try to avoid having it fill the entire canvas. These should be drawn in a lineless/mostly lineless and painterly style!
 
 ![pln_train_session1](https://github.com/ClanGenOfficial/clangen/assets/115410010/9ac2ddb8-3dcf-4a85-be04-f57977fb9aec)
@@ -312,6 +322,12 @@ Cats are color-coded by status, follow the below ref sheet.
 - The Dangerous Entity colors should be used for anything **actively threatening** the cats or if the cats are described as feeling threatened.  If an eagle is diving at a cat, it should be colored as a dangerous entity.  If an eagle is just flying through the sky minding it's business, then it should be colored like an eagle.  These colors can also be used for nonliving things, such as suspicious paw prints.
 
 - Non-aggressive animals **that aren't cats** should be drawn with realistic colors.
+
+![gen_hunt_rabbit](https://github.com/ClanGenOfficial/clangen/assets/115410010/f82cb21e-3623-427e-8236-21d1ffcb9a64)
+![fst_hunt_squirrelchase](https://github.com/ClanGenOfficial/clangen/assets/115410010/c2508326-85e5-4de9-98ae-282309ba6ae7)
+![gen_hunt_strangerabbit](https://github.com/ClanGenOfficial/clangen/assets/115410010/01d2943b-7210-4642-98b1-2dd22b71d37c)
+
+_examples of non-aggressive animal coloring_
 
 > [!IMPORTANT]
 > When using gradients, please ensure that the gradient is always a straight up and down gradient, from the top color on the palette to the bottom color on the palette.  Make the gradient **very** gradual, there should not be a distinct separation of color.
