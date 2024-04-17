@@ -378,17 +378,21 @@ Dead cats receive a little extra stylization.  StarClan cats should appear wispy
 
 
 # UI Style Guide
-_by scribble (scribblecrumb)
+_by scribble (scribblecrumb)_
+
 #TODO: in progress
 
 ## Color Palettes
+#TODO: create ref sheet for all colors currently established, INCLUDE HEX
 
-## Margins and Other Rules
-
-## Basic Guidelines
+## Margins and Other Guidelines
+#TODO: talk about guidelines regarding the actual creation of new UI screens (margins, busy vs. empty, reuse of old elements, ect.)
 
 ## Overall Style
+#TODO: talk about wooden style and basic guides regarding color and linework
 
 ## Button Style
+#TODO: buttons specifically, talk about different button styles and their typical uses within the UI
 
 ## Other Established Element Styles
+#TODO: discuss the styles of other elements like borders, windows, frames, ect.
