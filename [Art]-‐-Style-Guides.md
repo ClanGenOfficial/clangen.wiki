@@ -88,9 +88,9 @@ While the colors can be quite straightforward with how they’re colored, there 
 Most pelts have a little gradient of lighter color on their chest, running all the way from the face to their front legs and bellies (on certain sprites).
 You’ll want to keep this gradient a subtle and smooth transition onto the other color. As a tip, it’s also usually better to use a different hue color for the lighter area than the base color for more interesting look, such as using pale **yellow** on an **orange** or **brown** pelt.
 
-![image](https://github.com/ClanGenOfficial/clangen/assets/115410010/5343a533-df3f-468a-958f-f5c9ec196743)
-
 > [!CAUTION]
+> ![image](https://github.com/ClanGenOfficial/clangen/assets/115410010/5343a533-df3f-468a-958f-f5c9ec196743)
+>
 > Here’s what you want to avoid - the gradient transition isn’t subtle or smooth enough, so it ends up looking more like a simple brushstroke than a gradient as intended. The lighter color is also the same hue as the base orange, so while it doesn’t look bad, it’s less vibrant than using a different hue would be.
 
 ### Individual Color Quirks:
