@@ -325,7 +325,6 @@ Cats are color-coded by status, follow the below ref sheet.
 
 ![gen_hunt_rabbit](https://github.com/ClanGenOfficial/clangen/assets/115410010/f82cb21e-3623-427e-8236-21d1ffcb9a64)
 ![fst_hunt_squirrelchase](https://github.com/ClanGenOfficial/clangen/assets/115410010/c2508326-85e5-4de9-98ae-282309ba6ae7)
-![gen_hunt_strangerabbit](https://github.com/ClanGenOfficial/clangen/assets/115410010/01d2943b-7210-4642-98b1-2dd22b71d37c)
 
 _examples of non-aggressive animal coloring_
 
