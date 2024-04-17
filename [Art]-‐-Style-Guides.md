@@ -290,6 +290,11 @@ _some examples of patrol sprites that include environments_
 >
 > ![clean_lines](https://github.com/ClanGenOfficial/clangen/assets/115410010/bc08929b-c605-476a-8d25-dc4aba291d8b)
 
+> [!TIP]
+> This graphic can serve as a helpful reference for drawing each age stage.  Keep in mind that apprentices generally look like small adults!
+>
+> ![age reference_clangen](https://github.com/ClanGenOfficial/clangen/assets/115410010/8e19bd81-d9f9-45ff-aa67-d781a3142ed3)
+
 
 ## Color Palettes 
 We work off of strict color palettes for cat silhouettes and other specific entities.  We do not use "normal" cat colors for cats shown in patrol sprites because we want the player to be able to "visualize" the cats from their patrol into the patrol sprite.  
