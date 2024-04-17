@@ -378,4 +378,17 @@ Dead cats receive a little extra stylization.  StarClan cats should appear wispy
 
 
 # UI Style Guide
-#TODO: scribble will write this
+_by scribble (scribblecrumb)
+#TODO: in progress
+
+## Color Palettes
+
+## Margins and Other Rules
+
+## Basic Guidelines
+
+## Overall Style
+
+## Button Style
+
+## Other Established Element Styles
