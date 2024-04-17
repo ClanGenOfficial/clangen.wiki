@@ -38,6 +38,12 @@ If applicable, add screenshots to help explain your problem.
 **Additional context**
 Add any other context about the issue here.
 
+# Game Config
+
 # Coding in Content
 ## Camp Backgrounds
 TODO: explain camp bg adding (Anju)
+
+## Accessories
+
+## Attributes
