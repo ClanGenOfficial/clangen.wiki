@@ -266,17 +266,17 @@ Patrol sprites are the images seen alongside the patrol text.  They're meant to 
 > Canvas size should always be 300x300 pixels!**
 
 ## Lineart and General Style
-We want to aim for semi-realism, a cartoon-y style is to be avoided.  Extraneous lines and details should be kept to a minimum, less is more!  An exception to this would be inner ear lines, these should generally be present, though still very minimal.
+- We want to aim for semi-realism, a cartoon-y style is to be avoided.  Extraneous lines and details should be kept to a minimum, less is more!  An exception to this would be inner ear lines, these should generally be present, though still very minimal.
 
-When possible, try to have the entire cat visible, but remember that when a prompt does not directly include a cat, it’s fine not to have a cat visible at all. In other words, it’s good practice to either have the entire cat visible or no cat visible, anything in between should be kept for rare exceptions.
+- When possible, try to have the entire cat visible, but remember that when a prompt does not directly include a cat, it’s fine not to have a cat visible at all. In other words, it’s good practice to either have the entire cat visible or no cat visible, anything in between should be kept for rare exceptions.
 
-Try to only include one cat in the image, unless a second cat is directly mentioned or a group is implied.
+- Try to only include one cat in the image, unless a second cat is directly mentioned or a group is implied.
 
-Generally avoid pupils for the cats, unless you feel it is absolutely necessary.
+- Generally avoid pupils for the cats, unless you feel it is absolutely necessary.
 
-Long fur is kept very “rounded” at the tips.  It shouldn’t feel too “spiky”.
+- Long fur is kept very “rounded” at the tips.  It shouldn’t feel too “spiky”.
 
-Environments should be kept minimal and ambiguous unless the patrol references a specific biome or environment.  If including an environment, try to avoid having it fill the entire canvas. These should be drawn in a lineless/mostly lineless and painterly style!
+- Environments should be kept minimal and ambiguous unless the patrol references a specific biome or environment.  If including an environment, try to avoid having it fill the entire canvas. These should be drawn in a lineless/mostly lineless and painterly style!
 
 ![pln_train_session1](https://github.com/ClanGenOfficial/clangen/assets/115410010/9ac2ddb8-3dcf-4a85-be04-f57977fb9aec)
 ![gen_med_gatheringgoldenrod_greenleaf1](https://github.com/ClanGenOfficial/clangen/assets/115410010/82690ae1-464b-4725-a9cd-827869a2abd5)
@@ -285,9 +285,10 @@ Environments should be kept minimal and ambiguous unless the patrol references a
 
 _some examples of patrol sprites that include environments_
 
-Line width should be kept to 1 px as much as possible.  This means removing any places where two pixels are side by side.  Just setting your brush to 1 px wide isn’t sufficient here (unless you’re using a program like aesprite that has pixel perfect settings), you’ll have to clean up your lineart manually.  
-
-![clean_lines](https://github.com/ClanGenOfficial/clangen/assets/115410010/bc08929b-c605-476a-8d25-dc4aba291d8b)
+> [!IMPORTANT]
+> Line width should be kept to 1 px as much as possible.  This means removing any places where two pixels are side by side.  Just setting your brush to 1 px wide isn’t sufficient here (unless you’re using a program like aesprite that has pixel perfect settings), you’ll have to clean up your lineart manually.  
+>
+> ![clean_lines](https://github.com/ClanGenOfficial/clangen/assets/115410010/bc08929b-c605-476a-8d25-dc4aba291d8b)
 
 
 ## Color Palettes 
@@ -295,22 +296,22 @@ We work off of strict color palettes for cat silhouettes and other specific enti
 
 Cats are color-coded by status, follow the below ref sheet.
 
-![clangen_patrol_sprite_palettes](https://github.com/ClanGenOfficial/clangen/assets/115410010/2c8ccae6-579e-476d-ab2e-a860d595871f)
+![clangen_patrol_sprite_palettes](https://github.com/ClanGenOfficial/clangen/assets/115410010/829fbbb0-458c-4902-a9b5-0cbaaf2bf2ff)
 
-As you can see, some ranks (app and med cat) have specific colors, while other ranks (like warrior and leader) have no specific colors.  If the patrol text does not refer to a cat as being an app or med cat, then you should use the "unspecified rank" colors.  There are multiple "unspecified rank" palettes to choose from in order to make it easy to distinguish multiple "unspecified rank" cats from each other.
+- As you can see, some ranks (app and med cat) have specific colors, while other ranks (like warrior and leader) have no specific colors.  If the patrol text does not refer to a cat as being an app or med cat, then you should use the "unspecified rank" colors.  There are multiple "unspecified rank" palettes to choose from in order to make it easy to distinguish multiple "unspecified rank" cats from each other.
 
-Dead cats are a little special in that they break our usual black lineart rules.  They have an extra lineart color that should be used sparingly.  The nose/mouth and eye lines should use this line color.  Any parts of their lineart that appear to be floating away, wispy, or dripping, should use this line color.  Always remember to gradient back into black lineart on the more "solid" parts of their body.  StarClan cats also come with two extra "star" colors.  Stars should be 1 or 2 pixel dots clustered throughout the pelt and should alternate between the two colors.
+- Dead cats are a little special in that they break our usual black lineart rules.  They have an extra lineart color that should be used sparingly.  The nose/mouth and eye lines should use this line color.  Any parts of their lineart that appear to be floating away, wispy, or dripping, should use this line color.  Always remember to gradient back into black lineart on the more "solid" parts of their body.  StarClan cats also come with two extra "star" colors.  Stars should be 1 or 2 pixel dots clustered throughout the pelt and should alternate between the two colors.
 
-Cats from other Clans receive a heavy black gradient.  This should cover nearly 2/3rds of their body.
+- Cats from other Clans receive a heavy black gradient.  This should cover nearly 2/3rds of their body.
 
-The Dangerous Entity colors should be used for anything **actively threatening** the cats or if the cats are described as feeling threatened.  If an eagle is diving at a cat, it should be colored as a dangerous entity.  If an eagle is just flying through the sky minding it's business, then it should be colored like an eagle.  These colors can also be used for nonliving things, such as suspicious paw prints.
+- The Dangerous Entity colors should be used for anything **actively threatening** the cats or if the cats are described as feeling threatened.  If an eagle is diving at a cat, it should be colored as a dangerous entity.  If an eagle is just flying through the sky minding it's business, then it should be colored like an eagle.  These colors can also be used for nonliving things, such as suspicious paw prints.
 
-Non-aggressive animals **that aren't cats** should be drawn with realistic colors.
+- Non-aggressive animals **that aren't cats** should be drawn with realistic colors.
 
 > [!IMPORTANT]
 > When using gradients, please ensure that the gradient is always a straight up and down gradient, from the top color on the palette to the bottom color on the palette.  Make the gradient **very** gradual, there should not be a distinct separation of color.
-
-![gradient_guide](https://github.com/ClanGenOfficial/clangen/assets/115410010/b47570a3-5032-4967-b66e-6a856aeee9e7)
+>
+> ![gradient_guide](https://github.com/ClanGenOfficial/clangen/assets/115410010/b47570a3-5032-4967-b66e-6a856aeee9e7)
 
 ## Drawing Twolegs and Monsters
 
@@ -333,17 +334,7 @@ Feel free to illustrate more "abstract" concepts as well, like scent trails or s
 ## Dead Cats
 Dead cats receive a little extra stylization.  StarClan cats should appear wispy and incorporeal, as though they are drifting apart.  They are also allowed stars.  Unknown Residence cats should appear misty and foggy, as though fading away.  Dark Forest cats should appear dirty and dripping, as though they've just dragged themselves out of blood and muck.  They can also feature scarring, which should be included in the lineart as solid black scars.
 
-![gen_med_ghost_star](https://github.com/ClanGenOfficial/clangen/assets/115410010/b84ce6c5-f218-48fb-baa1-a2e3b21bff63)
-
-_StarClan_
-
-![friendlyghost_INTRO](https://github.com/ClanGenOfficial/clangen/assets/115410010/54b7a833-3882-4b53-8006-9c9189ad9ad0)
-
-_Unknown Residence_ 
-
-![gen_train_warriorapp_darkforestlocked2](https://github.com/ClanGenOfficial/clangen/assets/115410010/3e61bc4e-2c3c-481e-8bf1-0c2b24215f9e)
-
-_Dark Forest_
+![dead_cat_comparison_clangen](https://github.com/ClanGenOfficial/clangen/assets/115410010/1a1e3c89-5a51-4ebd-b0a2-92de5ba68e51)
 
 
 # UI Style Guide
