@@ -148,9 +148,6 @@ Any linework that goes outside the cat sprite silhouette should be black, any li
 > ![image](https://github.com/ClanGenOfficial/clangen/assets/115410010/b53eeb06-1bfe-40df-8b08-46be799e871c)
 
 
-
-#TODO: unfinished
-
 # Camp BGs Style Guide
 _by scribble (scribblecrumb)_
 
