@@ -43,7 +43,7 @@ To find out what patrol sprites are currently needed for the game, you can check
 
 These spreadsheets and drive folders are only shared within the developer section of our Discord, for the sake of security (it wouldn't be fun if random people edited things they shouldn't).  If you already have a developer role on the Discord, just head over to the Patrol Sprites forum to find those links.  If you do not have a dev role, then this is a case where you will need to either be accepted as an Apprentice Dev through applying or you will need to make at least one accepted Pull Request.
 
-[Patrol Sprite Style Guide](https://github.com/ClanGenOfficial/clangen/wiki/%5BArt%5D-%E2%80%90-Style-Guide#patrol-sprite-style-guide)
+[Patrol Sprite Style Guide](https://github.com/ClanGenOfficial/clangen/wiki/%5BArt%5D-%E2%80%90-Style-Guides#patrol-sprite-style-guide)
 
 ## User Interface
 #TODO: explain file names for buttons (hover, unavailable)
