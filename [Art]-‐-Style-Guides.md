@@ -118,7 +118,15 @@ Having semi-transparent parts in your white patches design is totally ok. Howeve
 When you draw out the shape of the patches, try to give them more depth by following the imagined shape of the cat! In this example, the patches on the first image **look very flat**, because they ignore the curve of the cat’s back and neck towards the camera and how that alters shapes. The second image shows the patches looking more natural because they **curve slightly according to how the cat’s 3D depth would be imagined.**
 
 # Accessory Style Guide
-#TODO: don't think this has ever been written? write it (scribble is gonna write it)
+_by scribble (scribblecrumb)_
+
+Accessories (Accs) range from collars to leaves scattered through fur. We want to take care that any new accessories follow these guidelines:
+- Do not obscure a significant amount of the cat (at most 1/3 of the cat may be covered)
+- Natural accs (plants, feathers, ect.) should be attached to the cat in a believable way.  There is some suspension of disbelief when it comes to the attachment of these accs, but we do want to keep it within the realm of believablility.  This mostly pertains to the ability of cats to tie knots or obtain rope/string.  For the most part we want to avoid necklaces or "jewelry"-like accs.  However, if you have a good explanation for an acc that disobeys this rule then feel free to present it!  Nothing is ever completely out of the question.
+- Avoid making natural accs out of plants that are outright poisonous to cats, unless there is canon evidence for warrior cats interacting with it positively.
+- Do not create feather accs that place the feathers near the head/ears.  While there is much nuance and discussion to be had surrounding the use of feather decorations within Warriors fanworks, we have decided to allow feather accs as long as they are not attached to the head of the cat.
+
+#TODO: unfinished
 
 # Camp BGs Style Guide
 _by scribble (scribblecrumb)_
