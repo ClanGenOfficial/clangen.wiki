@@ -276,17 +276,20 @@ These were created for people asking for advice on the Discord, but I figure the
 
 
 # Patrol Sprite Style Guide
-_by scribble_
+_by scribble (scribblecrumb)_
 
 Patrol sprites are the images seen alongside the patrol text.  They're meant to be demonstrative of the patrol text.
 
 [Patrol Sprite Workflow](https://github.com/ClanGenOfficial/clangen/wiki/%5BArt%5D-%E2%80%90-Basic#patrol-sprites)
 
 > [!IMPORTANT]
-> Canvas size should always be 300x300 pixels!**
+> Canvas size should always be 300x300 pixels!
 
 ## Lineart and General Style
-- We want to aim for semi-realism, a cartoon-y style is to be avoided.  Extraneous lines and details should be kept to a minimum, less is more!  An exception to this would be inner ear lines, these should generally be present, though still very minimal.
+- We want to aim for semi-realism, a cartoon-y style is to be avoided.  Extraneous lines and details should be kept to a minimum, less is more!  
+
+> [!IMPORTANT]
+> An exception to this would be inner ear lines, these should generally be present, though still very minimal.
 
 - When possible, try to have the entire cat visible, but remember that when a prompt does not directly include a cat, it’s fine not to have a cat visible at all. In other words, it’s good practice to either have the entire cat visible or no cat visible, anything in between should be kept for rare exceptions.
 
@@ -300,7 +303,7 @@ Patrol sprites are the images seen alongside the patrol text.  They're meant to 
   
 ![fst_hunt_foxgray_leaf-fallscavenge](https://github.com/ClanGenOfficial/clangen/assets/115410010/7b6e784e-b9b8-4611-9010-ca8f0d227eee)
 
-_An example of the level of gore we allow._
+> _An example of the level of gore we allow._
 
 - Border lines are generally drawn as straight, white, dash lines.
 
@@ -313,7 +316,7 @@ _An example of the level of gore we allow._
 ![mtn_train_stuck](https://github.com/ClanGenOfficial/clangen/assets/115410010/53769af9-e5ef-409c-bb9a-03e5ebd75ce3)
 ![pln_med_herblocation2](https://github.com/ClanGenOfficial/clangen/assets/115410010/0215cd84-3b29-4b02-81c3-4ea88d7e95cc)
 
-_some examples of patrol sprites that include environments_
+> _some examples of patrol sprites that include environments_
 
 > [!IMPORTANT]
 > Line width should be kept to 1 px as much as possible.  This means removing any places where two pixels are side by side.  Just setting your brush to 1 px wide isn’t sufficient here (unless you’re using a program like aesprite that has pixel perfect settings), you’ll have to clean up your lineart manually.  
@@ -346,7 +349,7 @@ Cats are color-coded by status, follow the below ref sheet.
 ![gen_hunt_rabbit](https://github.com/ClanGenOfficial/clangen/assets/115410010/f82cb21e-3623-427e-8236-21d1ffcb9a64)
 ![fst_hunt_squirrelchase](https://github.com/ClanGenOfficial/clangen/assets/115410010/c2508326-85e5-4de9-98ae-282309ba6ae7)
 
-_examples of non-aggressive animal coloring_
+> _examples of non-aggressive animal coloring_
 
 > [!IMPORTANT]
 > When using gradients, please ensure that the gradient is always a straight up and down gradient, from the top color on the palette to the bottom color on the palette.  Make the gradient **very** gradual, there should not be a distinct separation of color.
