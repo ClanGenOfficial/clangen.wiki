@@ -18,3 +18,6 @@
 
 # Pronoun Tags
 #TODO: transfer info from pronoun tag doc
+
+# Tag Lists
+#TODO: universal tag lists, i.e. conditions, traits, skills, ages, ranks, ect.  Things that are mostly universal to all formats.
