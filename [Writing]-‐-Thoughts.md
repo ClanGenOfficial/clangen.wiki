@@ -1,6 +1,3 @@
-anything not covered under patrol and moon events can go here, unless it's large enough to warrant it's own page
-
-# Thoughts
 _by summoner (clownthoughts)_
 
 This is a very simple guide to adding or editing thoughts within the developmental version of ClanGen.
