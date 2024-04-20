@@ -21,3 +21,5 @@
 
 # Tag Lists
 #TODO: universal tag lists, i.e. conditions, traits, skills, ages, ranks, ect.  Things that are mostly universal to all formats.
+
+# Name Guidelines
