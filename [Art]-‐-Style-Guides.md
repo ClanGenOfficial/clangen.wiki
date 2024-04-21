@@ -313,10 +313,15 @@ Patrol sprites are the images seen alongside the patrol text.  They're meant to 
 
 ![pln_train_session1](https://github.com/ClanGenOfficial/clangen/assets/115410010/9ac2ddb8-3dcf-4a85-be04-f57977fb9aec)
 ![gen_med_gatheringgoldenrod_greenleaf1](https://github.com/ClanGenOfficial/clangen/assets/115410010/82690ae1-464b-4725-a9cd-827869a2abd5)
-![mtn_train_stuck](https://github.com/ClanGenOfficial/clangen/assets/115410010/53769af9-e5ef-409c-bb9a-03e5ebd75ce3)
-![pln_med_herblocation2](https://github.com/ClanGenOfficial/clangen/assets/115410010/0215cd84-3b29-4b02-81c3-4ea88d7e95cc)
+![pln_bord_tunnel](https://github.com/ClanGenOfficial/clangen/assets/115410010/d8ffeef5-04ff-4b03-94ca-1a691c3b48e1)
+![mnt_hunt_newcat_leaf-barecatcryhostile1](https://github.com/ClanGenOfficial/clangen/assets/115410010/e98d3800-6c1a-49dd-a5d8-be6c6084de63)
 
 > _some examples of patrol sprites that include environments_
+
+- Don't be afraid to make patrol sprites that are purely environmental and feature no animals at all
+
+![mnt_bord_waterfall](https://github.com/ClanGenOfficial/clangen/assets/115410010/bd2fb621-b662-4d5a-86aa-f6b92d81868e)
+![fst_hunt_twolegplace](https://github.com/ClanGenOfficial/clangen/assets/115410010/79a1b423-1c3e-4843-bd59-a85792c7654b)
 
 > [!IMPORTANT]
 > Line width should be kept to 1 px as much as possible.  This means removing any places where two pixels are side by side.  Just setting your brush to 1 px wide isn’t sufficient here (unless you’re using a program like aesprite that has pixel perfect settings), you’ll have to clean up your lineart manually.  
@@ -348,6 +353,8 @@ Cats are color-coded by status, follow the below ref sheet.
 
 ![gen_hunt_rabbit](https://github.com/ClanGenOfficial/clangen/assets/115410010/f82cb21e-3623-427e-8236-21d1ffcb9a64)
 ![fst_hunt_squirrelchase](https://github.com/ClanGenOfficial/clangen/assets/115410010/c2508326-85e5-4de9-98ae-282309ba6ae7)
+![fst_train_porcupine](https://github.com/ClanGenOfficial/clangen/assets/115410010/2c2ec383-6ad4-4432-9fc8-e76d832f0830)
+![mtn_hunt_shrew](https://github.com/ClanGenOfficial/clangen/assets/115410010/eb6a841c-3e3f-431c-888f-80dbcdffd814)
 
 > _examples of non-aggressive animal coloring_
 
