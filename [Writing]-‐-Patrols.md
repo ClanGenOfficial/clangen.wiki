@@ -22,13 +22,13 @@ This is a good starting point for writing your own patrols.
 		"apprentice": [0, 6],
 		"medicine cat apprentice": [0, 6],
 		"medicine cat": [0, 6],
-		"deputy": [0, 6]
+		"deputy": [0, 6],
 		"warrior": [0, 6],
 		"leader": [0, 6],
 		"healer cats": [0, 6],
 		"normal adult": [0, 6],
 		"all apprentices": [0, 6]
-	}
+	},
 	"weight": 20,
 	"chance_of_success": 50,
 	"relationship_constraint": [],
