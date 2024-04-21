@@ -194,7 +194,7 @@ This is a good starting point for writing your own outcomes.
 			"scars": [],
 			"no_results": false
 }
-]
+],
 	"history_text": {
 		"reg_death": "m_c died while on a patrol.",
 		"lead_death": "died on patrol",
