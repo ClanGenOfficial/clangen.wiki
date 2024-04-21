@@ -318,7 +318,7 @@ Patrol sprites are the images seen alongside the patrol text.  They're meant to 
 
 > _some examples of patrol sprites that include environments_
 
-- Don't be afraid to make patrol sprites that are purely environmental and feature no animals at all
+- Don't be afraid to make patrol sprites that are purely environmental and feature no/minimal animals
 
 ![mnt_bord_waterfall](https://github.com/ClanGenOfficial/clangen/assets/115410010/bd2fb621-b662-4d5a-86aa-f6b92d81868e)
 ![fst_hunt_twolegplace](https://github.com/ClanGenOfficial/clangen/assets/115410010/79a1b423-1c3e-4843-bd59-a85792c7654b)
@@ -379,6 +379,13 @@ Feel free to illustrate more "abstract" concepts as well, like scent trails or s
 
 ![gen_train_ghost](https://github.com/ClanGenOfficial/clangen/assets/115410010/267a171d-c32c-4924-9cbe-dff38bd485da)
 ![gen_hunt_mouse](https://github.com/ClanGenOfficial/clangen/assets/115410010/ca5ad052-e940-449b-87a6-987808badc2d)
+
+We encourage you to play with perspective as well as close-ups/zoom-outs!  
+
+![gen_train_huntingromance1](https://github.com/ClanGenOfficial/clangen/assets/115410010/a6b5e085-b0da-48bc-bf82-a93f553c706a)
+![gen_train_vision4](https://github.com/ClanGenOfficial/clangen/assets/115410010/b7d62043-1539-4791-8589-263f7f1b4050)
+![train_general_intro](https://github.com/ClanGenOfficial/clangen/assets/115410010/d4083ab5-6f34-4825-95c6-6afa1b20be75)
+![gen_flower_date_warrior_warrior](https://github.com/ClanGenOfficial/clangen/assets/115410010/8986b7f6-1dc8-4578-b6e7-d0fdb77b8d30)
 
 
 ## Dead Cats
