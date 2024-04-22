@@ -138,6 +138,14 @@ How to make sure your patrol_id is unique:
 ***
 
 ### types: list[str]
+> This controls the type of patrol
+
+| string           |                                          |
+|------------------|------------------------------------------|
+| "hunting"        | hunting patrol                           |
+| "herb_gathering" | herb_gathering (ie, medicine cat) patrol |
+| "border"         | border patrol                            |
+| "training"       | training patrol                          |
 
 [Back to Patrol Template](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#patrol-template)
 
