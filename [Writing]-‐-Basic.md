@@ -231,7 +231,7 @@ When in doubt, please ask for feedback! We have multiple disabled contributors o
 "key2": "don't forget that key-value pairs need commas between them!",
 "key3": {
   "you": "can even put dictionaries",
-  "inside": "other dictionaries!
+  "inside": "other dictionaries!"
 }
 }
 ```
