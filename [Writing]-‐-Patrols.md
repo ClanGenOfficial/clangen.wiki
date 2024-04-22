@@ -9,6 +9,8 @@ When considering patrols, keep in mind challenge vs reward. That isn't to say ce
 
 >[!TIP]
 >If you are new to patrol writing, I recommend going through the [Full Featured Patrol Example](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#full-featured-patrol-example) line by line and reading the following parameter explanations as you do.
+>
+>Likewise, before beginning, be sure to at least read the first section of [Coding Terms for Writers to Know](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Basic#coding-terms-for-writers-to-know). This explains much of the terminology used here.
 
 ## Patrol Template
 This is a good starting point for writing your own patrols. 
