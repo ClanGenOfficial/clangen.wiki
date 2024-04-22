@@ -228,7 +228,11 @@ When in doubt, please ask for feedback! We have multiple disabled contributors o
 {
 "key0": "I am the key's value",
 "key1": ["Values", "can", "be", "lists", "too"],
-"key2": "don't forget that key-value pairs need commas between them!"
+"key2": "don't forget that key-value pairs need commas between them!",
+"key3": {
+  "you": "can even put dictionaries",
+  "inside": "other dictionaries!
+}
 }
 ```
 - integer [int] - A number.  This cannot be a decimal.
