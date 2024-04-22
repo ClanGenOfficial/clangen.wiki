@@ -628,6 +628,33 @@ What each parameter does, and what the options are for outcomes.
 >
 >[Back to Outcome Block Template](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#outcome-block-template)
 
+### outsider_rep
+> This parameter is used for **all** patrols that involve new_cats, loners, and rogues (regardless of if the new cat joins, or if the loner or rogue is even open to joining the clan). It changes the reputation the player Clan has among outsiders, those who don't belong to any Clan. 
+> If the player Clan has a welcoming reputation (above 71), new_cat patrols tagged with the ["new_cat" tag](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#tags-liststr) have a increased chance to appear, and will be generated from the resources/dicts/patrols/new_cat_welcoming.json. 
+> If the player Clan has a neutral reputation (between 31 to 70), new_cat patrols have no increased or deceased chance to appear, and will be generated from the resources/dicts/patrols/new_cat.json.
+> If the player Clan has a hostile reputation (from 1 to 30), new_cat patrols have a decreased chance to appear, and will be generated from the resources/dicts/patrols/new_cat_hostile.json.
+>
+> The exception to this is if the player Clan has less than 20 cats. If the player Clan is small, the chance to get a new_cat patrol is overridden and becomes equal to the chance of the welcoming reputation. However, the new_cat patrols that are generated with the small_clan chance will still be generated from the json that is appropriate to the Clan's reputation.
+>
+> Patrols that encounter outsiders without using the new_cat code or tag can effect outsider_rep without being a new-cat patrol. 
+
+Outsider reputation changes
+> Defaults:
+> | Outcome type          | Change                  |
+> |-----------------------|-------------------------|
+> | Success               | 1                       |
+> | Failure               | 1 or 0                  |
+> | Antagonize success    | -2                      |
+> | Antagonize failure    | -1 or 0                 |
+>
+> Please check with the other developers before changing from these defaults. However, there are lots of reasons why outsider_rep might be effected more or less than these defaults. For example, rescuing a mother cats and her newborn kittens may have a greater positive effect on a Clan's reputation than allowing random loner number 27 to join the Clan.
+
+>[Back to Outcome Block Template](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#outcome-block-template)
+
+### other_clan_rep
+>
+>[Back to Outcome Block Template](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#outcome-block-template)
+
 ***
 
 # Minimal Patrol Example
