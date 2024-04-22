@@ -126,6 +126,10 @@ No NSFW patrol_ids. No exceptions even if it's funny.
 [Back to Patrol Template](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#patrol-template)
 
 ### types: list[str]
+
+[Back to Patrol Template](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#patrol-template)
+
+### tags: list[str]
 >Tags are used for some filtering purposes, and some odd-and-ends. Tags never affect outcome. 
 
 | tag            | use                                                                                                                                                                                                                                                                                                                   |
