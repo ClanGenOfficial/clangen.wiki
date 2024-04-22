@@ -265,6 +265,8 @@ How to make sure your patrol_id is unique:
 
 [Back to Patrol Template](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#patrol-template)
 
+***
+
 ## Outcome Block Template
 This is a good starting point for writing your own outcomes.
 
@@ -329,27 +331,35 @@ What each parameter does, and what the options are for outcomes.
 
 ***
 
-**text: str**
+###text: str
 >The displayed text. Unlike intro text, can include stat cat (s_c) and new cat (n_c:{index}) names.
+>
+>[Back to Outcome Block Template](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#outcome-block-template)
 
 ***
 
-**exp: int**
+###exp: int
 >The amount of exp cats receive (sorta). The exact amount also depends on the number of cats and current EXP levels, but in general, a higher number here means more exp. If exp is 0, no exp will be given. 
+>
+>[Back to Outcome Block Template](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#outcome-block-template)
 
 ***
 
-**stat_skill: List[str]**
+###stat_skill: List[str]
 >Optional. Including this "stat_skill" or "stat_trait" makes this a stat outcome, which can only occur if a stat cat can be found. Requires stat cats to have at least one of these skills. For s_c to be used anywhere in the outcome, "stat_skill" or "stat_trait" must be included. See elsewhere for skill formatting. 
+>
+>[Back to Outcome Block Template](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#outcome-block-template)
 
 ***
 
-**stat_trait: List[str]**
+###stat_trait: List[str]
 >Optional. Including this "stat_skill" or "stat_trait" makes this a stat outcome, which can only occur if a stat cat can be found. Requires stat cats to have one of these traits. For s_c to be used anywhere in the outcome, "stat_skill" or "stat_trait" must be included.
+>
+>[Back to Outcome Block Template](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#outcome-block-template)
 
 ***
 
-**can_have_stat: List[str]**
+###can_have_stat: List[str]
 >Optional, although strongly encouraged for all outcomes (it helps with readability and catching errors). Overrides default behavior or adds additional requirements for stat_cat picking. 
 >
 >Default behavior: 
@@ -375,9 +385,12 @@ What each parameter does, and what the options are for outcomes.
 | "app"    | Stat cat must be an apprentice. Note that this doesn't override default behavior, only adds an additional requirement.                             |
 | "healer" | Stat cat must be a medicine cat or medicine cat apprentice. Note that this doesn't override default behavior, only adds an additional requirement. |
 
+>
+>[Back to Outcome Block Template](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#outcome-block-template)
+
 ***
 
-**lost_cats: List[str]**
+###lost_cats: List[str]
 >Optional. Indicates which cats will become lost. 
 
 | string   |                                                   |
@@ -390,9 +403,12 @@ What each parameter does, and what the options are for outcomes.
 | "patrol" | The entire patrol becomes lost                    |
 | "multi"  | Multiple, but not all, of the patrol becomes lost |
 
+>
+>[Back to Outcome Block Template](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#outcome-block-template)
+
 ***
 
-**dead_cats: List[str]**
+###dead_cats: List[str]
 >Optional. Indicates which cats will die.
 
 | string   |                                                   |
@@ -405,9 +421,12 @@ What each parameter does, and what the options are for outcomes.
 | "patrol" | The entire patrol will die                    |
 | "multi"  | Multiple, but not all, of the patrol will die |
 
+>
+>[Back to Outcome Block Template](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#outcome-block-template)
+
 ***
 
-**injury: List[Dict[str, various]]**
+###injury: List[Dict[str, various]]
 >Optional. Indicates which cats get injured, and how. In classic mode, there are no conditions, so you can include a "scars" line to scar the cat instead. You can include as many of the following blocks (in a list) as you want. 
 >
 >```py
@@ -452,10 +471,12 @@ What each parameter does, and what the options are for outcomes.
 | true  | Cat will be given the condition, but it will not show up in results, and any given history_text will not be used (default history text will be used instead). Designed for giving conditions to new cats, but you might find other uses for it. |
 | false | Default. A "got" message will appear in patrols results, and any given history text will be used.                                                                                                                                               |
 
+>
+>[Back to Outcome Block Template](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#outcome-block-template)
 
 ***
 
-**history_text: Dict[str, str]**
+###history_text: Dict[str, str]
 >Optional, but it should be included if any death or injury is indicated. Controls the history-text for scars and death. 
 >
 >Format:
@@ -470,9 +491,12 @@ What each parameter does, and what the options are for outcomes.
 | "lead_death" | Death history text for leaders. Sentence fragment.  |
 | "scar"       | Scar history. Whole sentence.                       |
 
+>
+>[Back to Outcome Block Template](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#outcome-block-template)
+
 ***
 
-**relationships: List[Dict[str, various]]**
+###relationships: List[Dict[str, various]]
 >Optional. Indicates effect on cat relationships. You can include as many of the following blocks as you want, in a list
 >
 >```
@@ -538,9 +562,12 @@ What each parameter does, and what the options are for outcomes.
 |---------------|--------------------------------------------------------------------------------------------------------------------------------|
 | {any integer} | The amount the relationship will be affected. 5 is a normal amount, and 15 is a large amount. Try to stay within those bounds. |
 
+>
+>[Back to Outcome Block Template](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#outcome-block-template)
+
 ***
 
-**new_cat: List[List[str]]**
+###new_cat: List[List[str]]
 >Optional. Adds a new cat, either joining the clan or as an outside cat. 
 >
 >Format:
@@ -574,14 +601,22 @@ What each parameter does, and what the options are for outcomes.
 | "parent:{index},{index}"                    | You can include one or two biological parents. Parents must be created BEFORE children, so the parent details must be listed before the children. If you mark parents, and the child(ren) are young enough, one will be given the "recovering from birth" condition.                                                                                                 |
 | "mate:{index},{index}"                      | Indexes of mates. Mates must be created BEFORE the cat with this tag. You can also specify patrol-cats (p_l, r_c, or s_c)                                                                                                                                                                                                                                            |
 
+>
+>[Back to Outcome Block Template](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#outcome-block-template)
+
 ***
 
-**art: str**
+###art: str
 >Optional. Name of outcome-specific art, without file extension. If no art is specified, the intro art will be used. 
+>
+>[Back to Outcome Block Template](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#outcome-block-template)
 
-**art_clean: str**
+###art_clean: str
 >Optional. Name of non-gore outcome-specific art, without file extension. Adding a clean version of the art marks the normal version as containing gore. 
+>
+>[Back to Outcome Block Template](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#outcome-block-template)
 
+***
 
 # Minimal Patrol Example
 This is a perfectly good patrol, with the bare minimum features needed!
