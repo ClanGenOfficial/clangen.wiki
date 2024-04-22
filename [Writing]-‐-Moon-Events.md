@@ -30,11 +30,12 @@ Events that cause injury/illness, death, allow new cats to join the clan, and po
         "kit": False,
         "new_name": False,
         "litter": False,
-        "backstory": None
-        "reputation": None
-        "accessories": None
+        "backstory": None,
+        "reputation": None,
+        "accessories": None,
     },
 ```
+#TODO: explain parameters
 
 # Condition Events
 #TODO: recovery, get, and risk strings
