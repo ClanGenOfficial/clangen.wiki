@@ -86,7 +86,7 @@ This is where the text that will be displayed in-game is placed, current abbrevi
 **HAS_INJURIES:**            
 Constraints the thought to only occur if m_c (the cat that is thinking the thought) or r_c (the cat that is being thought about) has a certain condition (either illness or injury).
 
-> [Illness Tag List](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Basic#illnesses)>
+> [Illness Tag List](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Basic#illnesses)
 >
 > [Injury Tag List](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Basic#injuries)
 
