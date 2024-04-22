@@ -1,5 +1,7 @@
 # Guidelines
-#TODO: guidelines for the actual content of patrols
+When considering patrols, keep in mind challenge vs reward. That isn't to say certain patrol events should necessarily be locked behind certain patrol sizes, but try to imagine what a group of cats that size would do in a given situation, and how likely it would be for them to succeed in whatever it is they're trying to do. If making large size and small sized variants of the same patrol, it's encouraged to give different outcomes even if the success chance is the same for both variants. For example, 6 cats have very different options for dealing with an owl than 2 cats do.
+
+[Full ClanGen writing universal guidelines](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Basic#the-basics)
 
 # Formatting
 #TODO: transfer info from patrol [redux doc](https://docs.google.com/document/d/1Vuyclyd40mjG7PFXtl0852DlkcxIiyi_uIWxyi41sbI/edit)
@@ -76,10 +78,39 @@ This is a good starting point for writing your own patrols.
 ## By Parameter - Patrol
 What each parameter does, and what the options are for patrol.
 
-**patrol_id:str**
+### patrol_id:str
 >patrol_id is a unique string used to identify the patrol. It does not affect patrol behavior, but it allows us to easily find patrols.
 
-**biome: list[str]**
+> A patrol_id is formatted as following: biome_type_enemy_seasondescription# enemy and season are optional (some patrols do not have a specific enemy or season) # is a number at the end of the descriptive section starting at 1 and incrementing up. 
+>- If you are making new_cat or other_clan patrols, please include if the patrol is hostile/neutral/welcoming or hostile/neutral/allies in the ID
+>- If the patrol is under some kind of constraint, like being skill locked or relationship locked, please indicate that in the ID 
+
+| Abbreviations |      Meaning                     |
+|---------------|----------------------------------|
+| mtn           | appears in the mountainous biome |
+| pln           | appears in the plains biome      |
+| fst           | appears in the forest biome      |
+| bch           | appears in the beach biome       |
+| wtlnd         | appears in the wetlands biome    |
+| dst           | appears in the desert biome      |
+| gen           | appears in any biome             |
+| hunt          | hunting type patrol              |
+| bord          | border type patrol               |
+| train         | training type patrol             |
+| med           | herb gathering type patrol       |
+
+Example:
+>fst_hunt_foxgray_leafbarescavenge_huntinglocked3 is a hunting patrol in the forest biome, involves a gray fox, and takes place in leafbare. The word scavenge tells us it's about a gray fox scavenging something, huntinglocked indicates it's locked behind p_l having the hunting skill, and 3 tells us it is the third variant of this patrol that exists in the game. 
+
+How to make sure your patrol_id is unique
+> ctrl (or command) + f through the .json file you're writing the patrol into. As each patrol_id contains the biome & type within it and we have different jsons for different biomes/patrol types/seasons, if your potential patrol_id isn't in the json already, your patrol_id will be unique
+
+No NSFW patrol_ids. No exceptions even if it's funny.
+
+
+[Back to Patrol Template](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#patrol-template)
+
+### biome: list[str]
 >This controls the biome the patrol appears in. 
 
 | string        | use                              |
@@ -88,9 +119,13 @@ What each parameter does, and what the options are for patrol.
 | "plains"      | appears in the plains biome      |
 | "forest"      | appears in the forest biome      |
 | "beach"       | appears in the beach biome       |
+| "wetlands"    | appears in the wetlands biome    |
+| "desert"      | appears in the desert biome      |
 | "any"         | appears in any biome             |
 
-**types: list[str]**
+[Back to Patrol Template](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#patrol-template)
+
+### types: list[str]
 >Tags are used for some filtering purposes, and some odd-and-ends. Tags never affect outcome. 
 
 | tag            | use                                                                                                                                                                                                                                                                                                                   |
@@ -103,19 +138,29 @@ What each parameter does, and what the options are for patrol.
 | "april_fools"  | Used to mark patrols that should only occur on april fools                                                                                                                                                                                                                                                            |
 | "new_years"    | Used to mark patrols that should only occur on new years.                                                                                                                                                                                                                                                             |
 
-**patrol_art: str**
+[Back to Patrol Template](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#patrol-template)
+
+### patrol_art: str
 >The name of displayed patrol art file, without any file extension.
 
-**patrol_art_clean: str**
+[Back to Patrol Template](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#patrol-template)
+
+### patrol_art_clean: str
 >If patrol_art contains gore, this line can hold a clean version. The existence of a non-empty string in this parameter marks the patrol art in "patrol_art" as explicit.
 
-**min_cats: int**
->Minimum total number of cats for this patrol.
+[Back to Patrol Template](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#patrol-template)
 
-**max_cats: int**
->Maximum total number of cats for this patrol.
+### min_cats: int
+>Minimum total number of cats for this patrol. An _integer_ (number) is needed here.
 
-**min_max_status: Dict[str, List[int]]**
+[Back to Patrol Template](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#patrol-template)
+
+### max_cats: int
+>Maximum total number of cats for this patrol. An _integer_ (number) is needed here.
+
+[Back to Patrol Template](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#patrol-template)
+
+### min_max_status: Dict[str, List[int]]
 >Optional. Allows specification of the minimum and maximum number of specific types of cats that are allowed on the patrol. The format for each dictionary entry is 
 >
 >"status_type" [min_value, max_value]
@@ -134,13 +179,19 @@ What each parameter does, and what the options are for patrol.
 | "normal adult"            | Total number of warriors, leaders and deputies                      |
 | "all apprentices"         | Total number of warrior apprentices and medicine cat apprentices.   |
 
-**weight: int**
+[Back to Patrol Template](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#patrol-template)
+
+### weight: int
 >Controls how common a patrol is. A "normal" patrol would be ~20. A lower number makes the patrol less common, and a higher number make the patrol more common
 
-**chance of success: int**
+[Back to Patrol Template](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#patrol-template)
+
+### chance of success: int
 >Control the chance for a patrol to succeed. Not an exact chance, since there are a lot of other factors (exp, skills) that affect the chance. Still, a higher number here indicates a higher chance to succeed. 
 
-**relationship_constraint: List[str]**
+[Back to Patrol Template](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#patrol-template)
+
+### relationship_constraint: List[str]
 >Optional. Only allows the patrol if the cats meet relationship constraints
 
 | relationship          |                                                                                                                                   |
@@ -157,14 +208,24 @@ What each parameter does, and what the options are for patrol.
 | "jealousy_{value}"    | Value is an integer between 0 and 100. Every patrol member must have more than {value} jealousy to all other patrol members.      |
 | "trust_{value}"       | Value is an integer between 0 and 100. Every patrol member must have more than {value} trust to all other patrol members.         |
 
-**pl_skill_constraint: List[str]**
->Optional. Only allow this patrol if the patrol leader (p_l) meets at least one of these skill requirements. See elsewhere for skill formatting. 
+[Back to Patrol Template](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#patrol-template)
 
-**intro_text: str**
+### pl_skill_constraint: List[str]
+>Optional. Only allow this patrol if the patrol leader (p_l) meets at least one of these skill requirements. Skills are formatted "_skillname_, _level_". See skills here: [Skill list](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Basic#skills)
+
+>Example: "pl_skill_constraint": ["TEACHER,1", "INSIGHTFUL,1", "KIT,1", "CAMP,1"],
+
+[Back to Patrol Template](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#patrol-template)
+
+### intro_text: str
 >The text that displays when the patrol first starts.
 
-**decline_text: str**
+[Back to Patrol Template](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#patrol-template)
+
+### decline_text: str
 >The text that displays if the patrol is declined (do not proceed)
+
+[Back to Patrol Template](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#patrol-template)
 
 ## Outcome Block Template
 This is a good starting point for writing your own outcomes.
