@@ -331,35 +331,35 @@ What each parameter does, and what the options are for outcomes.
 
 ***
 
-###text: str
+### text: str
 >The displayed text. Unlike intro text, can include stat cat (s_c) and new cat (n_c:{index}) names.
 >
 >[Back to Outcome Block Template](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#outcome-block-template)
 
 ***
 
-###exp: int
+### exp: int
 >The amount of exp cats receive (sorta). The exact amount also depends on the number of cats and current EXP levels, but in general, a higher number here means more exp. If exp is 0, no exp will be given. 
 >
 >[Back to Outcome Block Template](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#outcome-block-template)
 
 ***
 
-###stat_skill: List[str]
+### stat_skill: List[str]
 >Optional. Including this "stat_skill" or "stat_trait" makes this a stat outcome, which can only occur if a stat cat can be found. Requires stat cats to have at least one of these skills. For s_c to be used anywhere in the outcome, "stat_skill" or "stat_trait" must be included. See elsewhere for skill formatting. 
 >
 >[Back to Outcome Block Template](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#outcome-block-template)
 
 ***
 
-###stat_trait: List[str]
+### stat_trait: List[str]
 >Optional. Including this "stat_skill" or "stat_trait" makes this a stat outcome, which can only occur if a stat cat can be found. Requires stat cats to have one of these traits. For s_c to be used anywhere in the outcome, "stat_skill" or "stat_trait" must be included.
 >
 >[Back to Outcome Block Template](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#outcome-block-template)
 
 ***
 
-###can_have_stat: List[str]
+### can_have_stat: List[str]
 >Optional, although strongly encouraged for all outcomes (it helps with readability and catching errors). Overrides default behavior or adds additional requirements for stat_cat picking. 
 >
 >Default behavior: 
@@ -390,7 +390,7 @@ What each parameter does, and what the options are for outcomes.
 
 ***
 
-###lost_cats: List[str]
+### lost_cats: List[str]
 >Optional. Indicates which cats will become lost. 
 
 | string   |                                                   |
@@ -408,7 +408,7 @@ What each parameter does, and what the options are for outcomes.
 
 ***
 
-###dead_cats: List[str]
+### dead_cats: List[str]
 >Optional. Indicates which cats will die.
 
 | string   |                                                   |
@@ -426,7 +426,7 @@ What each parameter does, and what the options are for outcomes.
 
 ***
 
-###injury: List[Dict[str, various]]
+### injury: List[Dict[str, various]]
 >Optional. Indicates which cats get injured, and how. In classic mode, there are no conditions, so you can include a "scars" line to scar the cat instead. You can include as many of the following blocks (in a list) as you want. 
 >
 >```py
@@ -476,7 +476,7 @@ What each parameter does, and what the options are for outcomes.
 
 ***
 
-###history_text: Dict[str, str]
+### history_text: Dict[str, str]
 >Optional, but it should be included if any death or injury is indicated. Controls the history-text for scars and death. 
 >
 >Format:
@@ -496,7 +496,7 @@ What each parameter does, and what the options are for outcomes.
 
 ***
 
-###relationships: List[Dict[str, various]]
+### relationships: List[Dict[str, various]]
 >Optional. Indicates effect on cat relationships. You can include as many of the following blocks as you want, in a list
 >
 >```
@@ -567,7 +567,7 @@ What each parameter does, and what the options are for outcomes.
 
 ***
 
-###new_cat: List[List[str]]
+### new_cat: List[List[str]]
 >Optional. Adds a new cat, either joining the clan or as an outside cat. 
 >
 >Format:
@@ -606,12 +606,12 @@ What each parameter does, and what the options are for outcomes.
 
 ***
 
-###art: str
+### art: str
 >Optional. Name of outcome-specific art, without file extension. If no art is specified, the intro art will be used. 
 >
 >[Back to Outcome Block Template](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#outcome-block-template)
 
-###art_clean: str
+### art_clean: str
 >Optional. Name of non-gore outcome-specific art, without file extension. Adding a clean version of the art marks the normal version as containing gore. 
 >
 >[Back to Outcome Block Template](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#outcome-block-template)
