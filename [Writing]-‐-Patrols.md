@@ -3,6 +3,8 @@ When considering patrols, keep in mind challenge vs reward. That isn't to say ce
 
 #TODO: add some guidelines here for success chance and weights, just an idea of number baselines compared to the current patrol spread
 
+#TODO: add guidelines regarding tracking and requests sheets for art
+
 [Full ClanGen writing universal guidelines](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Basic#the-basics)
 
 # Formatting
