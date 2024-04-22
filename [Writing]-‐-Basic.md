@@ -1,20 +1,113 @@
-# General
-#TODO: introduction
+_by Tiri_
 
 ## The Basics
-#TODO: transfer info from Clangen Vibes section of bible
+
+- Clangen is a game that relies on random event generation. This means that whatever you're writing needs to function for all cats it might generate for, under all circumstances it can be generated in.
+  - No assumptions should be made about the gender of any cat. Nothing in the game is completely gender-locked, including pregnancy, so all text should take this into account.
+- Remember that the focus of this game is allowing players to build their own story! Most of the time, it’s better not to insert character motivations into the text. We want to leave space for the player to explain and expand upon the events that happen in the game. Of course, there are some trait, skill, rank, or age specific texts that can allow more personality to shine through
+- The Dark Forest is not fully implemented yet, and flavor text should not mention it too much at the moment. It exists, but there hasn't been a consensus on the exact implementation yet for things like training in the Dark Forest, or how exactly it operates in Clangen. For example, if it's a secret to all except those who are chosen to train there, or if it's well-known to all Clan cats.
+- If you have something you'd like to do with a patrol or event, but the code doesn't seem to have functionality for it yet, please let a coder know! 
 
 ## Warriors Terminology
-#TODO: transfer info from bible (include season spelling/capitalization here)
+
+### Seasons
+Do not capitalize, except when beginning a sentence.  
+Spell and hyphenate as:
+- newleaf 
+- greenleaf
+- leaf-fall
+- leaf-bare
+
+### Other Terms
+
+- **Clan** and **Clanmate** is always capitalized, even when Clan is a suffix
+- **Gathering** is always capitalized
+- **StarClan** is always capitalized
+- **Dark Forest** is always capitalized
+- **Thunderpath** is always capitalized
+
+- Use **Twolegs**, capitalized with no hyphen. The singular for Twolegs is Twoleg.
+- Use **fresh-kill**, always include hyphen
+- Use **crowfood**, not ‘rotten fresh-kill’
+- If you want the cats to swear, **fox-dung** and **mouse-dung** are always hyphenated
+
+### Warriors Idioms
+Try to use phrases from this list when you can instead of using "our" version of it. Just helps a bit with world-building!
+
+- We'll cross that river when we come to it
+- Caught two prey with one blow
+- Pain in the tail
+- Scaredy-mouse
 
 ## Other Animal Guidelines
-#TODO: transfer info from bible
+
+### What Animals to Include:
+- Warrior cats canonically doesn't take place in a real setting, having both cougars and English woodland creatures
+- Embrace this! Such wild additions to the game in the past include such favorites as including kea and elephant seals from New Zealand, wolverines from North America, wolves from Definitely Not England, and having swift, kit, and fennec foxes available to find in the desert! 
+- Some biomes may require further research in order to give them a diverse set of animals to encounter, such as wetlands and desert which are very different to the original warriors setting. So go wild finding cool animals from those biomes who you want to see in the game!
+- There are some restrictions here, however, such as:
+  - We use the European badger, not the American badger
+  - Red foxes are European red foxes, not North American. European red foxes are larger than North American
+
+### How Much Biological Accuracy to Include:
+- Please try and keep animals behaving in a way that is realistic to how they behave in real life. For example, while there are many fox patrols, unfortunately it isn't very realistic to have them befriend the cats (nor is it canonical, with Hollyleaf's fox kit trying to attack her even though she saved its life)
+- If you want to include fun biological facts, this is encouraged! For example, the various fox patrols all have different success likelihoods and have the text explain that particular fox species' size compared to a warrior, so swift foxes are less dangerous than red ones. 
+- For patrols: 
+  - Keep in mind that it's absolutely okay and encouraged to make certain animal encounters restricted to certain seasons, but that if it's possible to encounter an animal, it should be possible to encounter it with any size of patrol - i.e if introducing a dangerous predator, make sure it can still be encountered by single cat patrols, even if those patrols are very lethal and difficult.
+  - Keep in mind that the size of a patrol should have a major impact on how difficult things are to accomplish. For example, while any size of patrol can encounter the maned wolf in the plains biome, only a full 6 cat patrol can try to fight the maned wolf
+- There is a difference between venom and poison, as stated by the lovely Zabe: venom is if it bites you and you die, while poison is if you bite it and you die! It won't really matter, but if you want to spruce up your writing!
+
+### Animal Names:
+Some animals have multiple names that can refer to them, we want to keep our writing consistent by only using a single agreed upon name.  
+- Use cougar for mountain lions/cougars
+- Use crayfish for crayfish/crawdads/koura
+- Use deathjaws for alligators, crocodiles, and any other crocodylomorphs!
+
+- Badgers live in setts, not sets
+- For groups of animals, please use the correct word for a group of those animals, i.e a group of crows is a murder, a group of vultures is a parliament, etc. The sillier the group name, the better, get creative with it and remember that google is your friend!
+- For water-focused biomes like beach and wetlands, please list the type of fish you find, not simply that it is a fish, otherwise text for those biomes will become repetitive.  Get creative! There’s a lot of fish in the sea ;)
+
+## Biomes
+#TODO: leaving this for tiri to handle
 
 ## General Grammar/Writing Standards
-#TODO: transfer info from bible
+
+- Keep it simple!  We do not include direct dialogue within our events and we try to keep the word count of each event low.  
+- The classics:
+  - you're vs your
+    - "Your" is always possessive, while “you’re” = “you are”. If you aren’t sure whether “you’re” should be used in a sentence, imagine the same sentence with “you are” in place of “you’re/your” and see if it still makes sense.
+  - than vs then
+    - "Than" is used to compare things. For instance "I like cake better than pie." On the other hand, "then" relates to time. 1. "First I brushed my teeth, then I went to work." 2. "If there are no apples left, then please go to the store and get some."
+  - to vs too vs two
+    - “Too” means “in addition”, “as well”, or "excessively". For example, “Bluestar had some prey too.” Or, "The elder was too old to hunt." Two is, of course, only referring to the number. NGL my method for remembering “to” is just “if too should not be used” LOL but it’s kind of a “directional” word if that makes sense. Shows the relationship between two words, the opposite of “from”.
+  - its vs it's
+    - “Its” is always possessive. "It’s" is an abbreviation for “it is”. Again, if you’re not sure, try imagining the same sentence with “it is” in place of “its/it’s”.
+  - their vs they’re vs there
+    - "Their" is possessive. “Their tail”, “their prey”, etc. “There” refers to a place. “They’re” is an abbreviation for “they are”.
+  - affect vs effect
+    - Less common, but always seems to trip people up. “Affect” is a verb. “The poison has affected them quite strongly.” “Effect” is a noun. “They felt the effects of the poison quite strongly.”
+  - cats vs cat’s vs cats’
+    - Plurals and possessives! Basically, English grammar conventions are hell. I will try to make it not too confusing with the word cat as an example noun. "Cat's" = single cat, possessive. "The cat's tail." "Cats" = plural, multiple cats, not possessive. "The cats gathered around the High Rock." Cats' = plural possessive. "The cats' nests were lined with fresh moss." 
+    - For singular words that end in S, add an apostrophe to make them possessive. For instance, "the crocus' petals". For a possessive plural of a word that ends in S, add "es" to the end, then apostrophe. Random example sentence: "The actresses' rooms were located across the hall."
+    - Basically, anytime there's a possessive, you want an apostrophe in there somewhere. If the word ends in S, plural or singular, the apostrophe goes at the end. If the singular form of the word ends in S and it's a plural possessive, add "es" at the end, then apostrophe.  The exception to this is “it’s’ and “its”, where “its” is the possessive form and has no apostrophe.
+- All Clangen game text should follow normal grammar rules for capitalizing the first letter of a sentence, and trying to avoid spelling or grammar typos. We all make typos, don't worry! But this is one of the ways beta testing your new content can help you!
+- If you are struggling with remembering or understanding a grammar rule, even one that isn't mentioned in the above list, feel free to contact zabe#1117 on Discord for one on one help. Either DM or ping in the writing contributor thread, please!
+- The only exception to the above rule is Thoughts! Thoughts should be structured in such a way that they read as a full sentence if the cat’s name is read at the beginning.  For example: “Thinks about their past mistakes.” is the correct grammar for a Thought, as you could imagine a name at the beginning of the sentence and it would be grammatically correct.  However, the sentence should still be capitalized normally.
+Event and flavor text should always use Americanized spelling. 
+- Text should always use proper punctuation. Note that we are NOT using double spaces. There should only be a single space after all periods.
+- Text should be written in present tense, with the exception of history text and backstories being written in past tense. This is because patrols, events, and thoughts are happening to your cats at this present moment, while history text and backstories are a record of things that happened in the past.
+- We are using the Oxford comma. The Oxford comma is used for a list of three or more items. For instance: "He bought eggs, milk, and bread." This sentence uses the Oxford comma. "He bought eggs, milk and bread." This sentence does NOT use the Oxford comma. Please use the Oxford comma.
+- Advice for fixing typos: control + F and control + shift + F is your friend, and the computer is going to be able to scan the entire document to find every time you wrote “teh” instead of “the” much faster than you can. If you are trying to fix typos in game files in VSCode, you can also use the search tool (magnifying glass on the left sidebar) to find every instance of a specific typo across all files in the currently-open folder and rapidly find and replace. Very useful for patrols, which often have many different iterations of the same text across different files.
+- If a code abbreviation (such as o_c_n) needs an ‘a’ or ‘an’ to precede it, always use “a”.  We have code in place to dynamically adjust ‘a’ and ‘an’ depending on the word that replaces the abbreviation.
+- HTML tags for bolding and italicizing are usable. These tags are:
+  - `<i>` and `</i>` for italicizing
+  - `<b>` and `</b>` for bolding
+- Keeping a change log: as a writer, people are going to be super excited to experience what you write! Make sure to keep a rough record of what that might be, i.e Tiri has no idea how many fox patrols she has added total, but does know how many species are added are in what biomes, so that when she made the PR to merge them into the game she could mention their existence in the changelog for that PR.
+  - An easy way to keep track of your additions is with your commit titles and descriptions.  Making commits whenever you reach a ‘milestone’ of sorts and then titling it appropriately will leave you with a nice list of commits to review for your later change log.  When I bugfix, for example, I tend to make a commit every time I fix a bug and then title that commit with a short description of the bug I fixed.
+
 
 ## Being Mindful of Disabilities
-_by grif and scribble (scribblecrumb)_
+_by grif_
 
 When writing events related to permanent conditions, we need to be very mindful to avoid ableist rhetoric and inspiration sensationalism.  Some key points to avoid are as follows:
 
@@ -44,7 +137,21 @@ When writing events related to permanent conditions, we need to be very mindful 
 When in doubt, please ask for feedback! We have multiple disabled contributors on the team and they've lended us their valuable perspectives time and time again.
 
 ## Coding Terms for Writers to Know
-#TODO: transfer info from bible
+- string - Used to refer to a possible text option.  For example, patrol events have multiple outcomes and each of those outcomes are individual strings.
+- parameter - We use a lot of event formats that have multiple sections to fill out.  Each of these sections is referred to as a 'parameter' in coding language. You can think of it as directions that tell the code what the event is allowed to do.  So in the patrol format, you have the tag parameter, the event text parameter, the success outcomes parameter, the fail outcomes parameter, ect.
+- IDE - A code interpreter. These are programs that allow you to view, run, and edit code, they generally provide shortcuts and point out errors to help speed the process. 
+- json - a file type. We use these files to hold strings and other important game info.  Nearly all of the strings in the game are held in jsons. Some IDEs, like PyCharm or virtual studio code, are able to help you properly format and spot errors in jsons. I’d recommend using one of those IDEs to help streamline your process.
+
+- Github Terms 
+  - github desktop - An application that makes syncing, editing, and committing your code easier. This, along with an IDE, is highly recommended for anyone contributing to the Clangen game files.
+  - repository / repo - In many ways, you can think of a Git repository as a directory that stores all the files, folders, and content needed for Clangen. What it actually is, is the object database of the project, storing everything from the files themselves, to the versions of those files, commits, deletions, et cetera. Repositories are not limited by user, and can be shared and copied (see: fork).
+  - PR - a Pull Request (PR) is how you will merge your code into a repository. Pull requests ask the repo maintainers to review the commits made, and then, if acceptable, merge the changes upstream.
+merge - Taking the changes from one branch and adding them into another (traditionally master) branch. These commits are usually first requested via pull request before being merged by a project maintainer.
+  - pull - A “pull” happens when adding the changes to the master branch. 
+  - push - Updates a remote branch with the commits made to the current branch. You are literally “pushing” your changes onto the remote.
+  - origin - The conventional name for the primary version of a repository.
+  - fork - a fork is a copy of a repository.  This fork is unique to your github account and allows you to make edits without changing the original repository. 
+  - branch - A version of the repository that diverges from the main working project. Branches can be a new version of a repository, experimental changes, or personal forks of a repository for users to alter and test changes.
 
 # Pronoun Tags
 #TODO: transfer info from pronoun tag doc
