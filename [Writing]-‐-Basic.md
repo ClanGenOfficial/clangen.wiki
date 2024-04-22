@@ -258,15 +258,23 @@ Our events generally require writers to "tag" certain attributes.  These "tags" 
 > "claw-wound", "bite-wound", "cat bite", "beak bite", "snake bite", "rat bite", "tick bites", "blood loss", "broken jaw", "broken bone", "mangled leg", "dislocated joint", "joint pain", "sprain", "mangled tail", "bruises", "cracked pads", "sore", "phantom pain", "scrapes", "small cut", "torn pelt", "torn ear", "frostbite", "recovering from birth", "water in their lungs", "burn", "severe burn", "shock", "lingering shock", "shivering", "dehydrated", "head damage", "damaged eyes", "quilled by a porcupine", "broken back", "poisoned", "bee sting", "headache", "severe headache", "pregnant",
 
 Taggable Injury Pools:
-"battle_injury": ["claw-wound", "cat bite", "mangled leg", "mangled tail", "torn pelt"],
-"minor_injury": ["sprain", "sore", "bruises", "scrapes"],
-"blunt_force_injury": ["broken bone", "broken back", "head damage", "broken jaw"],
-"hot_injury": ["heat exhaustion", "heat stroke", "dehydrated"],
-"cold_injury": ["shivering", "frostbite"],
-"big_bite_injury": ["bite-wound", "broken bone", "torn pelt", "mangled leg", "mangled tail"],
-"small_bite_injury": ["bite-wound", "torn ear", "torn pelt", "scrapes"],
-"beak_bite": ["beak bite", "torn ear", "scrapes"],
-"rat_bite": ["rat bite", "torn ear", "torn pelt"]
+> "battle_injury": ["claw-wound", "cat bite", "mangled leg", "mangled tail", "torn pelt"],
+
+> "minor_injury": ["sprain", "sore", "bruises", "scrapes"],
+
+> "blunt_force_injury": ["broken bone", "broken back", "head damage", "broken jaw"],
+
+> "hot_injury": ["heat exhaustion", "heat stroke", "dehydrated"],
+
+> "cold_injury": ["shivering", "frostbite"],
+
+> "big_bite_injury": ["bite-wound", "broken bone", "torn pelt", "mangled leg", "mangled tail"],
+
+> "small_bite_injury": ["bite-wound", "torn ear", "torn pelt", "scrapes"],
+
+> "beak_bite": ["beak bite", "torn ear", "scrapes"],
+
+> "rat_bite": ["rat bite", "torn ear", "torn pelt"]
 
 
 If you’d like a patrol to have an injury from one of the injury pools above, use the pool name (i.e. "battle_injury" for injuries from other cats) instead of the injury.  Think we need another pool? Let the senior developers know in the discord developer areas and let's talk.  We can have many different pools, there's no limit!
