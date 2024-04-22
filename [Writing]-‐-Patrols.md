@@ -637,7 +637,7 @@ This uses almost all features somewhere. Yes, it is long. Most patrols are not t
 		"leader": [1, 6],
 		"normal adult": [1, 6],
 		"apprentice": [-1, -1]
-	}
+	},
 	"weight": 20,
 	"chance_of_success": 50,
 	"relationship_constraint": ["siblings", "platonic_20"],
@@ -663,7 +663,7 @@ This uses almost all features somewhere. Yes, it is long. Most patrols are not t
 					"amount": -5
 				}
 				
-			]
+			],
 			"prey": ["medium"],
 			"art": "patrol_outcome_art",
 			"art_clean": "patrol_outcome_art_clean"
@@ -694,11 +694,11 @@ This uses almost all features somewhere. Yes, it is long. Most patrols are not t
 			"text": "Oof. The patrol didn’t do so hot. They also all died.",
 			"exp": 0,
 			"weight": 20,
-			"dead_cats": ["patrol"]
+			"dead_cats": ["patrol"],
 			"history_text": {
 				"reg_death": "m_c died while on a patrol.",
 				"lead_death": "died on patrol"
-			}
+			},
 			"art": "patrol_outcome_art",
 			"art_clean": "patrol_outcome_art_clean"
 		},
@@ -707,7 +707,7 @@ This uses almost all features somewhere. Yes, it is long. Most patrols are not t
 			"exp": 0,
 			"weight": 20,
 			"stat_trait": ["grumpy", "nervous"],
-			"stat_skill": ["SPEAKER,1"]
+			"stat_skill": ["SPEAKER,1"],
 			"art": "patrol_outcome_art",
 		},
 
