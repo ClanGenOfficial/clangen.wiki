@@ -80,6 +80,8 @@ This is a good starting point for writing your own patrols.
 ## By Parameter - Patrol
 What each parameter does, and what the options are for patrol.
 
+***
+
 ### patrol_id:str
 >patrol_id is a unique string used to identify the patrol. It does not affect patrol behavior, but it allows us to easily find patrols.
 
@@ -112,6 +114,8 @@ How to make sure your patrol_id is unique:
 
 [Back to Patrol Template](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#patrol-template)
 
+***
+
 ### biome: list[str]
 >This controls the biome the patrol appears in. 
 
@@ -127,9 +131,13 @@ How to make sure your patrol_id is unique:
 
 [Back to Patrol Template](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#patrol-template)
 
+***
+
 ### types: list[str]
 
 [Back to Patrol Template](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#patrol-template)
+
+***
 
 ### tags: list[str]
 >Tags are used for some filtering purposes, and some odd-and-ends. Tags never affect outcome. 
@@ -146,25 +154,35 @@ How to make sure your patrol_id is unique:
 
 [Back to Patrol Template](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#patrol-template)
 
+***
+
 ### patrol_art: str
 >The name of displayed patrol art file, without any file extension.
 
 [Back to Patrol Template](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#patrol-template)
+
+***
 
 ### patrol_art_clean: str
 >If patrol_art contains gore, this line can hold a clean version. The existence of a non-empty string in this parameter marks the patrol art in "patrol_art" as explicit.
 
 [Back to Patrol Template](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#patrol-template)
 
+***
+
 ### min_cats: int
 >Minimum total number of cats for this patrol. An _integer_ (number) is needed here.
 
 [Back to Patrol Template](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#patrol-template)
 
+***
+
 ### max_cats: int
 >Maximum total number of cats for this patrol. An _integer_ (number) is needed here.
 
 [Back to Patrol Template](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#patrol-template)
+
+***
 
 ### min_max_status: Dict[str, List[int]]
 >Optional. Allows specification of the minimum and maximum number of specific types of cats that are allowed on the patrol. The format for each dictionary entry is 
@@ -187,15 +205,21 @@ How to make sure your patrol_id is unique:
 
 [Back to Patrol Template](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#patrol-template)
 
+***
+
 ### weight: int
 >Controls how common a patrol is. A "normal" patrol would be ~20. A lower number makes the patrol less common, and a higher number make the patrol more common
 
 [Back to Patrol Template](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#patrol-template)
 
+***
+
 ### chance of success: int
 >Control the chance for a patrol to succeed. Not an exact chance, since there are a lot of other factors (exp, skills) that affect the chance. Still, a higher number here indicates a higher chance to succeed. 
 
 [Back to Patrol Template](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#patrol-template)
+
+***
 
 ### relationship_constraint: List[str]
 >Optional. Only allows the patrol if the cats meet relationship constraints
@@ -216,6 +240,8 @@ How to make sure your patrol_id is unique:
 
 [Back to Patrol Template](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#patrol-template)
 
+***
+
 ### pl_skill_constraint: List[str]
 >Optional. Only allow this patrol if the patrol leader (p_l) meets at least one of these skill requirements. Skills are formatted "_skillname_, _level_". See skills here: [Skill list](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Basic#skills)
 
@@ -223,10 +249,14 @@ How to make sure your patrol_id is unique:
 
 [Back to Patrol Template](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#patrol-template)
 
+***
+
 ### intro_text: str
 >The text that displays when the patrol first starts.
 
 [Back to Patrol Template](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#patrol-template)
+
+***
 
 ### decline_text: str
 >The text that displays if the patrol is declined (do not proceed)
@@ -295,17 +325,27 @@ This is a good starting point for writing your own outcomes.
 ## By-Parameter - Outcome
 What each parameter does, and what the options are for outcomes.
 
+***
+
 **text: str**
 >The displayed text. Unlike intro text, can include stat cat (s_c) and new cat (n_c:{index}) names.
+
+***
 
 **exp: int**
 >The amount of exp cats receive (sorta). The exact amount also depends on the number of cats and current EXP levels, but in general, a higher number here means more exp. If exp is 0, no exp will be given. 
 
+***
+
 **stat_skill: List[str]**
 >Optional. Including this "stat_skill" or "stat_trait" makes this a stat outcome, which can only occur if a stat cat can be found. Requires stat cats to have at least one of these skills. For s_c to be used anywhere in the outcome, "stat_skill" or "stat_trait" must be included. See elsewhere for skill formatting. 
 
+***
+
 **stat_trait: List[str]**
 >Optional. Including this "stat_skill" or "stat_trait" makes this a stat outcome, which can only occur if a stat cat can be found. Requires stat cats to have one of these traits. For s_c to be used anywhere in the outcome, "stat_skill" or "stat_trait" must be included.
+
+***
 
 **can_have_stat: List[str]**
 >Optional, although strongly encouraged for all outcomes (it helps with readability and catching errors). Overrides default behavior or adds additional requirements for stat_cat picking. 
@@ -314,7 +354,8 @@ What each parameter does, and what the options are for outcomes.
 >In 1 and 2 cat patrols, only p_l can be stat_cat.
 >In 3+ cat patrols, p_l and r_c can't be stat_cat, but anyone else is eligible. 
 
-To override default behavior:
+>To override default behavior:
+
 | string         | new behavior                                                                                                                                                                                                                                                 |
 |-------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | "p_l"       | Patrol leader (p_l) can be stat cat                                                                                                                                                                                                                          |
@@ -324,30 +365,45 @@ To override default behavior:
 | "not_pl_rc" | Any cat but p_l or r_c can be stat_cat. This is the default behavior for 3 + cat patrols. This allows that requirement to be applied to 2 and 1 cat patrols. Note that, with this constraint, no cats will be allowed to be stat_cat on 1 and 2 cat patrols. |
 | "any"       | Any cat can be stat_cat. Still subject to the additional requirement tags below, if present. Be careful with using s_c's name when this is used - it might lead to self-interaction                                                                          |
 
-To add additional requirements to stat_cat:
+>To add additional requirements to stat_cat:
+
 | string      | additional requirement                                                                                                                             |
 |----------|----------------------------------------------------------------------------------------------------------------------------------------------------|
 | "adult"  | Stat cat can't be an apprentice. Note that this doesn't override default behavior, only adds an additional requirement.                            |
 | "app"    | Stat cat must be an apprentice. Note that this doesn't override default behavior, only adds an additional requirement.                             |
 | "healer" | Stat cat must be a medicine cat or medicine cat apprentice. Note that this doesn't override default behavior, only adds an additional requirement. |
 
+***
+
 **lost_cats: List[str]**
 >Optional. Indicates which cats will become lost. 
 
-| tag      | additional requirement                                                                                                                             |
-|----------|----------------------------------------------------------------------------------------------------------------------------------------------------|
-| "adult"  | Stat cat can't be an apprentice. Note that this doesn't override default behavior, only adds an additional requirement.                            |
-| "app"    | Stat cat must be an apprentice. Note that this doesn't override default behavior, only adds an additional requirement.                             |
-| "healer" | Stat cat must be a medicine cat or medicine cat apprentice. Note that this doesn't override default behavior, only adds an additional requirement. |
+| string   |                                                   |
+|----------|---------------------------------------------------|
+| "p_l"    | Patrol leader (p_l) becomes lost                  |
+| "r_c"    | Random cat becomes lost                           |
+| "s_c"    | stat cat (s_c) becomes lost                       |
+| "app1"   | app1 (the first apprentice) becomes lost          |
+| "app2"   | app2 (the second apprentice) becomes lost         |
+| "patrol" | The entire patrol becomes lost                    |
+| "multi"  | Multiple, but not all, of the patrol becomes lost |
+
+***
 
 **dead_cats: List[str]**
 >Optional. Indicates which cats will die.
 
-| tag      | additional requirement                                                                                                                             |
-|----------|----------------------------------------------------------------------------------------------------------------------------------------------------|
-| "adult"  | Stat cat can't be an apprentice. Note that this doesn't override default behavior, only adds an additional requirement.                            |
-| "app"    | Stat cat must be an apprentice. Note that this doesn't override default behavior, only adds an additional requirement.                             |
-| "healer" | Stat cat must be a medicine cat or medicine cat apprentice. Note that this doesn't override default behavior, only adds an additional requirement. |
+| string   |                                                   |
+|----------|---------------------------------------------------|
+| "p_l"    | Patrol leader (p_l) will die                  |
+| "r_c"    | Random cat will die                           |
+| "s_c"    | stat cat (s_c) will die                       |
+| "app1"   | app1 (the first apprentice) will die          |
+| "app2"   | app2 (the second apprentice) will die         |
+| "patrol" | The entire patrol will die                    |
+| "multi"  | Multiple, but not all, of the patrol will die |
+
+***
 
 **injury: List[Dict[str, various]]**
 >Optional. Indicates which cats get injured, and how. In classic mode, there are no conditions, so you can include a "scars" line to scar the cat instead. You can include as many of the following blocks (in a list) as you want. 
@@ -365,20 +421,163 @@ To add additional requirements to stat_cat:
 >
 >**cats: List[str]:** Which cats are injured
 
-| tag      | additional requirement                                                                                                                             |
-|----------|----------------------------------------------------------------------------------------------------------------------------------------------------|
-| "adult"  | Stat cat can't be an apprentice. Note that this doesn't override default behavior, only adds an additional requirement.                            |
-| "app"    | Stat cat must be an apprentice. Note that this doesn't override default behavior, only adds an additional requirement.                             |
-| "healer" | Stat cat must be a medicine cat or medicine cat apprentice. Note that this doesn't override default behavior, only adds an additional requirement. |
+| string   |                                                   |
+|----------|---------------------------------------------------|
+| "p_l"    | Patrol leader (p_l) become injured                  |
+| "r_c"    | Random cat become injured                           |
+| "s_c"    | stat cat (s_c) become injured                       |
+| "app1"   | app1 (the first apprentice) become injured          |
+| "app2"   | app2 (the second apprentice) become injured         |
+| "patrol" | The entire patrol becomes injured                    |
+| "multi"  | Multiple, but not all, of the patrol becomes injured |
 
 >**injuries: List[str]:** Pool of injures to draw from
+>
+>[Injury List](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Basic#injuries)
+>
+>The above list includes both singular injuries and injury pools.  Adding an injury pool will allow for any of the injuries within that pool to be possible.  One will be chosen at random.  You don't have to pick just one injury or injury pool, you can include as many as you like!
 
-| tag      | additional requirement                                                                                                                             |
-|----------|----------------------------------------------------------------------------------------------------------------------------------------------------|
-| "adult"  | Stat cat can't be an apprentice. Note that this doesn't override default behavior, only adds an additional requirement.                            |
-| "app"    | Stat cat must be an apprentice. Note that this doesn't override default behavior, only adds an additional requirement.                             |
-| "healer" | Stat cat must be a medicine cat or medicine cat apprentice. Note that this doesn't override default behavior, only adds an additional requirement. |
+>**scars: List[str]:** 
+>Optional. If in classic mode, a scar is chosen from this pool to be given instead of an injury.  If in expanded mode, a scar is chosen from this pool to possibly be given upon healing their injury.
 
->**scars: List[str]:** Optional. If in classic mode, give this scar. 
+#TODO: need to add a scar reference to the tag list section
 
-#TODO: unfinished
+>**no_results: bool:** 
+>Optional. Controls if the injury "got" message shows up in patrol results, as well as potential history text.
+
+| bool  |                                                                                                                                                                                                                                                 |
+|-------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| true  | Cat will be given the condition, but it will not show up in results, and any given history_text will not be used (default history text will be used instead). Designed for giving conditions to new cats, but you might find other uses for it. |
+| false | Default. A "got" message will appear in patrols results, and any given history text will be used.                                                                                                                                               |
+
+
+***
+
+**history_text: Dict[str, str]**
+>Optional, but it should be included if any death or injury is indicated. Controls the history-text for scars and death. 
+>
+>Format:
+>
+>```
+>{text_type}: "custom history message"
+>```
+
+| text_type    | "custom history message"                            |
+|--------------|-----------------------------------------------------|
+| "reg_death"  | Death history text for non-leaders. Whole sentence. |
+| "lead_death" | Death history text for leaders. Sentence fragment.  |
+| "scar"       | Scar history. Whole sentence.                       |
+
+***
+
+**relationships: List[Dict[str, various]]**
+>Optional. Indicates effect on cat relationships. You can include as many of the following blocks as you want, in a list
+>
+>```
+>{
+>	 "cats_from": [],
+>   "cats_to": [],
+>	 "mutual": false
+>	 "values" [],
+>	 "amount": 5
+>}
+>```
+>
+>Parameter for each:
+
+>**cats_from: List[str] :** The cat's whose relationship values are being edited. You are changing how the "cats_from" feels. 
+
+| string        |                                                                     |
+|---------------|---------------------------------------------------------------------|
+| "p_l"         | Patrol leader (p_l)'s feeling are effected                          |
+| "r_c"         | Random cat's feeling are effected                                   |
+| "s_c"         | stat cat (s_c)'s feeling are effected                               |
+| "app1"        | app1 (the first apprentice)'s feeling are effected                  |
+| "app2"        | app2 (the second apprentice)'s feeling are effected                 |
+| "patrol"      | The entire patrol's feeling are effected                            |
+| "clan"        | The entire clan's feeling are effected                              |
+| "n_c:{index}" | The new cat(s) with the index number {index}'s feeling are effected |
+
+>**cats_to: List[str] :** The target of the relationship. You can changing how "cats_from" feel about "cats_to"
+
+| string        |                                                                           |
+|---------------|---------------------------------------------------------------------------|
+| "p_l"         | Feelings toward patrol leader (p_l) are effected                          |
+| "r_c"         | Feelings toward random cat's feeling are effected                         |
+| "s_c"         | Feelings toward stat cat (s_c) are effected                               |
+| "app1"        | Feelings toward app1 (the first apprentice) are effected                  |
+| "app2"        | Feelings toward app2 (the second apprentice) are effected                 |
+| "patrol"      | Feelings toward the entire patrol are effected                            |
+| "clan"        | Feelings toward the entire clan are effected                              |
+| "n_c:{index}" | Feelings toward the new cat(s) with the index number {index} are effected |
+
+>**mutual: bool :** Optional. Controls if the relation effect will be applied in both directions. 
+
+| bool  |                                                                                                                                              |
+|-------|----------------------------------------------------------------------------------------------------------------------------------------------|
+| true  | Relationship effects will be applied in both directions. Equivalent to repeating the relation block with "cats_from" and "cats_to" swapped.  |
+| false | Default. Relationship effects will be applied in a single direction.                                                                         |
+
+>**values: bool :** Controls which relationship values are affected.
+
+| string     |                                                                                                                                                                                                                            |
+|------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| "romantic" | Romantic-like is affected. Be careful with this one! There is no automatic check to ensure the cats are potential mates. See "tags" and ensure that the correct tags are added, and "cats_to" and "cats_from" are correct. |
+| "platonic" | Platonic like is effected                                                                                                                                                                                                  |
+| "dislike"  | Dislike (hate) is effected                                                                                                                                                                                                 |
+| "comfort"  | Comfort (comfortable) is effected                                                                                                                                                                                          |
+| "jealous"  | Jealousy is effected                                                                                                                                                                                                       |
+| "trust"    | Trust (reliance) is effected                                                                                                                                                                                               |
+| "respect"  | Respect (admiration) is affected.                                                                                                                                                                                          |
+
+>**amount: int :** Exact amount the relationship value will be affected. Can be positive or negative. 
+
+| int           |                                                                                                                                |
+|---------------|--------------------------------------------------------------------------------------------------------------------------------|
+| {any integer} | The amount the relationship will be affected. 5 is a normal amount, and 15 is a large amount. Try to stay within those bounds. |
+
+***
+
+**new_cat: List[List[str]]**
+>Optional. Adds a new cat, either joining the clan or as an outside cat. 
+>
+>Format:
+>
+>```
+>[
+>	[cat details],
+>	[cat 2 details]
+>]
+>```
+>
+>You are able to refer to new-cats in several places, including patrol results text (but not patrol intro text!), injuries, relationships, ect. The {index} value  corresponds to their index value on this list. Remember, computers start counting from 0. So the first entry in the list is 0, the second is 1, and so on. 
+>
+>You can include the following details:
+
+| string                                      | effect                                                                                                                                                                                                                                                                                                                                                               |
+|---------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| "male"                                      | Makes the cat male                                                                                                                                                                                                                                                                                                                                                   |
+| "female"                                    | Makes the cat female                                                                                                                                                                                                                                                                                                                                                 |
+| "can_birth"                                 | If same-sex breeding is OFF, make the cat female. Otherwise, 50 - 50 gender-roll.                                                                                                                                                                                                                                                                                    |
+| "new_name"                                  | Ensure the cat takes on a clan-like name                                                                                                                                                                                                                                                                                                                             |
+| "old_name"                                  | Ensure the cat keeps their old (maybe loner or kittypet) name. Doesn't work for kittens or litters.                                                                                                                                                                                                                                                                  |
+| "kittypet"                                  | Gives the cat a kitty-pet type backstory. If "meeting" is also included, this tag will make the cat an kittypet outsider                                                                                                                                                                                                                                             |
+| "loner"                                     | Gives the cat a loner type backstory. If "meeting" is also included, this tag will make the cat an loner outsider                                                                                                                                                                                                                                                    |
+| "clancat"                                   | Gives the cat a former-clancat type backstory. If "meeting" is also included, this tag will make the cat a former Clancat outsider.                                                                                                                                                                                                                                  |
+| "meeting"                                   | Make the cat an outsider (the patrol just met them, but they didn't join). That cat will never take a new clan-like name.                                                                                                                                                                                                                                            |
+| "litter"                                    | Turns a single cat generation into a litter of kittens or newborns. Make sure to have a parent for them!                                                                                                                                                                                                                                                             |
+| "status:{some_status}"                      | Cats will join with this status. Include "medicine cat", "apprentice", "mediator", "kitten", "newborn", "medicine cat apprentice", etc, but not leader or deputy. Default for not-litters is warrior. Be very careful specifying both age and status-  there is no extra check to ensure they make sense together.                                                   |
+| "age:{some_age}"                            | Cats are "newborn", "kitten", "adolescent", "young adult", "adult", "senior adult", "senior". You can also specify "mate" to put them in the same age-category as the first specified mate, or "has_kits" to generate an age between 14 and 120 moons. Be very careful specifying both age and status-  there is no extra check to ensure they make sense together.  |
+| "backstory:{some}, {backstories},{another}" | Comma-separated exact backstories to pick from. Overrides "kittypet", "loner", "clancat"                                                                                                                                                                                                                                                                             |
+| "parent:{index},{index}"                    | You can include one or two biological parents. Parents must be created BEFORE children, so the parent details must be listed before the children. If you mark parents, and the child(ren) are young enough, one will be given the "recovering from birth" condition.                                                                                                 |
+| "mate:{index},{index}"                      | Indexes of mates. Mates must be created BEFORE the cat with this tag. You can also specify patrol-cats (p_l, r_c, or s_c)                                                                                                                                                                                                                                            |
+
+***
+
+**art: str**
+>Optional. Name of outcome-specific art, without file extension. If no art is specified, the intro art will be used. 
+
+**art_clean: str**
+>Optional. Name of non-gore outcome-specific art, without file extension. Adding a clean version of the art marks the normal version as containing gore. 
+
+
