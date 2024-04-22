@@ -89,7 +89,7 @@ All biomes are different from each other and this should be taken into account w
 - Wetlands have a **medium** difficulty of interactions with cats outside the clan.
 - Wetlands has a **medium** amount of Twolegs interactions.
 
-.[!TIP]
+>[!TIP]
 >Take into account how seasons will affect the danger of being in the water e.g cold water in leaf-fall vs freezing water in leaf-bare. The wetlands has snow and sleet fall, and frosts, but, similar to beach, snow is unlikely to build up thickly on the ground (the real problem is MUD). While wetlands environments have high herb availability, this is also the environment where is it the most easy to get poisoned or envenomed (chomped by a venomous creature). Wetlands Clans also eat a truly diverse array of frogs, snakes, and fish that makes the canonical ShadowClan diet look very normal and sensible. Expected increased numbers of swimmer skill checks in such a damp biome. 
 
 
