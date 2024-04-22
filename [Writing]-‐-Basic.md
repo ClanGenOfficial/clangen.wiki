@@ -96,7 +96,8 @@ All biomes are different from each other and this should be taken into account w
 ## Warriors Terminology
 
 ### Seasons
-**Do not capitalize, except when beginning a sentence. ** 
+**Do not capitalize, except when beginning a sentence.**
+ 
 Spell and hyphenate as:
 - newleaf 
 - greenleaf
