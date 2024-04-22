@@ -191,7 +191,7 @@ How to make sure your patrol_id is unique:
 ### min_max_status: Dict[str, List[int]]
 >Optional. Allows specification of the minimum and maximum number of specific types of cats that are allowed on the patrol. The format for each dictionary entry is 
 >
->"status_type" [min_value, max_value]
+>`"status_type" [min_value, max_value]`
 >
 >To specify that a type of cat can't be on the patrol, use [-1, -1]
 
