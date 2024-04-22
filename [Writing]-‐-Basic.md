@@ -292,6 +292,12 @@ Generally we want to avoid giving a permanent condition to a cat, instead we sho
 ## Permanent Conditions
 > "crooked jaw", "lost a leg", "born without a leg", "weak leg", "twisted leg", "lost their tail, "born without a tail", "paralyzed", "raspy lungs", "wasting disease", "blind", "one bad eye", "failing eyesight", "partial hearing loss", "deaf", "constant joint pain", "seizure prone", "allergies", "constantly dizzy", "recurring shock",  "lasting grief", "persistent headaches"
 
+## Scars
+>"ONE", "TWO", "THREE", "TAILSCAR", "SNOUT", "CHEEK", "SIDE", "THROAT", "TAILBASE", "BELLY", "LEGBITE", "NECKBITE", "FACE", "MANLEG", "BRIGHTHEART", "MANTAIL", "BRIDGE", "RIGHTBLIND", "LEFTBLIND", "BOTHBLIND", "BEAKCHEEK", "BEAKLOWER", "CATBITE", "RATBITE", "QUILLCHUNK", "QUILLSCRATCH", "HINDLEG", "BACK", "QUILLSIDE", "SCRATCHSIDE", "BEAKSIDE", "CATBITETWO", "FOUR", "LEFTEAR", "RIGHTEAR", "NOTAIL", "HALFTAIL", "NOPAW", "NOLEFTEAR", "NORIGHTEAR", "NOEAR", ["SNAKE", "TOETRAP", "BURNPAWS", "BURNTAIL", "BURNBELLY", "BURNRUMP", "FROSTFACE", "FROSTTAIL", "FROSTMITT", "FROSTSOCK", "TOE", "SNAKETWO"]
+
+>[!TIP]
+> If you would like a visual reference for how each scar appears on the sprite, please check the [Scar Visual Guide](https://docs.google.com/spreadsheets/d/18T-VPGo4GJP35ECYnkzqKZThd6t8j7TwN97QspXtXY0/edit#gid=1080597059).
+
 ## Backstories
 > "clanborn", "halfclan1", "halfclan2", "outsider_roots1", "outsider_roots2", "loner1", "loner2", "loner3", "loner4", "kittypet1", "kittypet2", "kittypet3", "kittypet4", "rogue1", "rogue2", "rogue3", "abandoned1", "abandoned2", "abandoned3", "abandoned4", "otherclan1", "otherclan2", "otherclan3", "otherclan4", "disgraced1", "disgraced2", "disgraced3", "retired_leader", "medicine_cat", "ostracized_warrior", "refugee1", "refugee2", "refugee3", "refugee4", "refugee5", "refugee6", "tragedy_survivor1", "tragedy_survivor2", "tragedy_survivor3", "tragedy_survivor4", "wandering_healer1", "wandering_healer2", "guided1", "guided2", "guided3", "guided4", "orphaned1", "orphaned2", "orphaned3", "orphaned4", "orphaned5", "orphaned6", "outsider1", "outsider2", "outsider3",
 
