@@ -1,4 +1,4 @@
-_by Tiri_
+_by Tiri and Scribble_
 
 ## The Basics
 
@@ -160,8 +160,6 @@ Some animals have multiple names that can refer to them, we want to keep our wri
 - For groups of animals, please use the correct word for a group of those animals, i.e a group of crows is a murder, a group of vultures is a parliament, etc. The sillier the group name, the better, get creative with it and remember that google is your friend!
 - For water-focused biomes like beach and wetlands, please list the type of fish you find, not simply that it is a fish, otherwise text for those biomes will become repetitive.  Get creative! There’s a lot of fish in the sea ;)
 
-## Biomes
-#TODO: leaving this for tiri to handle
 
 ## General Grammar/Writing Standards
 
@@ -257,13 +255,33 @@ Our events generally require writers to "tag" certain attributes.  These "tags" 
 > "seizure", "diarrhea", "fleas", "greencough", "kittencough", "an infected wound", "carrionplace disease", "redcough", "running nose", "whitecough", "yellowcough", "a festering wound", "heat stroke", "heat exhaustion", "stomachache", "constant nightmares", "grief stricken", "malnourished", "starving"
 
 ## Injuries
-> "claw-wound", "bite-wound", "cat bite", "beak bite", "snake bite", "rat bite", "tick bites", "blood loss", "broken jaw", "broken bone", "mangled leg", "dislocated joint", "joint pain", "sprain", "mangled tail", "bruises", "cracked pads", "sore", "phantom pain", "scrapes", "small cut", "torn pelt", "torn ear", "frostbite", "recovering from birth", "water in their lungs", "burn", "severe burn", "shock", "lingering shock", "shivering", "dehydrated", "head damage", "damaged eyes", "quilled by a porcupine", "broken back", 	"poisoned", "bee sting", "headache", "severe headache", "pregnant",
+> "claw-wound", "bite-wound", "cat bite", "beak bite", "snake bite", "rat bite", "tick bites", "blood loss", "broken jaw", "broken bone", "mangled leg", "dislocated joint", "joint pain", "sprain", "mangled tail", "bruises", "cracked pads", "sore", "phantom pain", "scrapes", "small cut", "torn pelt", "torn ear", "frostbite", "recovering from birth", "water in their lungs", "burn", "severe burn", "shock", "lingering shock", "shivering", "dehydrated", "head damage", "damaged eyes", "quilled by a porcupine", "broken back", "poisoned", "bee sting", "headache", "severe headache", "pregnant",
+
+Taggable Injury Pools:
+"battle_injury": ["claw-wound", "cat bite", "mangled leg", "mangled tail", "torn pelt"],
+"minor_injury": ["sprain", "sore", "bruises", "scrapes"],
+"blunt_force_injury": ["broken bone", "broken back", "head damage", "broken jaw"],
+"hot_injury": ["heat exhaustion", "heat stroke", "dehydrated"],
+"cold_injury": ["shivering", "frostbite"],
+"big_bite_injury": ["bite-wound", "broken bone", "torn pelt", "mangled leg", "mangled tail"],
+"small_bite_injury": ["bite-wound", "torn ear", "torn pelt", "scrapes"],
+"beak_bite": ["beak bite", "torn ear", "scrapes"],
+"rat_bite": ["rat bite", "torn ear", "torn pelt"]
+
+
+If you’d like a patrol to have an injury from one of the injury pools above, use the pool name (i.e. "battle_injury" for injuries from other cats) instead of the injury.  Think we need another pool? Let the senior developers know in the discord developer areas and let's talk.  We can have many different pools, there's no limit!
+
+Generally we want to avoid giving a permanent condition to a cat, instead we should give them a condition that can lead to permanence (i.e. give 'broken back' instead of 'paralyzed')
+
 
 ## Permanent Conditions
 > "crooked jaw", "lost a leg", "born without a leg", "weak leg", "twisted leg", "lost their tail, "born without a tail", "paralyzed", "raspy lungs", "wasting disease", "blind", "one bad eye", "failing eyesight", "partial hearing loss", "deaf", "constant joint pain", "seizure prone", "allergies", "constantly dizzy", "recurring shock",  "lasting grief", "persistent headaches"
 
 ## Backstories
 > "clanborn", "halfclan1", "halfclan2", "outsider_roots1", "outsider_roots2", "loner1", "loner2", "loner3", "loner4", "kittypet1", "kittypet2", "kittypet3", "kittypet4", "rogue1", "rogue2", "rogue3", "abandoned1", "abandoned2", "abandoned3", "abandoned4", "otherclan1", "otherclan2", "otherclan3", "otherclan4", "disgraced1", "disgraced2", "disgraced3", "retired_leader", "medicine_cat", "ostracized_warrior", "refugee1", "refugee2", "refugee3", "refugee4", "refugee5", "refugee6", "tragedy_survivor1", "tragedy_survivor2", "tragedy_survivor3", "tragedy_survivor4", "wandering_healer1", "wandering_healer2", "guided1", "guided2", "guided3", "guided4", "orphaned1", "orphaned2", "orphaned3", "orphaned4", "orphaned5", "orphaned6", "outsider1", "outsider2", "outsider3",
+
+There are also backstory categories - similar to injury pools, tagging with a category will pick one backstory from those categorized together:
+> "clan_founder_backstories", "clanborn_backstories", "outsider_roots_backstories", "half_clan_backstories", "loner_backstories", "rogue_backstories", "kittypet_backstories", "former_clancat_backstories", "healer_backstories", "orphaned_backstories", "abandoned_backstories", "outsider_backstories"
 
 ## Statuses
 > "newborn", "kitten" "apprentice", "mediator apprentice", "medicine cat apprentice", "warrior", "mediator", "medicine cat", "deputy", "leader", "elder", "any", 
