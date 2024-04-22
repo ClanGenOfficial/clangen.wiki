@@ -325,6 +325,7 @@ Our events generally require writers to "tag" certain attributes.  These "tags" 
 
 
 # Name Guidelines
+#TODO: rules regarding what is or isn't allowed in warrior names, approval processes, and loner/kittypet names
 
 # Common Errors
 _by summoner (clownthoughts)_
