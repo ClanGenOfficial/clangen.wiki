@@ -445,7 +445,7 @@ What each parameter does, and what the options are for outcomes.
 >{
 >	 "cats": [],
 >	 "injuries": [],
->	 "scars": []
+>	 "scars": [],
 >	 "no_results": false
 >}
 >```
