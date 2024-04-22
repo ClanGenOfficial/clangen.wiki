@@ -55,6 +55,7 @@ When in doubt, please ask for feedback! We have multiple disabled contributors o
 # Name Guidelines
 
 # Common Errors
+_by summoner (clownthoughts)_
 
 ### Extra (trailing) commas
 
