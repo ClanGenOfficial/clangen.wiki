@@ -84,21 +84,21 @@ This is where the text that will be displayed in-game is placed, current abbrevi
 
 
 **HAS_INJURIES:**            
-Constraints the thought to only occur if m_c (the cat that is thinking the thought) or r_c (the cat that is being thought about) has a certain condition (either illness or injury). The "any" tag means the thought will occur if either are experiencing ANY injury.
-> "seizure", "diarrhea", "fleas", "greencough", "kittencough", "an infected wound", "carrionplace disease", "redcough", "running nose", "whitecough", "yellowcough", "a festering wound", "heat stroke", "heat exhaustion", "stomachache", "constant nightmares", "grief stricken", "malnourished", "starving"
+Constraints the thought to only occur if m_c (the cat that is thinking the thought) or r_c (the cat that is being thought about) has a certain condition (either illness or injury).
 
-> "claw-wound", "bite-wound", "cat bite", "beak bite", "snake bite", "rat bite", "tick bites", "blood loss", "broken jaw", "broken bone", "mangled leg", "dislocated joint", "joint pain", "sprain", "mangled tail", "bruises", "cracked pads", "sore", "phantom pain", "scrapes", "small cut", "torn pelt", "torn ear", "frostbite", "recovering from birth", "water in their lungs", "burn", "severe burn", "shock", "lingering shock", "shivering", "dehydrated", "head damage", "damaged eyes", "quilled by a porcupine", "broken back", 	"poisoned", "bee sting", "headache", "severe headache", "pregnant", "any",
+[Illness Tag List](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Basic#illnesses)
+
+[Injury Tag List](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Basic#injuries)
+
+You can additionally use the tag "any" to allow the thought to occur if the cat is experiencing any illness or injury.
 
 
 **PERM_CONDITIONS:**
-Constraints the thought to only occur if m_c (the cat that is thinking the thought) or r_c (the cat that is being thought about) has a certain perm condition. The "any" tag means the thought will occur if either have ANY permanent condition.
-> [!CAUTION]
-> When writing thoughts specific to permanent conditions, avoid using ableist rhetoric and pity-porn.
-* **Avoid:** "Is proud of their blindness doesn't slow them down" / Drags their old body across the clearing"
-* **Acceptable:** "Is proud of their blindness" / "Is inventing ear signals for patrols" / "Crashed into a rock, but swears to remember where it is"
+Constraints the thought to only occur if m_c (the cat that is thinking the thought) or r_c (the cat that is being thought about) has a certain perm condition. 
 
-> "crooked jaw", "lost a leg", "born without a leg", "weak leg", "twisted leg", "lost their tail, "born without a tail", "paralyzed", "raspy lungs", "wasting disease", "blind", "one bad eye", "failing eyesight", "partial hearing loss", "deaf", "constant joint pain", "seizure prone", "allergies", "constantly dizzy", "recurring shock",  "lasting grief", "persistent headaches", "any",
+[Permanent Conditions Tag List](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Basic#permanent-conditions)
 
+You can additionally use the tag "any" to allow the thought to occur if the cat is experiencing any permanent condition.
 
 **RELATIONSHIP_CONSTRAINT:**
 Constrains the thought to only occur if m_c and r_c fulfill the tags requirements: for the "parent/child" tag, the thinker is the parent, and whoever it's directed towards the child (vise versa with "child/parent"), and the same goes for the "app/mentor" and "mentor/app."
@@ -107,171 +107,35 @@ Constrains the thought to only occur if m_c and r_c fulfill the tags requirement
 
 BACKSTORY_CONSTRAINT:
 Constrains the thought to only occur if m_c or r_c has the specific listed backstory. To find what each backstory describes, you can find more by going to resources, dicts, then the backstories.json (thank you Tiri and Ryos!)
-> "clanborn", "halfclan1", "halfclan2", "outsider_roots1", "outsider_roots2", "loner1", "loner2", "loner3", "loner4", "kittypet1", "kittypet2", "kittypet3", "kittypet4", "rogue1", "rogue2", "rogue3", "abandoned1", "abandoned2", "abandoned3", "abandoned4", "otherclan1", "otherclan2", "otherclan3", "otherclan4", "disgraced1", "disgraced2", "disgraced3", "retired_leader", "medicine_cat", "ostracized_warrior", "refugee1", "refugee2", "refugee3", "refugee4", "refugee5", "refugee6", "tragedy_survivor1", "tragedy_survivor2", "tragedy_survivor3", "tragedy_survivor4", "wandering_healer1", "wandering_healer2", "guided1", "guided2", "guided3", "guided4", "orphaned1", "orphaned2", "orphaned3", "orphaned4", "orphaned5", "orphaned6", "outsider1", "outsider2", "outsider3",
 
+[Backstory Tag List](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Basic#backstories)
 
 STATUS_CONSTRAINT:
-Constrains the thought to only happen if m_c or r_c are in a certain role. The "any" tag means the thought will occur for all roles except "newborns", who shouldn't get any general thoughts, just the ones placed in their specific JSON.
-> "newborn", "kitten" "apprentice", "mediator apprentice", "medicine cat apprentice", "warrior", "mediator", "medicine cat", "deputy", "leader", "elder", "any", 
+Constrains the thought to only happen if m_c or r_c are in a certain role. 
 
+[Status Tag List](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Basic#statuses)
+
+You can also use the tag "any" to allow the thought to occur for all roles except "newborns", who shouldn't get any general thoughts, just the ones placed in their specific JSON.
 
 AGE_CONSTRAINT:
 Constrains the thought to only occur if m_c or r_c are within a certain age group.
-> "newborn", "kitten", "adolescent", "young adult", "adult", "senior adult", "senior",
 
+[Age Tag List](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Basic#ages)
 
 TRAIT_CONSTRAINT:
 Constrains the thought to only occur if m_c or r_c has a specific trait.
-> "troublesome", "lonesome", "fierce", "bloodthirsty", "cold", "childish", "playful", "charismatic", "bold", "daring", "nervous", "righteous", "insecure", "strict", "compassionate", "thoughtful", "ambitious", "confident", "adventurous", "calm", "careful", "faithful", "loving", "loyal", "responsible", "shameless", "sneaky", "strange", "vengeful", "wise", "arrogant", "competitive", "grumpy", "cunning", "oblivious", "gloomy", "sincere", "flamboyant", "rebellious",
 
+[Trait Tag List](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Basic#traits)
 
 **SKILL_CONSTRAINT:**
 Constrains the thought to occur only if m_c or r_c has a specific skill.
 
-> [!NOTE]
-> This section is formatted with the tag on top ("TEACHER,1") followed by which skill they correspond to ("quick to help").
-
-***
-
-"TEACHER,1", "TEACHER,2", "TEACHER,3", "TEACHER,4",
->       "quick to help",
->     	"good teacher",
->     	"great teacher",
->     	"excellent teacher"
-
-"HUNTER,1", "HUNTER,2", "HUNTER,3", "HUNTER,4",
->     	"moss-ball hunter",
->     	"good hunter",
->     	"great hunter",
->     	"renowned hunter"
-
-"FIGHTER,1", "FIGHTER,2", "FIGHTER,3", "FIGHTER,4",
->     	"avid play-fighter",
->     	"good fighter",
->     	"formidable fighter",
->     	"unusually strong fighter"
-
-"RUNNER,1", "RUNNER,2", "RUNNER,3", "RUNNER,4",
->     	"never sits still",
->     	"fast runner",
->     	"incredible runner",
->     	"fast as the wind"
-
-"CLIMBER,1", "CLIMBER,2", "CLIMBER,3", "CLIMBER,4",
->       "constantly climbing",
->     	"good climber",
->     	"great climber",
->     	"impressive climber"
-
-"SWIMMER,1", "SWIMMER,2", "SWIMMER,3", "SWIMMER,4",
->     	"splashes in puddles",
->     	"good swimmer",
->     	"talented swimmer",
->     	"fish-like swimmer"
-
-"SPEAKER,1", "SPEAKER,2", "SPEAKER,3", "SPEAKER,4",
->     	"confident with words",
->     	"good speaker",
->     	"great speaker",
->     	"eloquent speaker"
-
-"MEDIATOR,1", "MEDIATOR,2", "MEDIATOR,3", "MEDIATOR,4",
->     	"quick to make peace",
->     	"good mediator",
->     	"great mediator",
->     	"skilled mediator"
-
-"CLEVER,1", "CLEVER,2", "CLEVER,3", "CLEVER,4",
->     	"quick witted",
->     	"clever",
->     	"very clever",
->     	"incredibly clever"
-
-"INSIGHTFUL,1", "INSIGHTFUL,2", "INSIGHTFUL,3", "INSIGHTFUL,4",
->     	"careful listener",
->     	"helpful insight",
->     	"valuable insight",
->     	"trusted advisor"
-
-"SENSE,1", "SENSE,2", "SENSE,3", "SENSE,4",
->     	"oddly observant",
->     	"natural intuition",
->     	"keen eye",
->     	"unnatural senses"
-
-"KIT,1", "KIT,2", "KIT,3", "KIT,4",
->     	"active imagination",
->     	"good kitsitter",
->     	"great kitsitter",
->     	"beloved kitsitter"
-
-"STORY,1", "STORY,2", "STORY,3", "STORY,4",
->     	"lover of stories",
->     	"good storyteller",
->     	"great storyteller",
->     	"masterful storyteller"
-
-"LORE,1", "LORE,2", "LORE,3", "LORE,4",
->     	"interested in Clan history",
->     	"learner of lore",
->     	"lore keeper",
->     	"lore master"
-
-"CAMP,1", "CAMP,2", "CAMP,3", "CAMP,4",
->     	"picky nest builder",
->     	"steady paws",
->     	"den builder",
->     	"camp keeper"
-
-"HEALER,1", "HEALER,2", "HEALER,3", "HEALER,4",
->     	"interested in herbs",
->     	"good healer",
->     	"great healer",
->     	"fantastic healer"
-
-"STAR,1", "STAR,2", "STAR,3", "STAR,4",
->     	"curious about StarClan",
->     	"innate connection to StarClan",
->     	"strong connection to StarClan",
->     	"unbreakable connection to StarClan"
-
-"OMEN,1", "OMEN,2", "OMEN,3", "OMEN,4",
->     	"interested in oddities",
->     	"omen seeker",
->     	"omen sense",
->     	"omen sight"
-
-"DREAM,1", "DREAM,2", "DREAM,3", "DREAM,4",
->     	"restless sleeper",
->     	"strange dreamer",
->     	"dream walker",
->     	"dream shaper"
-
-"CLAIRVOYANT,1", "CLAIRVOYANT,2", "CLAIRVOYANT,3", "CLAIRVOYANT,4",
->     	"oddly insightful",
->     	"somewhat clairvoyant",
->     	"fairly clairvoyant",
->     	"incredibly clairvoyant"
-
-"PROPHET,1", "PROPHET,2", "PROPHET,3", "PROPHET,4",
->     	"fascinated by prophecies",
->     	"prophecy seeker",
->     	"prophecy interpreter",
->     	"prophet"
-
-"GHOST,1", "GHOST,2", "GHOST,3", "GHOST,4",
->     	"morbid curiosity",
->     	"ghost sense",
->     	"ghost sight",
->     	"ghost speaker"
-
-***
+[Skill Tag List](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Basic#skills)
 
 **RANDOM_LIVING/OUTSIDE_STATUS:**
 Constrains the thought if r_c has a specific place of death (first set of tags) or outside role (second set of tags).
-> "living", "starclan", "darkforest", "unknownresidence",
 
-> "kittypet", "loner", "rogue", "former Clancat", "exiled", "lost", "outside cat", "clancat",
+[Other Status Tag List](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Basic#other-statuses)
 
 # Examples and Notes
 Some general notes for thoughts:
