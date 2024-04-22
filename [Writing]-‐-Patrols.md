@@ -83,7 +83,7 @@ What each parameter does, and what the options are for patrol.
 ### patrol_id:str
 >patrol_id is a unique string used to identify the patrol. It does not affect patrol behavior, but it allows us to easily find patrols.
 
-> A patrol_id is formatted as following: biome_type_enemy_seasondescription# enemy and season are optional (some patrols do not have a specific enemy or season) # is a number at the end of the descriptive section starting at 1 and incrementing up. 
+> A patrol_id is formatted as following: `biome_type_enemy_seasondescription#`, enemy and season are optional (some patrols do not have a specific enemy or season), # is a number at the end of the descriptive section starting at 1 and incrementing up as you create new versions of that patrol. 
 >- If you are making new_cat or other_clan patrols, please include if the patrol is hostile/neutral/welcoming or hostile/neutral/allies in the ID
 >- If the patrol is under some kind of constraint, like being skill locked or relationship locked, please indicate that in the ID 
 
@@ -102,13 +102,13 @@ What each parameter does, and what the options are for patrol.
 | med           | herb gathering type patrol       |
 
 Example:
->fst_hunt_foxgray_leafbarescavenge_huntinglocked3 is a hunting patrol in the forest biome, involves a gray fox, and takes place in leafbare. The word scavenge tells us it's about a gray fox scavenging something, huntinglocked indicates it's locked behind p_l having the hunting skill, and 3 tells us it is the third variant of this patrol that exists in the game. 
+>`fst_hunt_foxgray_leafbarescavenge_huntinglocked3` is a hunting patrol in the forest biome, involves a gray fox, and takes place in leafbare. The word scavenge tells us it's about a gray fox scavenging something, huntinglocked indicates it's locked behind p_l having the hunting skill, and 3 tells us it is the third variant of this patrol that exists in the game. 
 
-How to make sure your patrol_id is unique
-> ctrl (or command) + f through the .json file you're writing the patrol into. As each patrol_id contains the biome & type within it and we have different jsons for different biomes/patrol types/seasons, if your potential patrol_id isn't in the json already, your patrol_id will be unique
+How to make sure your patrol_id is unique:
+> ctrl (or command) + f through the .json file you're writing the patrol into. As each patrol_id contains the biome & type within it and we have different jsons for different biomes/patrol types/seasons, if your potential patrol_id isn't in the json already, your patrol_id will be unique.
 
-No NSFW patrol_ids. No exceptions even if it's funny.
-
+>[!WARNING]
+>No NSFW patrol_ids. No exceptions.
 
 [Back to Patrol Template](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#patrol-template)
 
