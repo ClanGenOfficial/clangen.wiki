@@ -221,7 +221,7 @@ When writing events related to permanent conditions, we need to be very mindful 
 When in doubt, please ask for feedback! We have multiple disabled contributors on the team and they've lended us their valuable perspectives time and time again.
 
 ## Coding Terms for Writers to Know
-- string [str] - Used to refer to a possible text option.  For example, patrol events have multiple outcomes and each of those outcomes are individual strings.  Strings are encased between quotations like so `"this is a string."`.
+- string [str] - Used to refer to a string of text.  For example, patrol events have multiple outcomes and each of those outcomes are individual strings.  Strings are encased between quotations like so `"this is a string."`.
 - list - A collection of items held within brackets like so `[item0, item1, item2, item3]`. Note that code starts counting at 0, not at 1.  Also note the comma between each item, this is *required* for the list to work properly.
 - dictionary [dict] - Used to hold keys and their values.  Dictionaries are encased by curly braces.  Think of keys as a word in a dictionary, and the value as it's definition.  For example:
 ```py
