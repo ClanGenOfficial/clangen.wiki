@@ -581,3 +581,176 @@ What each parameter does, and what the options are for outcomes.
 >Optional. Name of non-gore outcome-specific art, without file extension. Adding a clean version of the art marks the normal version as containing gore. 
 
 
+# Minimal Patrol Example
+This is a perfectly good patrol, with the bare minimum features needed!
+
+```py
+{
+	"patrol_id": "some_unique_id",
+	"biome": ["Any"],
+	"season": ["Any"],
+	"types": ["hunting"],
+	"tags": [],
+	"patrol_art": "hunt_general_intro",
+	"min_cats": 1,
+	"max_cats": 6,
+	"weight": 20,
+	"chance_of_success": 50,
+	"intro_text": "The patrol heads out.",
+	"decline_text": "And they head right back!",
+	"success_outcomes": [
+		{
+			"text": "Wow! The patrol did great!",
+			"exp": 10,
+			"weight": 20,
+		}
+	],
+	"fail_outcomes": [
+		{
+			"text": "Oof. The patrol didn’t do so hot.",
+			"exp": 0,
+			"weight": 20,
+		}
+	]
+}
+```
+
+# Full Featured Patrol Example
+This uses almost all features somewhere. Yes, it is long. Most patrols are not this long. 
+
+>[!TIP]
+>If you are new to patrol writing, I recommend going through this example line by line and reading the parameter explanation from above alongside it.
+
+```py
+{
+	"patrol_id": "some_unique_id",
+	"biome": ["Any"],
+	"season": ["Any"],
+	"types": ["hunting"],
+	"tags": ["disaster", "new_cat"],
+	"patrol_art": "explict_art_name"
+	"patrol_art_clean": "hunt_general_intro",
+	"min_cats": 3,
+	"max_cats": 6,
+	"min_max_status": {
+		"warrior": [1, 6],
+		"leader": [1, 6],
+		"normal adult": [1, 6],
+		"apprentice": [-1, -1]
+	}
+	"weight": 20,
+	"chance_of_success": 50,
+	"relationship_constraint": ["siblings", "platonic_20"],
+	"pl_skill_constraint": ["FIGHTER,1"],
+	"intro_text": "The patrol heads out.",
+	"decline_text": "And they head right back!",
+	"success_outcomes": [
+		{
+			"text": "Wow! The patrol did great!",
+			"exp": 10,
+			"weight": 20,
+			"relationships": [
+				{
+					"cat_to": ["p_l"],
+					"cat_from": ["r_c"],
+					"values": ["platonic", "comfort"],
+					"amount": 5
+				},
+				{
+					"cat_to": ["p_l"],
+					"cat_from": ["r_c"],
+					"values": ["dislike"],
+					"amount": -5
+				}
+				
+			]
+			"prey": ["medium"],
+			"art": "patrol_outcome_art",
+			"art_clean": "patrol_outcome_art_clean"
+		},
+{
+			"text": "Wow! This is an uncommon outcome, and someone new joined!",
+			"exp": 2,
+"weight": 10,
+			"new_cat": [
+				["can_birth", "age:has_kits"],
+				["litter", "parent:0"]
+			],
+"art": "patrol_outcome_art",
+			
+		},
+
+{
+			"text": "Wow! s_c did extra great!",
+			"exp": 10,
+			"weight": 20,
+			"stat_trait": ["loving", "cold"],
+			"stat_skill": ["TEACHER,1"],
+			"can_have_stat": ["p_l", "adult"],
+		}
+	],
+	"fail_outcomes": [
+		{
+			"text": "Oof. The patrol didn’t do so hot. They also all died.",
+			"exp": 0,
+			"weight": 20,
+			"dead_cats": ["patrol"]
+			"history_text": {
+				"reg_death": "m_c died while on a patrol.",
+				"lead_death": "died on patrol"
+			}
+			"art": "patrol_outcome_art",
+			"art_clean": "patrol_outcome_art_clean"
+		},
+{
+			"text": "Wow, a fail-stat outcome. Cool.",
+			"exp": 0,
+			"weight": 20,
+			"stat_trait": ["grumpy", "nervous"],
+			"stat_skill": ["SPEAKER,1"]
+			"art": "patrol_outcome_art",
+		},
+
+{
+			"text": "They didn’t die.. , but they got hurt and lost!",
+			"exp": 0,
+			"weight": 20,
+			"lost_cats": ["r_c"],
+			"injury": [
+{
+					"cats": ["p_l"],
+					"injuries": ["battle_injury"],
+					"scars": ["ONE"]
+				}
+			],
+			"history_text": {
+				"reg_death": "m_c died from an patrol.",
+				"lead_death": "died from a patrol",
+				"scar": "m_c was scarred on patrol"
+			}
+
+		}
+
+	],
+	"antag_success_outcomes": [
+		{
+			"text": "Wow, you did the antagonize!",
+			"exp": 0,
+			"weight": 20,
+			"outsider_rep": -1,
+			"other_clan_rep": -2,
+"art": "patrol_outcome_art",
+		},
+	],
+	"antag_fail_outcomes": [
+{
+			"text": "Wow, you did the antagonize, and failed!",
+			"exp": 0,
+			"weight": 20,
+			"outsider_rep": 0,
+			"other_clan_rep": -2
+		},
+	]
+}
+
+```
