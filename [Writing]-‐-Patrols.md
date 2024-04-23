@@ -149,6 +149,8 @@ How to make sure your patrol_id is unique:
 | "border"         | border patrol                            |
 | "training"       | training patrol                          |
 
+Expand, include other_clan and new_cat as patrol type, link to source
+
 [Back to Patrol Template](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#patrol-template)
 
 ***
@@ -636,7 +638,7 @@ What each parameter does, and what the options are for outcomes.
 >
 > The exception to this is if the player Clan has less than 20 cats. If the player Clan is small, the chance to get a new_cat patrol is overridden and becomes equal to the chance of the welcoming reputation. However, the new_cat patrols that are generated with the small_clan chance will still be generated from the json that is appropriate to the Clan's reputation.
 >
-> Patrols that encounter outsiders without using the new_cat code or tag can effect outsider_rep without being a new-cat patrol. 
+> Patrols that encounter outsiders without using the new_cat code or tag can effect outsider_rep without being a new-cat patrol. Patrols that generate a new_cat do not have to add the new_cat tag unless the cat is an outsider, for example, when stealing an apprentice from an other_clan, the new_cat code block is used to make the apprentice, but outsider_rep and the new_cat tag are not used, due to the apprentice being from an interaction with an other_clan. Always default to using the new_cat tag if unsure.
 
 Outsider reputation changes
 > Defaults:
@@ -652,6 +654,24 @@ Outsider reputation changes
 >[Back to Outcome Block Template](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#outcome-block-template)
 
 ### other_clan_rep
+> This parameter is used for **all** patrols that involve the other Clans that border the player Clan. It changes the reputation the player Clan has among it neighbors. 
+> If the player Clan is allied with the other_clan the reputation will be greater than 17. The other_clan patrols will be generated from the resources/dicts/patrols/other_clan_allies.json. 
+> If the player Clan is neutral with the other_clan the reputation will be equal or greater than 7 and less than or equal to 17. The other_clan patrols will be generated from the resources/dicts/patrols/other_clan.json. 
+> If the player Clan is hostile with the other_clan the reputation will be less than 7. The other_clan patrols will be generated from the resources/dicts/patrols/other_clan_hostile.json. 
+>
+> By default 3 to 5 other Clans are generated on Clan creations to neighbor the player Clan. Relationships with the other Clans are individual, the player Clan can get along with one Clan and hate another. Relationships can also be influenced by the temperament of the other Clan and of the player Clan (link to appropriate documentation WIP)
+>
+
+Other clan reputation changes
+> Defaults:
+> | Outcome type          | Change                  |
+> |-----------------------|-------------------------|
+> | Success               | 2                       |
+> | Failure               | 0 or -1                 |
+> | Antagonize success    | -2                      |
+> | Antagonize failure    | -1 or 0                 |
+
+> Please check with the other developers before changing from these defaults. However, there are lots of reasons why other_clan_rep might be effected more or less than these defaults. For example, failing to antagonize an enemy clan and getting your warriors killed in a border skirmish might make the player Clan absolutely _hate_ the other_clan. Create an argument for why your patrol deserves a greater effect and talk to the other developers.
 >
 >[Back to Outcome Block Template](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#outcome-block-template)
 
