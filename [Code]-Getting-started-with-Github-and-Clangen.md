@@ -17,7 +17,7 @@ You can create a fork from GitHub Desktop:
 
 A branch represents a lineage of changes. You should make a new branch to track the changes you make from the base game.
 
-#WIP, need explanation of how to load multiple upstream forks onto your branch 
+# WIP, need explanation of how to load multiple upstream forks onto your branch 
 
 You can make a branch from GitHub Desktop:
 <Creating a branch>
