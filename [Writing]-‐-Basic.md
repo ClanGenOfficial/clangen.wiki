@@ -359,7 +359,7 @@ There are also backstory categories - similar to injury pools, tagging with a ca
 | **DREAM,**       | "restless sleeper",              | "strange dreamer",        | "dream walker",          | "dream shaper"                 |
 | **CLAIRVOYANT,** | "oddly insightful",              | "somewhat clairvoyant",   | "fairly clairvoyant",    | "incredibly clairvoyant"       |
 | **PROPHET,**     | "fascinated by prophecies",      | "prophecy seeker",        | "prophecy interpreter",  | "prophet"                      |
-| **GHOST**        | "morbid curiosity",              | "ghost sense",            | "ghost sight",           | "ghost speaker"                |
+| **GHOST,**        | "morbid curiosity",              | "ghost sense",            | "ghost sight",           | "ghost speaker"                |
 
 
 # Name Guidelines
