@@ -331,142 +331,35 @@ There are also backstory categories - similar to injury pools, tagging with a ca
 > "troublesome", "lonesome", "fierce", "bloodthirsty", "cold", "childish", "playful", "charismatic", "bold", "daring", "nervous", "righteous", "insecure", "strict", "compassionate", "thoughtful", "ambitious", "confident", "adventurous", "calm", "careful", "faithful", "loving", "loyal", "responsible", "shameless", "sneaky", "strange", "vengeful", "wise", "arrogant", "competitive", "grumpy", "cunning", "oblivious", "gloomy", "sincere", "flamboyant", "rebellious",
 
 ## Skills
-#TODO: switch to table format?
+
 > [!NOTE]
-> This section is formatted with the tag on top ("TEACHER,1") followed by which skill they correspond to ("quick to help").
+> Remember, skills are formatted as `SKILL,#`.  For example, `TEACHER,1` is "quick to help" and `SPEAKER,4` is "eloquent speaker".
 
-"TEACHER,1", "TEACHER,2", "TEACHER,3", "TEACHER,4",
->       "quick to help",
->     	"good teacher",
->     	"great teacher",
->     	"excellent teacher"
-
-"HUNTER,1", "HUNTER,2", "HUNTER,3", "HUNTER,4",
->     	"moss-ball hunter",
->     	"good hunter",
->     	"great hunter",
->     	"renowned hunter"
-
-"FIGHTER,1", "FIGHTER,2", "FIGHTER,3", "FIGHTER,4",
->     	"avid play-fighter",
->     	"good fighter",
->     	"formidable fighter",
->     	"unusually strong fighter"
-
-"RUNNER,1", "RUNNER,2", "RUNNER,3", "RUNNER,4",
->     	"never sits still",
->     	"fast runner",
->     	"incredible runner",
->     	"fast as the wind"
-
-"CLIMBER,1", "CLIMBER,2", "CLIMBER,3", "CLIMBER,4",
->       "constantly climbing",
->     	"good climber",
->     	"great climber",
->     	"impressive climber"
-
-"SWIMMER,1", "SWIMMER,2", "SWIMMER,3", "SWIMMER,4",
->     	"splashes in puddles",
->     	"good swimmer",
->     	"talented swimmer",
->     	"fish-like swimmer"
-
-"SPEAKER,1", "SPEAKER,2", "SPEAKER,3", "SPEAKER,4",
->     	"confident with words",
->     	"good speaker",
->     	"great speaker",
->     	"eloquent speaker"
-
-"MEDIATOR,1", "MEDIATOR,2", "MEDIATOR,3", "MEDIATOR,4",
->     	"quick to make peace",
->     	"good mediator",
->     	"great mediator",
->     	"skilled mediator"
-
-"CLEVER,1", "CLEVER,2", "CLEVER,3", "CLEVER,4",
->     	"quick witted",
->     	"clever",
->     	"very clever",
->     	"incredibly clever"
-
-"INSIGHTFUL,1", "INSIGHTFUL,2", "INSIGHTFUL,3", "INSIGHTFUL,4",
->     	"careful listener",
->     	"helpful insight",
->     	"valuable insight",
->     	"trusted advisor"
-
-"SENSE,1", "SENSE,2", "SENSE,3", "SENSE,4",
->     	"oddly observant",
->     	"natural intuition",
->     	"keen eye",
->     	"unnatural senses"
-
-"KIT,1", "KIT,2", "KIT,3", "KIT,4",
->     	"active imagination",
->     	"good kitsitter",
->     	"great kitsitter",
->     	"beloved kitsitter"
-
-"STORY,1", "STORY,2", "STORY,3", "STORY,4",
->     	"lover of stories",
->     	"good storyteller",
->     	"great storyteller",
->     	"masterful storyteller"
-
-"LORE,1", "LORE,2", "LORE,3", "LORE,4",
->     	"interested in Clan history",
->     	"learner of lore",
->     	"lore keeper",
->     	"lore master"
-
-"CAMP,1", "CAMP,2", "CAMP,3", "CAMP,4",
->     	"picky nest builder",
->     	"steady paws",
->     	"den builder",
->     	"camp keeper"
-
-"HEALER,1", "HEALER,2", "HEALER,3", "HEALER,4",
->     	"interested in herbs",
->     	"good healer",
->     	"great healer",
->     	"fantastic healer"
-
-"STAR,1", "STAR,2", "STAR,3", "STAR,4",
->     	"curious about StarClan",
->     	"innate connection to StarClan",
->     	"strong connection to StarClan",
->     	"unbreakable connection to StarClan"
-
-"OMEN,1", "OMEN,2", "OMEN,3", "OMEN,4",
->     	"interested in oddities",
->     	"omen seeker",
->     	"omen sense",
->     	"omen sight"
-
-"DREAM,1", "DREAM,2", "DREAM,3", "DREAM,4",
->     	"restless sleeper",
->     	"strange dreamer",
->     	"dream walker",
->     	"dream shaper"
-
-"CLAIRVOYANT,1", "CLAIRVOYANT,2", "CLAIRVOYANT,3", "CLAIRVOYANT,4",
->     	"oddly insightful",
->     	"somewhat clairvoyant",
->     	"fairly clairvoyant",
->     	"incredibly clairvoyant"
-
-"PROPHET,1", "PROPHET,2", "PROPHET,3", "PROPHET,4",
->     	"fascinated by prophecies",
->     	"prophecy seeker",
->     	"prophecy interpreter",
->     	"prophet"
-
-"GHOST,1", "GHOST,2", "GHOST,3", "GHOST,4",
->     	"morbid curiosity",
->     	"ghost sense",
->     	"ghost sight",
->     	"ghost speaker"
-
+| **SKILL,**       | **1**                            | **2**                     | **3**                    | **4**                          |
+|------------------|----------------------------------|---------------------------|--------------------------|--------------------------------|
+| **TEACHER,**     | "quick to help",                 | "good teacher",           | "great teacher",         | "excellent teacher",           |
+| **HUNTER,**      | "moss-ball hunter",              | "good hunter",            | "great hunter",          | "renowned hunter",             |
+| **FIGHTER,**     | "avid play-fighter",             | "good fighter",           | "formidable fighter",    | "unusually strong fighter"     |
+| **RUNNER,**      | "never sits still",              | "fast runner",            | "incredible runner",     | "fast as the wind",            |
+| **CLIMBER,**     | "constantly climbing",           | "good climber",           | "great climber",         | "impressive climber",          |
+| **SWIMMER,**     | "splashes in puddles",           | "good swimmer",           | "talented swimmer",      | "fish-like swimmer",           |
+| **SPEAKER,**     | "confident with words",          | "good speaker",           | "great speaker",         | "eloquent speaker",            |
+| **MEDIATOR,**    | "quick to make peace",           | "good mediator",          | "great mediator",        | "skilled mediator"             |
+| **CLEVER,**      | "quick witted",                  | "clever",                 | "very clever",           | "incredibly clever"            |
+| **INSIGHTFUL,**  | "careful listener",              | "helpful insight",        | "valuable insight",      | "trusted advisor"              |
+| **SENSE,**       | "oddly observant",               | "natural intuition",      | "keen eye",              | "unnatural senses"             |
+| **KIT,**         | "active imagination",            | "good kitsitter",         | "great kitsitter",       | "beloved kitsitter",           |
+| **STORY,**       | "lover of stories",              | "good storyteller",       | "great storyteller",     | "masterful storyteller"        |
+| **LORE,**        | "interested in Clan history",    | "learner of lore",        | "lore keeper",           | "lore master"                  |
+| **CAMP,**        | "picky nest builder",            | "steady paws",            | "den builder",           | "camp keeper"                  |
+| **HEALER,**      | "interested in herbs",           | "good healer",            | "great healer",          | "fantastic healer"             |
+| **STAR,**        | "curious about StarClan",        | "connection to StarClan", | "deep StarClan bond",    | "unshakable StarClan link",    |
+| **DARK,**        | "interested in the Dark Forest", | "Dark Forest affinity",   | "deep Dark Forest bond", | "unshakable Dark Forest link", |
+| **OMEN,**        | "interested in oddities",        | "omen seeker",            | "omen sense",            | "omen sight"                   |
+| **DREAM,**       | "restless sleeper",              | "strange dreamer",        | "dream walker",          | "dream shaper"                 |
+| **CLAIRVOYANT,** | "oddly insightful",              | "somewhat clairvoyant",   | "fairly clairvoyant",    | "incredibly clairvoyant"       |
+| **PROPHET,**     | "fascinated by prophecies",      | "prophecy seeker",        | "prophecy interpreter",  | "prophet"                      |
+| **GHOST**        | "morbid curiosity",              | "ghost sense",            | "ghost sight",           | "ghost speaker"                |
 
 
 # Name Guidelines
