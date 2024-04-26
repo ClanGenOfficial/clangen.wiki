@@ -1,3 +1,13 @@
+# Team Roles
+- Beta Tester
+  - Players who help us test the dev version of the game.
+- Apprentice Developer
+  - Developers who have been added to the team via application acceptance, but have not yet contributed to the dev or base game.
+- Developer
+  - Developers who have contributed to the dev or base game.
+- Senior Developer
+  - Developers who have contributed significantly and have the responsibility of reviewing and accepting pull requests.
+
 # Beta tester expectations
 
 ## Making a GitHub Issues bug report: 
