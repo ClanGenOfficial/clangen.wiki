@@ -1,0 +1,53 @@
+# Beta tester expectations
+
+## Making a GitHub Issues bug report: 
+( 1 ) Search the forums and the [issues list](https://github.com/ClanGenOfficial/clangen/issues) for your bug. If a post already exists for that error, don't make a new one. Please comment on the currently-existing issue to let us know that you are experiencing the issue as well, with as many screenshots as you can. 
+This is especially relevant for typos and spelling errors, which should all be collected under the same issue.
+
+( 2 ) If a post for your bug doesn't already exist, make one! You'll see a "New Issue" button on Issues page. Enter a title that is clear, specific, and easily searchable. Add any additional information (such as images, instructions to replicate) in the body of the issue. 
+
+( 3 ) Soon, a senior dev will review your issue, and give it appropriate tags.
+
+## Activity expectations WIP
+
+## Playtesting
+
+Betas are often invited to playtest secret, in development features before they go public. Remember to confine your discussion of these features to the private testing threads. 
+
+> [!CAUTION]
+>If you repeatedly break confidentiality, you are liable to be kicked from the beta testing program without warning.
+
+# Apprentice developer expectations WIP
+
+Need to document:
+- when you get your full role
+- app devs can't make private testing threads, work with a more senior dev to make one
+- make a contribution within 3 months of joining 
+
+# Developer expectations WIP
+
+SOMETHING SOMETHIGN section on how to label PRs with tags of coding, writing, art
+
+In the end it’s the SR devs responsibility to check what they merge. But it would be appreciated if everyone quickly tested all the major parts of a PR before submitting it to review. This includes testing whether Prs submitted will effect release builds, not just dev.
+
+SOMETHING SOMETHING milestone organisation
+
+## Activity expectations
+
+- You must be at least somewhat active in order to keep this role. 
+- Don't fret, though, our current cutoff is two months with no activity. 
+- This may be subject to change, but you'll be warned ahead of time. 
+- If you know you won't be active for a bit, you should request the DEV IN HIATUS role. 
+- You will not lose your developer role if you have the hiatus role on unless you have been completely inactive for over 9 months (with no communication).
+- Activity is defined as both making PRs to contribute to game milestones, but also contributing to discussions, pitching ideas, offering critique, and planning in the development channels and forum. 
+
+# Senior Developer expectations
+
+Senior developers are those with write access to the Clangen github. Nothing can be merged to Clangen without the approval of at least two senior developers.
+
+If a Pull Request is meant to fix an issue, please ensure the following: Check (or have the developer check) whether the bug affects the latest release branch, too. If it does:
+- Tell the developer to change the target branch of their Pull Request to the latest release branch. For example, release-0.10
+- Ensure that the Pull Request only contains the bugfixes. New features, pelts, sprites, [...] don't belong in a bugfix; there's some exceptions like the Halloween toggle, but usually we want to make sure that there's no gameplay difference between... let's say v0.10.0 and v0.10.5
+- You may review and approve as per usual; I'd ask you to refrain from making merges to the release branches though
+
+
