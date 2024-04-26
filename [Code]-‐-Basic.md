@@ -81,7 +81,81 @@ This is the base chance of an romantic interaction with another cat, when a cat 
 
 # Coding in Content
 ## Camp Backgrounds
-TODO: explain camp bg adding (Anju)
+To make the camp backgrounds themselves, go to [this page](https://github.com/ClanGenOfficial/clangen/wiki/%5BArt%5D-%E2%80%90-Basic#camp-bgs). Style guide for camp backgrounds can be found [here](https://github.com/ClanGenOfficial/clangen/wiki/%5BArt%5D-%E2%80%90-Style-Guides#camp-bgs-style-guide).
+
+The steps for adding a new camp background to the game go as following:
+1. **Add the camp image files to the correct folders with the correct names**
+2. **Creating and coding in a button to select said camp in clan creation screen**
+3. **Making sure "Randomize camp" option accounts for your new camp**
+4. **Adjusting cat sprite placements for the camp, if needed**
+
+Done! Let's go over those steps now.
+
+### Adding the images
+
+If you've followed the previous guides for camp background making, you'll know how to name your image files for them. What's left is simply adding them to their correct folders.
+
+Navigate to "resources/images/camp_bg". Each biome has their own folder here. Go to whichever biome's folder that you have decided for your camp.
+Then, simply add all of your camp image files to that folder.
+
+**Note!** Be careful to not replace any existing camps with your own files. You can see what number your camp should have by looking at the file names in the folder.
+
+![image](https://github.com/ClanGenOfficial/clangen/assets/54122046/36d58d49-ee01-493f-882c-f2af743aff60)
+
+_In the image above, the highest number given for the existing camps is 3, so the number given for your camp would be 4._
+
+### Adding the Button
+
+How to create the button images themselves will be touched up in the camp backgrounds guide linked above. You can add the completed button images to "resources/images/buttons". They should be named like this:
+
+`[camp name]_camp.png`
+
+`[camp name]_camp_hover.png`
+
+`[camp name]_camp_unavailable.png`
+
+Next, the button will be added into the code in two locations.
+
+In "resources/theme/image_buttons.json", you can find the other biome & camp buttons by using Ctrl + F and looking for "biome". The camp buttons code will look something like this;
+
+![image](https://github.com/ClanGenOfficial/clangen/assets/54122046/d5be8704-9d4a-4140-9371-504408b52c5d)
+
+Find the last camp/biome button code like this and add your own after it.
+Format:
+
+```json
+"#[your camp name]_tab": {
+    "prototype": "#image_button",
+    "images": {
+        "normal_image": {
+            "path": "resources/images/buttons/[your camp name]_camp.png"
+        },
+        "hovered_image": {
+            "path": "resources/images/buttons/[your camp name]_hover.png"
+        },
+        "selected_image": {
+            "path": "resources/images/buttons/[your camp name]_hover.png"
+        },
+        "disabled_image": {
+            "path": "resources/images/buttons/[your camp name]_unavailable.png"
+        }
+    }
+},
+```
+
+After that, we can go and add the button to the Make Clan Screen. Navigate to "scripts/screens/MakeClanScreen.py". You'll be editing the "refresh_selected_camp" function, which is most easy to find with Ctrl + F and searching for one of the camp names + "_tab". Like: `wasteland_tab`.
+
+Each biome will have an if-statement like this:
+
+![image](https://github.com/ClanGenOfficial/clangen/assets/54122046/7fc5a1f1-7b7a-4da5-a9ee-9569c5c2e8be)
+
+Find which biome your camp belongs to, and add a new self.tab line of code below the last one. Format:
+
+`self.tabs["tab3"] = UIImageButton(scale(pygame.Rect([position], [size])), "", object_id="#[your camp name]_tab", manager=MANAGER)`
+
+Replace the [position] and [size] with (x,y) coordinates.
+
+WIP: saving at this point to not lose progress
 
 ## Accessories
 
