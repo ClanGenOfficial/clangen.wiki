@@ -72,9 +72,22 @@ Find which biome your camp belongs to, and add a new self.tab line of code below
 
 The [position] and [size] should be replaced with (x,y) coordinates. **Size** is almost always the same: `(308, 60)`. The **position** has a couple of rules however. The x-position is usually a number near 170, but varies depending on how long the name of your camp is. For example, the "Grasslands" camp has a long name, so its x-position is 128. The "Cliff" camp however has a very short name, so the x-position is 222. Test out different lengths and see what fits for your camp. The y-position meanwhile should always be 70 pixels more than the last camp tab in your biome. If the last camp tab y-position is at 500, your y-position should be 570.
 
-Let's next find the "handle_choose_background_key" function. You can find it by tapping Ctrl + F and searching "def handle_choose_background_key".
+Let's next find the "handle_choose_background_event" function. You can find it by tapping Ctrl + F and searching "def handle_choose_background_event". How the next edits will look will depend on the amount of camps in each biome. At the bottom of the function, there is an elif -statement that looks something like this:
 
-WIP
+![image](https://github.com/ClanGenOfficial/clangen/assets/54122046/1af89cd6-2694-4e60-ae53-e75235e44240)
+
+This is how the "randomize background" button works. It accounts for the number of available camps in each biome, which at the time of taking this screenshot, was 3 camps in each biome except forest, which had 4. Therefore every other biome uses the parameters (1, 4) for the randrange function, while the Forest biome uses (1, 5). Use if-else statements to adjust the number for the number available camps in each biome. Example:
+
+```py
+            if self.biome_selected == 'Biome1':
+                self.selected_camp_tab = randrange (1, [number of camps in Biome1] + 1)
+            elif self.biome_selected == 'Biome2':
+                self.selected_camp_tab = randrange (1, [number of camps in Biome2] + 1)
+            else:
+                self.selected_camp_tab = randrange(1, [number, if the other biomes have the same number of camps] + 1)
+```
+
+With that, the buttons for selecting the new camp should be successfully coded into the game.
 
 ## 3. Adjusting Sprite & Button Placements inside Camp
 This step is not mandatory; if the placements are not edited for the camp, they will be found in their default locations. You probably won't want that for a unique camp design, though.
