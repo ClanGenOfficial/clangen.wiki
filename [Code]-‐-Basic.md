@@ -94,7 +94,7 @@ Done! Let's go over those steps now.
 
 If you've followed the previous guides for camp background making, you'll know how to name your image files for them. What's left is simply adding them to their correct folders.
 
-Navigate to "resources/images/camp_bg". Each biome has their own folder here. Go to whichever biome's folder that you have decided for your camp.
+Navigate to "resources/images/camp_bg", where each biome has their own folder. Go to whichever biome's folder that you have decided for your camp.
 Then, simply add all of your camp image files to that folder.
 
 **Note!** Be careful to not replace any existing camps with your own files. You can see what number your camp should have by looking at the file names in the folder.
@@ -103,7 +103,7 @@ Then, simply add all of your camp image files to that folder.
 
 _In the image above, the highest number given for the existing camps is 3, so the number given for your camp would be 4._
 
-### 2. Adding the Button
+### 2. Adding the Buttons
 
 How to create the button images themselves will be touched up in the camp backgrounds guide linked above. You can add the completed button images to "resources/images/buttons". They should be named like this:
 
