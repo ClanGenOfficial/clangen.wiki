@@ -19,9 +19,9 @@
 3.  Soon, a senior dev will review your issue, and give it appropriate tags.
 
 ## Activity expectations 
+
 - Beta tester are expected to have been active within the last three months. "Activity" is defined as any message within the betatesting channels (dev discussion and its threads + dev tech help), but there is some leeway to the time depending on the activity of development and what is there to currently test (it's not your fault if we give you nothing to test lol).
-- If the beta has not been active in betatesting channels for 3 months they're marked as inactive
-- Inactive beta tester can be removed from the program whenever the list of beta testers is updated.
+
 
 
 ## Playtesting
