@@ -20,7 +20,7 @@
 
 ## Activity expectations 
 
-- Beta tester are expected to have been active within the last three months. "Activity" is defined as any message within the betatesting channels (dev discussion and its threads + dev tech help), but there is some leeway to the time depending on the activity of development and what is there to currently test (it's not your fault if we give you nothing to test lol).
+- Beta testers are expected to have been active within the last three months. "Activity" is defined as any message within the betatesting channels (dev discussion and its threads + dev tech help), but there is some leeway to the time depending on the activity of development and what is there to currently test (it's not your fault if we give you nothing to test lol).
 
 
 
