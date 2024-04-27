@@ -133,7 +133,7 @@ Navigate to "resources/placements.json", where each camp has their cat and den l
     },
 ```
 
-Under the default are listed all camps, named in this format: `Biome+camp#`. It's a good idea to copy one of the pre-existing ones for your camp before you start editing it. Be sure to name it using that same format.
+Under the default are listed all camps, named in this format: `Biome+camp#`. You should make a new list like this under the others for your new camp - be sure to name it using that same format. It's a good idea to copy one of the pre-existing ones to save the effort of rewriting all of that.
 
 The editing process is quite straightforward and simple, although tedious; it involves a lot of testing to see what looks right. You edit the numbers after the "dens" to change the placements of the den labels. To edit the cat sprite placements, you edit the numbers in the lists after each "place". You are also able to add (or reduce) cat sprite placements by adding `[[number, number], "xy"]` in any of the lists - just be mindful of the right amount of square brackets and correct comma placements.
 
