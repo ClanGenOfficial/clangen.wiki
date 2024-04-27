@@ -25,14 +25,27 @@
 Betas are often invited to playtest secret, in development features before they go public. Remember to confine your discussion of these features to the private testing threads. 
 
 > [!CAUTION]
->If you repeatedly break confidentiality, you are liable to be kicked from the beta testing program without warning.
+> If you repeatedly break confidentiality, you are liable to be kicked from the beta testing program without warning.
 
-# Apprentice developer expectations WIP
+# Apprentice developer expectations
 
-Need to document:
-- when you get your full role
-- app devs can't make private testing threads, work with a more senior dev to make one
-- make a contribution within 3 months of joining 
+## Collaboration
+- Clangen is all about collaboration. We need to be flexible with each other when developing the game, and open to having our work edited, improved, and iterated on.
+- Therefore, everyone be kind. We don't want to work with assholes.
+- I also want to bring apprentice developer's attention to the good-first-issue label in our [github issues](https://github.com/ClanGenOfficial/clangen/issues)!  This label is given to issues that senior devs feel will be relatively simple to handle or will make a good introduction to the codebase.  We encourage you to check out issues with this label and consider working on them.  Feel free to ask for help from other contributors, these are meant to be learning experiences!
+- Make use of the private developer channels in the server to get to know fellow devs and find good places to start contributing!
+
+
+## Getting the full developer role
+- You'll get your full developer role when you have gotten content into the developmental version of Clangen, or into a private branch for a new Clangen feature/content update that is overseen by a senior developer
+- So basically, you graduate by getting your content accepted into the game
+- While an apprentice developer, you can't make private testing threads. Ask a more senior dev to make one for testing out your game changes
+
+## Activity expectations
+
+> [!TIP]
+> We expect apprentice developers to contribute to the Clangen development version within 3 months of getting the apprentice developer role. If you take longer and lose the role due to inactivity, you're always welcome to reapply to be a developer!
+
 
 # Developer expectations WIP
 
