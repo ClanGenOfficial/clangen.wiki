@@ -68,7 +68,9 @@ Each biome will have an if-statement like this:
 
 Find which biome your camp belongs to, and add a new self.tab line of code below the last one. Format:
 
-`self.tabs["tab#"] = UIImageButton(scale(pygame.Rect([position], [size])), "", object_id="#[your camp name]_tab", manager=MANAGER)`
+```py
+self.tabs["tab#"] = UIImageButton(scale(pygame.Rect([position], [size])), "", object_id="#[your camp name]_tab", manager=MANAGER)
+```
 
 The [position] and [size] should be replaced with (x,y) coordinates. **Size** is almost always the same: `(308, 60)`. The **position** has a couple of rules however. The x-position is usually a number near 170, but varies depending on how long the name of your camp is. For example, the "Grasslands" camp has a long name, so its x-position is 128. The "Cliff" camp however has a very short name, so the x-position is 222. Test out different lengths and see what fits for your camp. The y-position meanwhile should always be 70 pixels more than the last camp tab in your biome. If the last camp tab y-position is at 500, your y-position should be 570.
 
