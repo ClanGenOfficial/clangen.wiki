@@ -144,7 +144,7 @@ Few numbers to keep in mind:
 
 Photo-editing/painting programs may help you figure out the right placements, if they have measuring tools available.
 
-Your new camp should now be fully added into the game!
+Once this is all finished - your new camp should now be fully added into the game!
 
 # Accessories
 
