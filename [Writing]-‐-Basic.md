@@ -178,6 +178,7 @@ Some animals have multiple names that can refer to them, we want to keep our wri
 
 ## General Grammar/Writing Standards
 
+- We use American spelling!
 - Keep it simple!  We do not include direct dialogue within our events and we try to keep the word count of each event low.  
 - The classics:
   - you're vs your
