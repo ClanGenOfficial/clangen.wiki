@@ -261,7 +261,7 @@ Please have a look at the [full biome differences list](https://github.com/ClanG
 
 > The default weight for patrols in the general training json (that is, training patrols that can be triggered no matter what the biome) that don't have any constraints on the patrol ([relationship](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#relationship_constraint-liststr) or [p_l skill](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#pl_skill_constraint-liststr) constraints) is 5. This is so that these patrols are four times less likely to be chosen than biome specific content. 
 
-> The general hunting and border jsons have balancing patrols in them. These have very low weights (between 1-5) and aren't very interesting patrols, but they are made to that no matter what biome and season it is, the game has a pool of valid hunting and border patrols to choose from. 
+> The general hunting and border jsons have balancing patrols in them. These have very low weights (between 1-5) and aren't very interesting patrols, but they are made so that no matter what biome and season it is, the game has a pool of valid hunting and border patrols to choose from. 
 
 >[!TIP]
 > Hunting patrols have an additional level of filtering active above the patrol weights. First the game decides what prey reward the patrol should give (based on chances that change depending on the biome and season), and then, from the patrols that give that prey reward _as a non-stat success_, the acceptable patrols are weighed against each other. This naturally makes patrols that give huge prey rewards rare, no matter how many of those patrols you write. Don't worry about weighing hunting patrols according to their prey reward. Instead make each hunting patrol give roughly the same prey reward for all non-stat successes. The hunting filtering code will make sure the appropriate amount of prey is given. 
@@ -273,15 +273,27 @@ Please have a look at the [full biome differences list](https://github.com/ClanG
 ### chance of success: int
 >Control the chance for a patrol to succeed. Not an exact chance, since there are a lot of other factors (exp, skills, number of cats on the patrol) that affect the chance. Still, a higher number here indicates a higher chance to succeed. 
 
->[!TIP]
-> The important thing to understand with the success rate is just how we want each patrol type to feel, difficulty wise.  
-> - Training needs to be an easy difficulty, but the lowest with regards to [exp reward](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#exp-int). Training patrols have high relationship rewards.
-Hunting needs to be of moderate difficulty.  We don't want to starve out the cats, but there should still be some danger and failure to be found here. See default success rates. See also default hunting prey reward rates. 
-Border needs to be the hardest and most dangerous.  This is where experienced cats should shine! I recommend 30-40 as the average success rate for these patrols, with 10 and 20 being acceptable in most dangerous situations. See default success rates.
-Within border patrols, we also have new cat and other clan patrols.  We want to approach the success rates for these while keeping the reputation and relation levels in mind.  
-Herb Gathering should generally be easy to succeed at.  With this, we want to keep in mind that seasons play a big role in how med cat herbs grow and are made available.  Leaf-bare should be really difficult to find herbs in, while greenleaf should be spilling over with plants!  Danger should be kept to a minimum, but the odd injury or fatality is acceptable.
+> You do not need to adjust the success chance for different patrol sizes.  The success rate for a solo cat patrol should match its full patrol size variation.  Remember that each cat added to a patrol buffs its success chance, we don't need to give them any extra help.
 
-You do not need to adjust the success chance for different patrol sizes.  The success rate for a solo cat patrol should match its full patrol size variation.  Remember that each cat added to a patrol generally buffs its success chance, we don't need to give them any extra help.
+> The rarer the patrol, the more you should feel comfortable differing from these guidelines. Factors that make patrols rarer are [weight](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#weight-int), constraints ([relationship](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#relationship_constraint-liststr) or [p_l skill](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#pl_skill_constraint-liststr), [min_max_status](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#min_max_status-dictstr-listint) for example requiring the patrol to have both the leader and deputy on it to unlock, [patrol size](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#min_cats-int), and the subtypes of [new_cat](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#outsider_rep) and [other_clan](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#other_clan_rep) 
+
+> Tiri has made default success chances to work from for the general non biome specific patrols, for beach, for desert, for forest, for mountains, for plains, and for wetlands.
+
+#### Default success for any biome patrols:
+
+> This section covers the chance of success for the patrols that are general to any biome and season, in the resources/dicts/patrols/general folder, for border, hunting, medcat, and training. Therefore all these patrols do not have a chance of success that varies with the seasons.
+
+| Patrol type             | Success chance         |
+|-------------------------|------------------------|
+| border                  | 40                     |
+| hunting                 | 50                     |
+| herb_gathering          | 50                     |
+| training.               | 60                     |
+
+
+
+
+
 
 
 
