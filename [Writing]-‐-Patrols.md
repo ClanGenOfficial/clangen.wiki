@@ -342,6 +342,8 @@ This is a good starting point for writing your own outcomes.
 "stat_skill": [],
 "stat_trait": [],
 "can_have_stat": [],
+"prey": [],
+        "herbs": [],
 "lost_cats": [],
 	"dead_cats": [],
 	"outsider_rep": null,
@@ -454,7 +456,13 @@ What each parameter does, and what the options are for outcomes.
 
 ***
 
-### "prey": List[str]
+### prey: List[str]
+
+>[Back to Outcome Block Template](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#outcome-block-template)
+
+***
+
+### herbs: List[str]
 
 >[Back to Outcome Block Template](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#outcome-block-template)
 
