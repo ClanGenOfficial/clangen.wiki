@@ -5,6 +5,8 @@ When considering patrols, keep in mind challenge vs reward. That isn't to say ce
 
 #TODO: add guidelines regarding tracking and requests sheets for art
 
+#TODO: add guide to hunting filtering code
+
 [Full ClanGen writing universal guidelines](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Basic#the-basics)
 
 ## Replacement Text
@@ -164,6 +166,16 @@ Please have a look at the [full biome differences list](https://github.com/ClanG
 | "border"         | border patrol                            |
 | "training"       | training patrol                          |
 
+**Differences between the types** 
+> Training patrols are an easy difficulty for [success chance](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#chance-of-success-int), but the lowest with regards to [exp reward](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#exp-int). Training patrols have high [relationship rewards](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#relationships-listdictstr-various).
+> Hunting patrols are of moderate difficulty for [success chance](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#chance-of-success-int).  Hunting patrols are subject to [extra filtering](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Advanced-documentation#todo-hunting-filtering-in-depth) that effects what 
+
+We don't want to starve out the cats, but there should still be some danger and failure to be found here. See default success rates. See also default hunting prey reward rates. 
+Border needs to be the hardest and most dangerous.  This is where experienced cats should shine! I recommend 30-40 as the average success rate for these patrols, with 10 and 20 being acceptable in most dangerous situations. See default success rates.
+Within border patrols, we also have new cat and other clan patrols.  We want to approach the success rates for these while keeping the reputation and relation levels in mind.  
+Herb Gathering should generally be easy to succeed at.  With this, we want to keep in mind that seasons play a big role in how med cat herbs grow and are made available.  Leaf-bare should be really difficult to find herbs in, while greenleaf should be spilling over with plants!  Danger should be kept to a minimum, but the odd injury or fatality is acceptable.
+
+
 >[!TIP]
 > There are two further subtypes of patrols which occur as isolated events within the four main types. These are other_clan and new_cat patrols. Other clan patrols deal with the Clans neighboring the player Clan and are discussed [here](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#other_clan_rep). New cat patrols deal with patrols where a new cat joins the player Clan. The chance of finding a new_cat patrol is discussed [here](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#outsider_rep), the new_cat tag is discussed [here](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#tags-liststr), and the code to generate a new_cat is discussed [here](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#new_cat-listliststr). A patrol is firstly one of the four types, e.g herb gathering, and then can also be a other_clan or new_cat (or both!) patrol in addition to the four basic types. 
 >
@@ -243,12 +255,33 @@ Please have a look at the [full biome differences list](https://github.com/ClanG
 ### weight: int
 >Controls how common a patrol is. A "normal" patrol would be ~20. A lower number makes the patrol less common, and a higher number make the patrol more common
 
+> Most constrained patrols ([relationship](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#relationship_constraint-liststr) or [p_l skill](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#pl_skill_constraint-liststr) constraints) have a weight of 40, making them twice as likely to trigger if the conditions to unlock them are met.
+
+> The default weight for patrols in the general training json (that is, training patrols that can be triggered no matter what the biome) that don't have any constraints on the patrol ([relationship](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#relationship_constraint-liststr) or [p_l skill](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#pl_skill_constraint-liststr) constraints) is 5. This is so that these patrols are four times less likely to be chosen than biome specific content. 
+
+> The general hunting and border jsons have balancing patrols in them. These have very low weights (between 1-5) and aren't very interesting patrols, but they are made to that no matter what biome and season it is, the game has a pool of valid hunting and border patrols to choose from. 
+
+>[!TIP]
+> Hunting patrols have an additional level of filtering active above the patrol weights. First the game decides what prey reward the patrol should give (based on chances that change depending on the biome and season), and then, from the patrols that give that prey reward _as a non-stat success_, the acceptable patrols are weighed against each other. This naturally makes patrols that give huge prey rewards rare, no matter how many of those patrols you write. Don't worry about weighing hunting patrols according to their prey reward. Instead make each hunting patrol give roughly the same prey reward for all non-stat successes. The hunting filtering code will make sure the appropriate amount of prey is given. 
+
 [Back to Patrol Template](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#patrol-template)
 
 ***
 
 ### chance of success: int
->Control the chance for a patrol to succeed. Not an exact chance, since there are a lot of other factors (exp, skills) that affect the chance. Still, a higher number here indicates a higher chance to succeed. 
+>Control the chance for a patrol to succeed. Not an exact chance, since there are a lot of other factors (exp, skills, number of cats on the patrol) that affect the chance. Still, a higher number here indicates a higher chance to succeed. 
+
+>[!TIP]
+> The important thing to understand with the success rate is just how we want each patrol type to feel, difficulty wise.  
+> - Training needs to be an easy difficulty, but the lowest with regards to [exp reward](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#exp-int). Training patrols have high relationship rewards.
+Hunting needs to be of moderate difficulty.  We don't want to starve out the cats, but there should still be some danger and failure to be found here. See default success rates. See also default hunting prey reward rates. 
+Border needs to be the hardest and most dangerous.  This is where experienced cats should shine! I recommend 30-40 as the average success rate for these patrols, with 10 and 20 being acceptable in most dangerous situations. See default success rates.
+Within border patrols, we also have new cat and other clan patrols.  We want to approach the success rates for these while keeping the reputation and relation levels in mind.  
+Herb Gathering should generally be easy to succeed at.  With this, we want to keep in mind that seasons play a big role in how med cat herbs grow and are made available.  Leaf-bare should be really difficult to find herbs in, while greenleaf should be spilling over with plants!  Danger should be kept to a minimum, but the odd injury or fatality is acceptable.
+
+You do not need to adjust the success chance for different patrol sizes.  The success rate for a solo cat patrol should match its full patrol size variation.  Remember that each cat added to a patrol generally buffs its success chance, we don't need to give them any extra help.
+
+
 
 [Back to Patrol Template](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#patrol-template)
 
@@ -417,6 +450,12 @@ What each parameter does, and what the options are for outcomes.
 | "healer" | Stat cat must be a medicine cat or medicine cat apprentice. Note that this doesn't override default behavior, only adds an additional requirement. |
 
 >
+>[Back to Outcome Block Template](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#outcome-block-template)
+
+***
+
+### "prey": List[str]
+
 >[Back to Outcome Block Template](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#outcome-block-template)
 
 ***
