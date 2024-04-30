@@ -275,11 +275,13 @@ Please have a look at the [full biome differences list](https://github.com/ClanG
 
 > You do not need to adjust the success chance for different patrol sizes.  The success rate for a solo cat patrol should match its full patrol size variation.  Remember that each cat added to a patrol buffs its success chance, we don't need to give them any extra help.
 
-> The rarer the patrol, the more you should feel comfortable differing from these guidelines. Factors that make patrols rarer are [weight](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#weight-int), constraints ([relationship](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#relationship_constraint-liststr) or [p_l skill](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#pl_skill_constraint-liststr), [min_max_status](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#min_max_status-dictstr-listint) for example requiring the patrol to have both the leader and deputy on it to unlock, [patrol size](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#min_cats-int), and the subtypes of [new_cat](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#outsider_rep) and [other_clan](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#other_clan_rep) 
+> The rarer the patrol, the more you should feel comfortable differing from these guidelines. Factors that make patrols rarer are [weight](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#weight-int), constraints ([relationship](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#relationship_constraint-liststr) or [p_l skill](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#pl_skill_constraint-liststr)), [min_max_status](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#min_max_status-dictstr-listint) for example requiring the patrol to have both the leader and deputy on it to unlock, [patrol size](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#min_cats-int), and the subtypes of [new_cat](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#outsider_rep) and [other_clan](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#other_clan_rep) 
 
 > Tiri has made default success chances to work from for the general non biome specific patrols, for beach, for desert, for forest, for mountains, for plains, and for wetlands.
 
-#### Default success for any biome patrols:
+> For medicine cat patrols that involve 'magic', such as ghosts, StarClan, the Dark Forest, or anything else unnatural, you should not automatically use the default medicine success values. Instead, consult an experienced writer for adjusting your chance of success.
+
+#### Default Success Any Biome:
 
 > This section covers the chance of success for the patrols that are general to any biome and season, in the resources/dicts/patrols/general folder, for border, hunting, medcat, and training. Therefore all these patrols do not have a chance of success that varies with the seasons.
 
@@ -288,7 +290,37 @@ Please have a look at the [full biome differences list](https://github.com/ClanG
 | border                  | 40                     |
 | hunting                 | 50                     |
 | herb_gathering          | 50                     |
-| training.               | 60                     |
+| training                | 60                     |
+
+
+#### Default Success Beach: 
+
+| Season                      | Patrol type            | Success chance         |
+|-----------------------------|------------------------|------------------------|
+| Non-seasonal default        | training               | 60                     |
+| greenleaf                   | training               | 65                     |
+| leaf-bare                   | training               | 55                     |
+| leaf-fall                   | training               | 60                     |
+| newleaf                     | training               | 60                     |
+|-----------------------------|------------------------|------------------------|
+| Non-seasonal default        | hunting                | 50                     |
+| greenleaf                   | hunting                | 50                     |
+| leaf-bare                   | hunting                | 40                     |
+| leaf-fall                   | hunting                | 50                     |
+| newleaf                     | hunting                | 50                     |
+|-----------------------------|------------------------|------------------------|
+| Non-seasonal default        | border                 | 40                     |
+| greenleaf                   | border                 | 50                     |
+| leaf-bare                   | border                 | 40                     |
+| leaf-fall                   | border                 | 40                     |
+| newleaf                     | border                 | 40                     |
+|-----------------------------|------------------------|------------------------|
+| Non-seasonal default        | herb_gathering         | 50                     |
+| greenleaf                   | herb_gathering         | 60                     |
+| leaf-bare                   | herb_gathering         | 40                     |
+| leaf-fall                   | herb_gathering         | 50                     |
+| newleaf                     | herb_gathering         | 50                     |
+|-----------------------------|------------------------|------------------------|
 
 
 
