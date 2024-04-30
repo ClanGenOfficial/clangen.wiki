@@ -277,9 +277,13 @@ Please have a look at the [full biome differences list](https://github.com/ClanG
 
 > The rarer the patrol, the more you should feel comfortable differing from these guidelines. Factors that make patrols rarer are [weight](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#weight-int), constraints ([relationship](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#relationship_constraint-liststr) or [p_l skill](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#pl_skill_constraint-liststr)), [min_max_status](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#min_max_status-dictstr-listint) for example requiring the patrol to have both the leader and deputy on it to unlock, [patrol size](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#min_cats-int), and the subtypes of [new_cat](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#outsider_rep) and [other_clan](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#other_clan_rep) 
 
-> Tiri has made default success chances to work from for the general non biome specific patrols, for beach, for desert, for forest, for mountains, for plains, and for wetlands.
-
 > For medicine cat patrols that involve 'magic', such as ghosts, StarClan, the Dark Forest, or anything else unnatural, you should not automatically use the default medicine success values. Instead, consult an experienced writer for adjusting your chance of success.
+
+> Border patrols gain most of their danger not necessarily from an increased chance of failing, but from worse consequences being associated with their failure (death, massive injury). However, border patrols also tend to be more varied in their chance of success than most patrol types, with both extremely safe and extremely risky patrols present in the patrol pool. You are both welcome and encouraged to adjust the chance of success away from the default values.
+
+> Tiri has made default success chances to work from for the general [non biome specific patrols](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#default-success-any-biome), for [beach](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#default-success-beach), for desert, for forest, for mountains, for plains, and for wetlands.
+
+
 
 #### Default Success Any Biome:
 
@@ -292,6 +296,9 @@ Please have a look at the [full biome differences list](https://github.com/ClanG
 | herb_gathering          | 50                     |
 | training                | 60                     |
 
+[Back to chance of success](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#chance-of-success-int)
+
+[Back to Patrol Template](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#patrol-template)
 
 #### Default Success Beach: 
 
@@ -322,9 +329,42 @@ Please have a look at the [full biome differences list](https://github.com/ClanG
 | newleaf                     | herb_gathering         | 50                     |
 |-----------------------------|------------------------|------------------------|
 
+[Back to chance of success](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#chance-of-success-int)
 
+[Back to Patrol Template](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#patrol-template)
 
+#### Default Success Desert: 
 
+| Season                      | Patrol type            | Success chance         |
+|-----------------------------|------------------------|------------------------|
+| Non-seasonal default        | training               | 60                     |
+| greenleaf                   | training               | 40                     |
+| leaf-bare                   | training               | 70                     |
+| leaf-fall                   | training               | 60                     |
+| newleaf                     | training               | 60                     |
+|-----------------------------|------------------------|------------------------|
+| Non-seasonal default        | hunting                | 50                     |
+| greenleaf                   | hunting                | 30                     |
+| leaf-bare                   | hunting                | 65                     |
+| leaf-fall                   | hunting                | 50                     |
+| newleaf                     | hunting                | 50                     |
+|-----------------------------|------------------------|------------------------|
+| Non-seasonal default        | border                 | 40                     |
+| greenleaf                   | border                 | 20                     |
+| leaf-bare                   | border                 | 60                     |
+| leaf-fall                   | border                 | 40                     |
+| newleaf                     | border                 | 40                     |
+|-----------------------------|------------------------|------------------------|
+| Non-seasonal default        | herb_gathering         | 40                     |
+| greenleaf                   | herb_gathering         | 30                     |
+| leaf-bare                   | herb_gathering         | 50                     |
+| leaf-fall                   | herb_gathering         | 40                     |
+| newleaf                     | herb_gathering         | 40                     |
+|-----------------------------|------------------------|------------------------|
+
+[Back to chance of success](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#chance-of-success-int)
+
+[Back to Patrol Template](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#patrol-template)
 
 
 
