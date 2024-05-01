@@ -777,7 +777,7 @@ What each parameter does, and what the options are for outcomes.
 ### art: str
 >Optional. Name of outcome-specific art, without file extension (no .png). If no art is specified, the intro art will be used. 
 >
-> Example: "art_clean": "bord_general_intro",
+> Example: "art": "bord_general_intro",
 >
 >[Back to Outcome Block Template](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#outcome-block-template)
 
