@@ -204,14 +204,18 @@ Please have a look at the [full biome differences list](https://github.com/ClanG
 ***
 
 ### patrol_art: str
->The name of displayed patrol art file, without any file extension.
+>The name of displayed patrol art file, without any file extension (no .png).
+>
+> Example: "patrol_art": "bord_general_intro",
 
 [Back to Patrol Template](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#patrol-template)
 
 ***
 
 ### patrol_art_clean: str
->If patrol_art contains gore, this line can hold a clean version. The existence of a non-empty string in this parameter marks the patrol art in "patrol_art" as explicit.
+>If patrol_art contains gore, this line can hold a clean version. The existence of a non-empty string in this parameter marks the patrol art in "patrol_art" as explicit. The game will then use the clean version if the "Allow mild gore and blood in patrol artwork" setting is off, and the explicit version if this setting is on. Specify art by using the name of the image without the file extension (no .png).
+>
+> Example: "patrol_art_clean": "bord_general_intro",
 
 [Back to Patrol Template](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#patrol-template)
 
@@ -771,12 +775,16 @@ What each parameter does, and what the options are for outcomes.
 ***
 
 ### art: str
->Optional. Name of outcome-specific art, without file extension. If no art is specified, the intro art will be used. 
+>Optional. Name of outcome-specific art, without file extension (no .png). If no art is specified, the intro art will be used. 
+>
+> Example: "art_clean": "bord_general_intro",
 >
 >[Back to Outcome Block Template](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#outcome-block-template)
 
 ### art_clean: str
->Optional. Name of non-gore outcome-specific art, without file extension. Adding a clean version of the art marks the normal version as containing gore. 
+>Optional. Name of non-gore outcome-specific art, without file extension (no .png). Adding a clean version of the art marks the normal version as containing gore. The game will then use the clean version if the "Allow mild gore and blood in patrol artwork" setting is off, and the explicit version if this setting is on.
+>
+> Example: "art_clean": "bord_general_intro",
 >
 >[Back to Outcome Block Template](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#outcome-block-template)
 
