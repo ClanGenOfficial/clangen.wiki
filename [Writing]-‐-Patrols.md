@@ -370,8 +370,135 @@ Please have a look at the [full biome differences list](https://github.com/ClanG
 
 [Back to Patrol Template](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#patrol-template)
 
+#### Default Success Forest: 
 
+| Season                      | Patrol type            | Success chance         |
+|-----------------------------|------------------------|------------------------|
+| Non-seasonal default        | training               | 60                     |
+| greenleaf                   | training               | 70                     |
+| leaf-bare                   | training               | 50                     |
+| leaf-fall                   | training               | 60                     |
+| newleaf                     | training               | 60                     |
+|-----------------------------|------------------------|------------------------|
+| Non-seasonal default        | hunting                | 50                     |
+| greenleaf                   | hunting                | 60                     |
+| leaf-bare                   | hunting                | 35                     |
+| leaf-fall                   | hunting                | 50                     |
+| newleaf                     | hunting                | 50                     |
+|-----------------------------|------------------------|------------------------|
+| Non-seasonal default        | border                 | 40                     |
+| greenleaf                   | border                 | 50                     |
+| leaf-bare                   | border                 | 30                     |
+| leaf-fall                   | border                 | 40                     |
+| newleaf                     | border                 | 40                     |
+|-----------------------------|------------------------|------------------------|
+| Non-seasonal default        | herb_gathering         | 50                     |
+| greenleaf                   | herb_gathering         | 60                     |
+| leaf-bare                   | herb_gathering         | 40                     |
+| leaf-fall                   | herb_gathering         | 50                     |
+| newleaf                     | herb_gathering         | 50                     |
+|-----------------------------|------------------------|------------------------|
 
+[Back to chance of success](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#chance-of-success-int)
+
+[Back to Patrol Template](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#patrol-template)
+
+#### Default Success Mountainous: 
+
+| Season                      | Patrol type            | Success chance         |
+|-----------------------------|------------------------|------------------------|
+| Non-seasonal default        | training               | 60                     |
+| greenleaf                   | training               | 70                     |
+| leaf-bare                   | training               | 40                     |
+| leaf-fall                   | training               | 60                     |
+| newleaf                     | training               | 60                     |
+|-----------------------------|------------------------|------------------------|
+| Non-seasonal default        | hunting                | 50                     |
+| greenleaf                   | hunting                | 65                     |
+| leaf-bare                   | hunting                | 35                     |
+| leaf-fall                   | hunting                | 50                     |
+| newleaf                     | hunting                | 50                     |
+|-----------------------------|------------------------|------------------------|
+| Non-seasonal default        | border                 | 40                     |
+| greenleaf                   | border                 | 60                     |
+| leaf-bare                   | border                 | 20                     |
+| leaf-fall                   | border                 | 40                     |
+| newleaf                     | border                 | 40                     |
+|-----------------------------|------------------------|------------------------|
+| Non-seasonal default        | herb_gathering         | 60                     |
+| greenleaf                   | herb_gathering         | 70                     |
+| leaf-bare                   | herb_gathering         | 40                     |
+| leaf-fall                   | herb_gathering         | 60                     |
+| newleaf                     | herb_gathering         | 60                     |
+|-----------------------------|------------------------|------------------------|
+
+[Back to chance of success](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#chance-of-success-int)
+
+[Back to Patrol Template](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#patrol-template)
+
+#### Default Success Plains: 
+
+| Season                      | Patrol type            | Success chance         |
+|-----------------------------|------------------------|------------------------|
+| Non-seasonal default        | training               | 60                     |
+| greenleaf                   | training               | 70                     |
+| leaf-bare                   | training               | 50                     |
+| leaf-fall                   | training               | 60                     |
+| newleaf                     | training               | 60                     |
+|-----------------------------|------------------------|------------------------|
+| Non-seasonal default        | hunting                | 50                     |
+| greenleaf                   | hunting                | 60                     |
+| leaf-bare                   | hunting                | 35                     |
+| leaf-fall                   | hunting                | 50                     |
+| newleaf                     | hunting                | 50                     |
+|-----------------------------|------------------------|------------------------|
+| Non-seasonal default        | border                 | 40                     |
+| greenleaf                   | border                 | 50                     |
+| leaf-bare                   | border                 | 30                     |
+| leaf-fall                   | border                 | 40                     |
+| newleaf                     | border                 | 40                     |
+|-----------------------------|------------------------|------------------------|
+| Non-seasonal default        | herb_gathering         | 50                     |
+| greenleaf                   | herb_gathering         | 60                     |
+| leaf-bare                   | herb_gathering         | 40                     |
+| leaf-fall                   | herb_gathering         | 50                     |
+| newleaf                     | herb_gathering         | 50                     |
+|-----------------------------|------------------------|------------------------|
+
+[Back to chance of success](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#chance-of-success-int)
+
+[Back to Patrol Template](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#patrol-template)
+
+#### Default Success Wetlands: 
+
+| Season                      | Patrol type            | Success chance         |
+|-----------------------------|------------------------|------------------------|
+| Non-seasonal default        | training               | 60                     |
+| greenleaf                   | training               | 65                     |
+| leaf-bare                   | training               | 55                     |
+| leaf-fall                   | training               | 60                     |
+| newleaf                     | training               | 60                     |
+|-----------------------------|------------------------|------------------------|
+| Non-seasonal default        | hunting                | 50                     |
+| greenleaf                   | hunting                | 50                     |
+| leaf-bare                   | hunting                | 40                     |
+| leaf-fall                   | hunting                | 50                     |
+| newleaf                     | hunting                | 50                     |
+|-----------------------------|------------------------|------------------------|
+| Non-seasonal default        | border                 | 40                     |
+| greenleaf                   | border                 | 50                     |
+| leaf-bare                   | border                 | 40                     |
+| leaf-fall                   | border                 | 40                     |
+| newleaf                     | border                 | 40                     |
+|-----------------------------|------------------------|------------------------|
+| Non-seasonal default        | herb_gathering         | 60                     |
+| greenleaf                   | herb_gathering         | 70                     |
+| leaf-bare                   | herb_gathering         | 50                     |
+| leaf-fall                   | herb_gathering         | 60                     |
+| newleaf                     | herb_gathering         | 60                     |
+|-----------------------------|------------------------|------------------------|
+
+[Back to chance of success](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#chance-of-success-int)
 
 [Back to Patrol Template](https://github.com/ClanGenOfficial/clangen/wiki/%5BWriting%5D-%E2%80%90-Patrols#patrol-template)
 
