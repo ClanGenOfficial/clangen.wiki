@@ -304,23 +304,18 @@ Our events generally require writers to "tag" certain attributes.  These "tags" 
 > "claw-wound", "bite-wound", "cat bite", "beak bite", "snake bite", "rat bite", "tick bites", "blood loss", "broken jaw", "broken bone", "mangled leg", "dislocated joint", "joint pain", "sprain", "mangled tail", "bruises", "cracked pads", "sore", "phantom pain", "scrapes", "small cut", "torn pelt", "torn ear", "frostbite", "recovering from birth", "water in their lungs", "burn", "severe burn", "shock", "lingering shock", "shivering", "dehydrated", "head damage", "damaged eyes", "quilled by a porcupine", "broken back", "poisoned", "bee sting", "headache", "severe headache", "pregnant",
 
 Taggable Injury Pools:
-> "battle_injury": ["claw-wound", "cat bite", "mangled leg", "mangled tail", "torn pelt"],
 
-> "minor_injury": ["sprain", "sore", "bruises", "scrapes"],
-
-> "blunt_force_injury": ["broken bone", "broken back", "head damage", "broken jaw"],
-
-> "hot_injury": ["heat exhaustion", "heat stroke", "dehydrated"],
-
-> "cold_injury": ["shivering", "frostbite"],
-
-> "big_bite_injury": ["bite-wound", "broken bone", "torn pelt", "mangled leg", "mangled tail"],
-
-> "small_bite_injury": ["bite-wound", "torn ear", "torn pelt", "scrapes"],
-
-> "beak_bite": ["beak bite", "torn ear", "scrapes"],
-
-> "rat_bite": ["rat bite", "torn ear", "torn pelt"]
+| **INJURY POOL NAME** | **INJURIES**                                                            |
+|----------------------|-------------------------------------------------------------------------|
+| "battle_injury"      | "claw-wound", "cat bite", "mangled leg", "mangled tail", "torn pelt"    |
+| "minor_injury"       | "sprain", "sore", "bruises", "scrapes"                                  |
+| "blunt_force_injury" | "broken bone", "broken back", "head damage", "broken jaw"               |
+| "hot_injury"         | "heat exhaustion", "heat stroke", "dehydrated"                          |
+| "cold_injury"        | "shivering", "frostbite"                                                |
+| "big_bite_injury"    | "bite-wound", "broken bone", "torn pelt", "mangled leg", "mangled tail" |
+| "small_bite_injury"  | "bite-wound", "torn ear", "torn pelt", "scrapes"                        |
+| "beak_bite"          | "beak bite", "torn ear", "scrapes"                                      |
+| "rat_bite"           | "rat bite", "torn ear", "torn pelt"  
 
 
 If you’d like a patrol to have an injury from one of the injury pools above, use the pool name (i.e. "battle_injury" for injuries from other cats) instead of the injury.  Think we need another pool? Let the senior developers know in the discord developer areas and let's talk.  We can have many different pools, there's no limit!
@@ -338,10 +333,22 @@ Generally we want to avoid giving a permanent condition to a cat, instead we sho
 > If you would like a visual reference for how each scar appears on the sprite, please check the [Scar Visual Guide](https://docs.google.com/spreadsheets/d/18T-VPGo4GJP35ECYnkzqKZThd6t8j7TwN97QspXtXY0/edit#gid=1080597059).
 
 ## Backstories
-> "clanborn", "halfclan1", "halfclan2", "outsider_roots1", "outsider_roots2", "loner1", "loner2", "loner3", "loner4", "kittypet1", "kittypet2", "kittypet3", "kittypet4", "rogue1", "rogue2", "rogue3", "abandoned1", "abandoned2", "abandoned3", "abandoned4", "otherclan1", "otherclan2", "otherclan3", "otherclan4", "disgraced1", "disgraced2", "disgraced3", "retired_leader", "medicine_cat", "ostracized_warrior", "refugee1", "refugee2", "refugee3", "refugee4", "refugee5", "refugee6", "tragedy_survivor1", "tragedy_survivor2", "tragedy_survivor3", "tragedy_survivor4", "wandering_healer1", "wandering_healer2", "guided1", "guided2", "guided3", "guided4", "orphaned1", "orphaned2", "orphaned3", "orphaned4", "orphaned5", "orphaned6", "outsider1", "outsider2", "outsider3",
+You can use either the backstory pool name, or an individual backstory name.  When using a backstory pool, please be sure to check that all the backstories contained within will have text suitable for your needs.  You can find the backstory text within `resources/dicts/backstories.json`
 
-There are also backstory categories - similar to injury pools, tagging with a category will pick one backstory from those categorized together:
-> "clan_founder_backstories", "clanborn_backstories", "outsider_roots_backstories", "half_clan_backstories", "loner_backstories", "rogue_backstories", "kittypet_backstories", "former_clancat_backstories", "healer_backstories", "orphaned_backstories", "abandoned_backstories", "outsider_backstories"
+| **BACKSTORY POOL NAMES**     | **BACKSTORIES**                                                                                                                                                                                    |
+|------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| "clan_founder_backstories"   | "clan_founder"                                                                                                                                                                                     |
+| "clanborn_backstories"       | "clanborn"                                                                                                                                                                                         |
+| "outsider_roots_backstories" | "outsider_roots1", "outsider_roots2"                                                                                                                                                               |
+| "half_clan_backstories"      | "halfclan1", "halfclan2"                                                                                                                                                                           |
+| "loner_backstories"          | "loner1", "loner2", "loner3", "loner4", "refugee2", "tragedy_survivor4", "guided3", "refugee5", "wandering_healer2"                                                                                |
+| "rogue_backstories"          | "rogue1", "rogue2", "rogue3", "refugee4", "tragedy_survivor2", "guided2", "refugee5", "wandering_healer1"                                                                                          |
+| "kittypet_backstories"       | "kittypet1", "kittypet2", "kittypet3", "kittypet4", "refugee3", "tragedy_survivor3", "guided1", "refugee6"                                                                                         |
+| "former_clancat_backstories" | "otherclan1", "otherclan2", "otherclan3", "ostracized_warrior", "disgraced1", "disgraced2", "disgraced3", "retired_leader", "refugee1", "tragedy_survivor1", "medicine_cat", "guided4", "refugee5" |
+| "healer_backstories"         | "medicine_cat", "wandering_healer1", "wandering_healer2"                                                                                                                                           |
+| "orphaned_backstories"       | "orphaned1", "orphaned2", "orphaned3", "orphaned4", "orphaned5", "orphaned6"                                                                                                                       |
+| "abandoned_backstories"      | "abandoned1", "abandoned2", "abandoned3", "abandoned4"                                                                                                                                             |
+| "outsider_backstories"       | "outsider1", "outsider2", "outsider3"         
 
 ## Statuses
 > "newborn", "kitten" "apprentice", "mediator apprentice", "medicine cat apprentice", "warrior", "mediator", "medicine cat", "deputy", "leader", "elder", "any", 
