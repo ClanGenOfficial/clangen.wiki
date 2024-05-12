@@ -40,7 +40,7 @@ WIP
 ## Accessories
 #TODO: explain sprite sheets
 
-[Accessories](https://github.com/ClanGenOfficial/clangen/wiki/%5BArt%5D-%E2%80%90-Style-Guide#accessory-style-guide)
+[Accessories](https://github.com/ClanGenOfficial/clangen/wiki/%5BArt%5D-%E2%80%90-Style-Guides#accessory-style-guide)
 
 ## Camp BGs
 ### File name
