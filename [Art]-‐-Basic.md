@@ -35,7 +35,7 @@ Some spritesheets are made to be masks rather than be drawn normally. At the tim
 
 WIP
 
-[Cat Sprites](https://github.com/ClanGenOfficial/clangen/wiki/%5BArt%5D-%E2%80%90-Style-Guide#clangen-cat-sprites)
+[Cat Sprites](https://github.com/ClanGenOfficial/clangen/wiki/%5BArt%5D-%E2%80%90-Style-Guides#clangen-cat-sprites)
 
 ## Accessories
 #TODO: explain sprite sheets
@@ -62,7 +62,7 @@ As an example, the nighttime forest greenleaf grotto camp is be named `greenleaf
 ### Camp Button
 Your camp BG will also need a button to be used on the clan creation screen!  If you're able to create and provide this button, then the addition of your BG into the game proper will go much faster.  Check the [User Interface](https://github.com/ClanGenOfficial/clangen/wiki/%5BArt%5D-%E2%80%90-Basic#user-interface) art section for more information on creating this.
 
-[Camp BGs Style Guide](https://github.com/ClanGenOfficial/clangen/wiki/%5BArt%5D-%E2%80%90-Style-Guide#camp-bgs-style-guide)
+[Camp BGs Style Guide](https://github.com/ClanGenOfficial/clangen/wiki/%5BArt%5D-%E2%80%90-Style-Guides#camp-bgs-style-guide)
 
 ## Patrol Sprites
 To find out what patrol sprites are currently needed for the game, you can check our Tracking and Requests Spreadsheets.  Follow the instructions found within those spreadsheets to claim and check off patrol sprites.  
