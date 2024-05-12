@@ -77,4 +77,4 @@ These spreadsheets and drive folders are only shared within the developer sectio
 ## User Interface
 #TODO: explain file names for buttons (hover, unavailable)
 
-[User Interface](https://github.com/ClanGenOfficial/clangen/wiki/%5BArt%5D-%E2%80%90-Style-Guide#ui-style-guide)
+[User Interface](https://github.com/ClanGenOfficial/clangen/wiki/%5BArt%5D-%E2%80%90-Style-Guides#ui-style-guide)
