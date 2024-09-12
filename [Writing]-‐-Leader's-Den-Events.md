@@ -9,6 +9,9 @@ There are two file folders for these jsons, the `fail` and the `success` folders
 # Other Clan Events
 These should be flavored as occurring during the Gathering and should specify as such by mentioning the Gathering within the event. These are events where a cat is making a deliberate attempt to influence another Clan while acting as a representative for the player Clan. Event failure or success and consequential rel changes are noted in extra text that will be automatically appended to the end of the event.
 
+>[!TIP]
+Clan tempers play a large role in the chance of success for these events.  The temper charts shown later on this page are a good way to visualize this.  The further away from each other two tempers are, the less likely an interaction between them is to succeed.
+
 ## Event Format
 ```py
   {
