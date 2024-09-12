@@ -395,6 +395,68 @@ You can use either the backstory pool name, or an individual backstory name.  Wh
 | **PROPHET,**     | "fascinated by prophecies",      | "prophecy seeker",        | "prophecy interpreter",  | "prophet"                      |
 | **GHOST,**        | "morbid curiosity",              | "ghost sense",            | "ghost sight",           | "ghost speaker"                |
 
+## Snippet Lists
+> These abbreviations can be used to insert items from snippet lists into your text. Using an abbr will add 1-3 random items from the given snippet list, formatted as a written list (i.e. "item1, item2, and item3").  The following table also displays certain categories within each snippet list that you can call. To call these categories, you can just add the category after the snippet list abbr, like so: `prophecy_list_sight`.  You can even specify multiple categories, like so: `prophecy_list_sight_touch`.  If you do not add a category, then every category will be used. 
+
+> Full snippet lists are found in `resources/dicts/snippet_collections.json`.  Feel free to add more options into these lists!
+
+| Snippet | Sight | Sound | Smell | Emotion | Touch | Taste |
+|--|--|--|--|--|--|--|
+| prophecy_list | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :x: |
+| omen_list | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :x: |
+| clair_list | :x: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
+| dream_list | :x: | :x: | :x: | :x: | :x: | :x: |
+| story_list | :x: | :x: | :x: | :x: | :x: | :x: |
+
+***
+
+#### prophecy_list
+Use this for amorphous, dreamy concepts.
+| Sense group | Examples |
+|--|--|
+| sight | blood pooling on the ground<br>a bird's feather<br>a ghostly pair of eyes |
+| sound | a kit's mewl<br>the rushing sound of a river<br>a dying promise |
+| smell | the smell of the medicine-cat den<br>the scent of someone long dead<br>the scent of another Clan|
+| emotional | the excitement of an apprentice<br>the feeling of flight<br>a half-remembered promise |
+| touch | the brush of a pelt against their own<br>a tail twining with their own<br>the warmth of a parent |
+
+***
+
+#### omen_list
+Use this for more physical ideas: odd and meaningful but still grounded in reality.
+| Sense group | Examples |
+|--|--|
+| sight | a five-pointed leaf<br>a split acorn<br>a dew-covered spider's web |
+| sound | a whispering on the wind<br>the sound of a cat no longer there<br><b>[that's all! please write more!] |
+| smell | the scent of spoiled queen's milk<br>the scent of a long-dead cat<br><b>[that's all! please write more!] |
+| emotional | a pervasive feeling of dread<br>the imprint of fangs on skin<br>the feeling of a hidden onlooker |
+| touch | <b>[that's all! please write more!] |
+
+***
+
+#### clair_list
+Use this for amorphous, unclear things that already happened/could happen.
+| Sense group | Examples |
+|--|--|
+| sound | the rumble of many paws on the ground<br>a betrayal on the wind<br>distant wails of grief |
+| smell | the smell of kittypet food<br>the smell of dirt baked by the sun<br>a strange acidic scent |
+| emotional | blood spilt in battle<br>the ache of an elder's bones<br>oozing corruption |
+| touch | deathly still air<br>tails entwining<br>paws heavy with blood|
+| taste | the bitter taste of poppy seeds<br>the lingering taste of iron on the tongue<br>the volatile taste of berries |
+
+***
+
+#### dream_list
+Use this for dreams. These tend to be shorter, one word or phrase ideas.
+<i>Examples:</i> faith, excitement, parental pride, wishing on a star
+
+***
+
+#### story_list
+Use this to pull the name of a story, in the vein of Aesop's Fables. Possible stories are automatically adjusted to the player's biome.
+<i>Examples:</i> The Cougar's Claws, The Cat Who Became a Porcupine, The Dead's Token
+
+***
 
 # Name Guidelines
 #TODO: rules regarding what is or isn't allowed in warrior names, approval processes, and loner/kittypet names
