@@ -56,6 +56,9 @@ Clan tempers play a large role in the chance of success for these events.  The t
 >
 > Remember that clan relations operate on a 1-30 scale, so even small changes have a fairly large impact.
 
+>[!TIP]
+It can be fun to create events that require very specific skills or traits to trigger, but have a large impact (5+) on relations. Especially if a high skill level (SPEAKER,4 for example) is required. This also helps reward cats who have those high skills or skills like SPEAKER and MEDIATOR, which should really have a big impact at a Gathering.
+
 ***
 
 ### m_c: dict[various]
