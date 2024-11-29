@@ -43,7 +43,7 @@ Pixel art can, at times, feel very limiting! You are constrained down to a tiny 
 
 ## Thinking outside of the ~~Cat~~ Box
 
-The vast number of prefixes within Clangen give us a unique challenge of attempted to symbolize very similar words.  Cloud vs. Cloudy, for example, or Adder, Snake, and Serpent.  Some prefixes are very amorphous or abstract in concept like Faith, Haven, Fallen, or Fickle.  It's important to think outside the box in how you can portray these ideas.  Consider synonyms for the words or unique angles to approach them from.  What other ideas or objects are associated with the word?
+The vast number of prefixes within Clangen give us a unique challenge of attempting to symbolize very similar words.  Cloud vs. Cloudy, for example, or Adder, Snake, and Serpent.  Some prefixes are very amorphous or abstract in concept like Faith, Haven, Fallen, or Fickle.  It's important to think outside the box in how you can portray these ideas.  Consider synonyms for the words or unique angles to approach them from.  What other ideas or objects are associated with the word?
 
 ![image](https://github.com/user-attachments/assets/561e02e4-ec48-435d-abc5-766277916f14)
 ![image](https://github.com/user-attachments/assets/e91e1651-15b9-4724-b8f7-5033a43616ac)
