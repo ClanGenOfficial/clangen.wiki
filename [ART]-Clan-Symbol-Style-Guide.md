@@ -1,4 +1,3 @@
-# Clan Icon Style Guide
 
 ## Symbolism over Realism
 
